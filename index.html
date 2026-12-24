@@ -248,6 +248,8 @@ section>h2~p:not(h3~p,.source){font-size:var(--t-lead);margin-bottom:24px}sectio
 .source a[href="#game"]:after{content:'↑'}
 .source a[target]:is(:hover,:focus-visible):after{transform:rotate(45deg) scale(.85)}
 @media(prefers-reduced-motion:reduce){.source a:after{transition:none!important}}
+/* Картинки: без заливки при наведении, кликается только сама картинка */
+.zoom:hover{background:none}.zoom{pointer-events:none}.zoom img{pointer-events:auto}
 </style></head>
 <body>
 <div id="game">
