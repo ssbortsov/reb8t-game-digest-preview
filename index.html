@@ -242,6 +242,12 @@ article h3:not(.promo h3){line-height:1.1}
 section>h2~p:not(h3~p,.source){font-size:var(--t-lead);margin-bottom:24px}section>p:last-child{margin-bottom:0}
 /* Форма подписки: пояснение тёмно-серым */
 .line{margin-top:0}#mail-note{color:#85837a}#mail-note.answer{color:#e2e0d6}
+/* Строки ссылок: без подчёркивания, стрелка при наведении поворачивается вправо, пробелы вокруг точек двойные */
+.source{word-spacing:1ch}.source a{word-spacing:0;text-decoration:none}
+.source a[target]:after,.source a[href="#game"]:after{content:'↗';display:inline-block;margin-left:1ch;transition:transform .25s cubic-bezier(.4,0,.2,1)}
+.source a[href="#game"]:after{content:'↑'}
+.source a[target]:is(:hover,:focus-visible):after{transform:rotate(45deg) scale(.85)}
+@media(prefers-reduced-motion:reduce){.source a:after{transition:none!important}}
 </style></head>
 <body>
 <div id="game">
