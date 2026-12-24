@@ -585,6 +585,13 @@ header .logo{display:flex;align-items:center;gap:6px}header .logo i{font:18px/1 
 #card.has-metrics .topline{margin-bottom:.3cqw}#card.has-metrics .copy .task{margin-top:.7cqw}
 }
 @media(min-width:950px) and (max-width:1200px) and (min-height:540px){#card .actions:has(.source + .source) .source svg{display:none}}
+/* Попап галереи: стрелки по краям, подписи 14px */
+dialog .pager,dialog small{font:400 14px/var(--lh) "JetBrains Mono",monospace;margin:0}
+dialog .pager button{position:absolute;top:50%;left:0;transform:translateY(-50%);width:44px;height:44px;z-index:1}
+dialog .pager button:last-child{left:auto;right:0}
+dialog .pager button,#close{background:#151512;color:var(--lime)}
+#close{top:0;right:0;width:44px;height:44px}
+@media(hover:hover){dialog .pager button:hover,#close:hover{background:var(--lime);color:#151512}}
 </style></head>
 <body>
 <header><b class="logo"><i aria-hidden="true">✳</i>REB8T</b>
