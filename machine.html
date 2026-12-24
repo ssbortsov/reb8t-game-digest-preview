@@ -561,12 +561,12 @@ header .logo{display:flex;align-items:center;gap:6px}header .logo i{font:18px/1 
 #locks label{gap:.6em}#locks label i{width:.5em;height:.5em;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-.19em) rotate(45deg)}
 /* Слайдер поверх картинки, без счётчика */
 #card .gallery{position:relative;top:0;grid-template-rows:minmax(0,1fr);gap:0}
-#card .pager{position:absolute;inset:0;margin:0;padding:0 8px;justify-content:space-between;pointer-events:none;z-index:1}
+#card .pager{position:absolute;inset:0;margin:0;padding:0;justify-content:space-between;pointer-events:none;z-index:1}
 #card .pager output{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 #card .pager button,#card .zoom{width:28px;height:28px;min-width:0;border:0;background:#151512;color:var(--lime);pointer-events:auto;font-size:12px}
 @media(hover:hover){#card .pager button:hover,#card .shot:hover .zoom{background:var(--lime);color:#151512}}
 @media(hover:none){#card .pager button:hover,#card .shot:hover .zoom{background:#151512;color:var(--lime)}}
-#card .zoom{bottom:8px;right:8px}
+#card .zoom{bottom:0;right:0}
 @media(pointer:coarse){#card .pager button{width:32px;height:32px}#card .pager button:after{content:'';position:absolute;width:44px;height:64px}}
 /* Два вида кнопок: primary (заливка) и secondary (контур). Размеры общие с index.html */
 .studio-menu{gap:10px}
