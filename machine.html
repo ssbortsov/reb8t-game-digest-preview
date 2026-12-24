@@ -113,7 +113,7 @@ h1{font-size:12vw}
 .copy{display:contents}
 .title{order:-2;width:100%}
 .gallery{order:-1;width:100%}
-.shot{width:100%;height:min(88cqw,442px);border-radius:12px}
+.shot{width:100%;height:calc(min(88cqw,442px) + 46px);border-radius:12px}
 .pager{margin-top:10px}
 h2{font-size:clamp(34px,10.4cqw,52px);margin-top:5px}
 .copy p{font-size:clamp(14px,3.8vw,17px);margin-top:0}
@@ -559,6 +559,15 @@ header .logo{display:flex;align-items:center;gap:6px}header .logo i{font:18px/1 
 @media(max-width:400px){header span{word-spacing:-.45em}}@media(max-width:365px){header span{display:none}}
 /* Стрелка «Выбрать» по центру строки */
 #locks label{gap:.6em}#locks label i{width:.5em;height:.5em;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-.19em) rotate(45deg)}
+/* Слайдер поверх картинки, без счётчика */
+#card .gallery{position:relative;top:0;grid-template-rows:minmax(0,1fr);gap:0}
+#card .pager{position:absolute;inset:0;margin:0;padding:0 8px;justify-content:space-between;pointer-events:none;z-index:1}
+#card .pager output{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#card .pager button,#card .zoom{width:28px;height:28px;min-width:0;border:0;background:#151512;color:var(--lime);pointer-events:auto;font-size:12px}
+@media(hover:hover){#card .pager button:hover,#card .shot:hover .zoom{background:var(--lime);color:#151512}}
+@media(hover:none){#card .pager button:hover,#card .shot:hover .zoom{background:#151512;color:var(--lime)}}
+#card .zoom{bottom:8px;right:8px}
+@media(pointer:coarse){#card .pager button{width:32px;height:32px}#card .pager button:after{content:'';position:absolute;width:44px;height:64px}}
 </style></head>
 <body>
 <header><b class="logo"><i aria-hidden="true">✳</i>REB8T</b>
