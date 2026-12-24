@@ -550,16 +550,20 @@ h2,#card .win-copy h2{font-size:4cqw!important;}
 #filters{grid-template-columns:repeat(8,auto)}
 @media(min-width:950px) and (max-width:1390px) and (min-height:540px){.actions .source{font-size:12px!important}}
 @media(min-width:950px) and (max-width:1200px) and (min-height:540px){.actions .source{font-size:11px!important}#filters button{font-size:12px!important}}
-header span{font-size:min(14px,1vw)!important;letter-spacing:0!important}
-@media(max-width:949px),(max-height:539px){header span{font-size:clamp(10px,3.1vw,14px)!important}}
 @media(max-width:740px){#filters{grid-template-columns:repeat(4,auto)}#filters button,#locks label{font-size:min(14px,3.5vw)!important}}
 /* Картинки и уведомление без скруглений */
 .shot,.shot img,#notice{border-radius:0!important}
 h1{line-height:1.05;isolation:isolate}h1 i{isolation:auto}
+/* Верхняя строка: копия нижней панели дайджеста */
+header .logo,header span{font:400 14px/var(--lh) "JetBrains Mono",monospace!important;letter-spacing:0!important;white-space:nowrap}
+header .logo{display:flex;align-items:center;gap:6px}header .logo i{font:18px/1 Arial,sans-serif}
+@media(min-width:950px) and (min-height:540px){header{justify-content:flex-start;gap:22px}header span{border-left:1px solid #aaa49a;padding:0 0 0 22px;margin:0}}
+@media(min-width:950px) and (max-width:1200px) and (min-height:540px){header{gap:10px}header span{padding-left:10px;word-spacing:-.35em}}
+@media(max-width:400px){header span{word-spacing:-.45em}}@media(max-width:365px){header span{display:none}}
 </style></head>
 <body>
-<header><img src="brand/reb8t-logo-black.png" alt="REB8T">
-<span>Game Digest &nbsp;/&nbsp; Vol. 19</span>
+<header><b class="logo"><i aria-hidden="true">✳</i>REB8T</b>
+<span>Game Digest &nbsp; / &nbsp; Vol. 19</span>
 <div class="audio-controls" role="group" aria-label="Аудио">
 <button id="music" aria-label="Музыка" aria-pressed="false"></button>
 <button id="sound" aria-label="Звуки автомата" aria-pressed="true"></button>
