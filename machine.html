@@ -671,6 +671,10 @@ dialog .pager button{font-size:18px}
 #card .copy .description .actions[data-size="12"] .source.source{font-size:12px!important;padding:0 8px}
 #card .copy .description .actions[data-size="11"] .source.source{font-size:11px!important;padding:0 6px}
 }
+/* Карточки с билетом: плашка по верху билета, кнопки по низу */
+@media(min-width:741px){#card .voucher{align-items:stretch}#card .win-copy{justify-content:flex-start;padding-block:0;min-height:0}#card .win-actions{margin-top:auto}}
+@media(min-width:950px) and (min-height:540px){#card .forecast .ticket-stub strong{font-size:min(6.2cqw,54px)!important}
+#card:is([data-fit="2"],[data-fit="3"],[data-fit="4"]) .win-actions{flex-wrap:nowrap;gap:8px}#card:is([data-fit="2"],[data-fit="3"],[data-fit="4"]) .win-actions a:is(:first-child,:not(:first-child)){font-size:12px!important;padding-inline:10px}}
 </style></head>
 <body>
 <header><b class="logo"><i aria-hidden="true">✳</i>REB8T</b>
