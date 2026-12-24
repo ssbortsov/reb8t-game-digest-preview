@@ -197,6 +197,27 @@ details[open]:not(.closing)>summary:after{background-size:12px 2px,2px 0}
 nav a.sub:before{font-family:Arrows,var(--sans)}
 /* Разрядки в моноширинном тексте нет: билеты и мелкие подписи как остальной JetBrains Mono */
 .ticket,.kicker,.promo-kicker,.plate{letter-spacing:0}.edition,.edition *,.branch summary span{letter-spacing:0!important}
+/* Вертикальные отступы: одна шкала 8/16/24/32/48/64/96. --v-*: ритм статьи, на мобильном на шаг меньше */
+:root{--v-section:96px;--v-promo:64px;--v-h3:64px;--v-h4:32px;--v-pad:48px}
+@media(max-width:600px){:root{--v-section:64px;--v-promo:48px;--v-h3:48px;--v-pad:24px}}
+html{scroll-padding-top:calc(var(--bar) + 24px)}#digest{scroll-margin-top:-24px}
+.cover{padding:64px 0}h1{margin-top:24px}
+.layout{padding-top:48px}.layout .intro{padding-top:0}
+.side{top:calc(var(--bar) + 24px)}.side h2,.dialogtitle{margin-bottom:16px}
+.branch summary{padding-block:16px}nav a{padding-block:8px}nav details[open]{padding-bottom:16px}.toGame{margin:24px 0 0}
+p{margin-bottom:16px}.intro p{margin-bottom:24px}.intro .kicker{margin-bottom:16px}
+section,.promo+section{margin-top:var(--v-section)}.promo{margin-top:var(--v-promo);padding:var(--v-pad)}
+article h2{margin:32px 0}
+h3{margin:var(--v-h3) 0 24px}h4,h3+h4{margin:var(--v-h4) 0 16px}
+.tag{display:block;width:fit-content;margin-top:var(--v-h3)}.tag+h3{margin-top:16px}
+.up,.source,.choices,.take{margin-block:24px}section>:last-child,.inside>:last-child{margin-bottom:0}
+.case{margin:8px 0}.case summary{padding-block:16px}.case summary small{margin-top:8px}.inside{padding-block:24px}
+article figure{margin-bottom:24px}figcaption,.scheme{margin-top:8px}.scheme div{margin:8px 0}
+.promo h3{margin:24px 0 16px}.promo p{margin-bottom:24px}.line{margin:8px 0 16px}
+#final{padding-bottom:var(--v-section)}footer{height:96px}
+@media(max-height:960px){.side nav a{padding-block:4px}}
+@media(max-width:900px){.cover{padding:48px 0 32px}.layout{padding-top:32px}}
+@media(max-width:600px){h1{margin-top:16px}}
 </style></head>
 <body>
 <div id="game">
