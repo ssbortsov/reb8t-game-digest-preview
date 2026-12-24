@@ -35,8 +35,7 @@ main{overflow-x:clip}
 .panel{height:52cqw;z-index:2;user-select:none;-webkit-user-select:none}
 .bezel{height:10cqw;background-position:center -52cqw}
 .middle{display:flow-root;z-index:1;background-size:100% 403.2258%;background-position:center 82.44681%}
-.base{height:13.2cqw;background-position:center -86.8cqw}
-.engraving{position:absolute;top:6.06cqw;left:44.4%;width:11.2%;opacity:.87;mix-blend-mode:multiply;filter:drop-shadow(0 .11cqw .06cqw #fff)}
+.base{height:13.2cqw;background-position:center -86.8cqw}
 .labels,#reels,#locks,#filters{display:grid;position:absolute;left:14%;width:72%;grid-template-columns:repeat(3,1fr);text-align:center;align-items:center}
 .labels{top:10.76cqw;height:4.48cqw;color:#fff4df;font:1.24cqw/var(--lh) "JetBrains Mono";letter-spacing:.05em;text-transform:uppercase}
 .labels div:before{content:'';display:inline-block;vertical-align:.13em;background:#edff36;margin-right:.65em;border-radius:50%;width:.47em;height:.47em;box-shadow:0 0 .7em #ecff2399}
@@ -150,7 +149,6 @@ h1 br,.pull,.collection{display:none}
 .bulbs i:after,.chase i:after{content:'';display:block;width:100%;height:100%;opacity:.15;background:#fffcab;border-radius:50%;box-shadow:0 0 .68cqw .38cqw #ffb000}
 .chase{display:flex;position:absolute;align-items:center;justify-content:space-between;left:28%;width:44%;top:7cqw;pointer-events:none}
 .chase i{width:1.15cqw}
-.chase i:nth-child(4){margin-right:34%}
 .chase i:after{opacity:.52}
 .panel:after{position:absolute;content:'';pointer-events:none;inset:10% 8% 15%;border-radius:2cqw;opacity:0;background:linear-gradient(110deg,transparent 20%,#fff7 45%,transparent 65%)}
 .panel.rolling:after{animation:sheen .65s ease-out both}
@@ -186,8 +184,7 @@ h1 br,.pull,.collection{display:none}
  .panel{height:40.56cqw;background-size:100% 78cqw}
  .bezel{height:7.8cqw;background-size:100% 78cqw;background-position:center -40.56cqw}
  .middle{height:calc(99svh - 58.656cqw)}
- .base{height:10.296cqw;background-size:100% 78cqw;background-position:center -67.704cqw}
- .engraving{top:4.55cqw;width:10%;left:45%}
+ .base{height:10.296cqw;background-size:100% 78cqw;background-position:center -67.704cqw}
  .chase{top:5.34cqw}
  .labels{top:8.37cqw;height:3.48cqw;font-size:1.46cqw}
  #reels{top:12.32cqw;height:16.05cqw}
@@ -578,7 +575,6 @@ header .logo{display:flex;align-items:center;gap:6px}header .logo i{font:18px/1 
 </div>
 <div class="machine">
 <div class="part panel">
-<img class="engraving" alt="" draggable="false" src="brand/reb8t-logo-black.png">
 <div class="chase" aria-hidden="true"></div>
 <div class="labels"><div>Задача бренда</div><div>Механика</div><div>Награда</div></div>
 <div id="reels"></div>
@@ -1089,7 +1085,7 @@ function progress(record=true){
   ;[523,659,784,1047].forEach((hz,i)=>ring(hz,.09+i*.084,.7))
  }
 }
-const face=tag=>tag==='REB8T'?'<div class="face brand-face"><img alt="REB8T" src="'+$('.engraving').src+'"></div>': '<div class="face '+(tag.length>20?'long':'')+'">'+icons[symbols[tag]]+'<span>'+tag+'</span></div>'
+const face=tag=>tag==='REB8T'?'<div class="face brand-face"><img alt="REB8T" src="brand/reb8t-logo-black.png"></div>': '<div class="face '+(tag.length>20?'long':'')+'">'+icons[symbols[tag]]+'<span>'+tag+'</span></div>'
 const strips=Array.from(document.querySelectorAll('.strip'))
 function showFaces(){strips.forEach((s,i)=>s.innerHTML=face(bonus?'REB8T':current.tags[i]))}
 const chords=[[392,493.88,587.33],[349.23,440,523.25],[329.63,415.30,493.88],[440,554.36,659.26]]
@@ -1402,7 +1398,6 @@ function paint(a){
   disk(px,py,i%5===0?.85:.56,i%4===0?'#fff5b079':'#ffb3a461')
  }
  // Gold eight-ray studio mark on the spherical surface.
- c.translate(5,5)
  c.scale(.96,.96)
  for(let i=0;i<8;i++){
   c.rotate(Math.PI/4)
