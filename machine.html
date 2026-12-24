@@ -661,6 +661,16 @@ dialog .pager button{font-size:18px}
 /* Цифры без линий: колонки разделяет только воздух */
 #card .metrics{border:0;padding-top:0!important;margin-top:max(10px,1.3cqw);column-gap:16px}
 #card .metrics>div{border:0;padding:0}
+/* Десктоп: вступление и барабаны 18, весь текст карточки и моно 14. В тесном окне размеры снижает fitCard */
+@media(min-width:950px) and (min-height:540px){
+.intro{font-size:min(18px,2.6svh)}
+#reels .face span,#reels .face.long span{font-size:min(18px,2.05cqw)}
+.labels,.ticket-stub,.win-label{font-size:14px}
+#card .topline,#card .copy .task b,#card .metrics span{font-size:14px}
+#card .copy .description .actions .source.source{font-size:14px!important;padding:0 10px}
+#card .copy .description .actions[data-size="12"] .source.source{font-size:12px!important;padding:0 8px}
+#card .copy .description .actions[data-size="11"] .source.source{font-size:11px!important;padding:0 6px}
+}
 </style></head>
 <body>
 <header><b class="logo"><i aria-hidden="true">✳</i>REB8T</b>
@@ -1314,6 +1324,8 @@ function fitCard(){
  const box=$('#card')
  delete box.dataset.fit
  if(!desktop.matches)return
+ const row=box.querySelector('.actions')
+ if(row)for(const size of ['14','12','11']){row.dataset.size=size;if(row.scrollWidth<=row.clientWidth+1)break}
  const text=box.querySelector('.copy,.win-copy')
  if(!text)return
  for(let step=1;step<5;step++){
