@@ -620,6 +620,7 @@ dialog .pager button,#close{background:#151512;color:var(--lime)}
 #locks label{isolation:isolate}
 #locks label:after{content:'';position:absolute;inset:0;z-index:-1;border-radius:.7cqw;opacity:0;transition:opacity .1s;background:linear-gradient(#0c0b0a,#1b1917 45%,#262321);box-shadow:inset 0 .4cqw .55cqw #000,inset .2cqw 0 .3cqw #000a,inset -.2cqw 0 .3cqw #000a,inset 0 -1px 0 #ffffff24}
 #locks label.open:after,#locks label:has(.drop:active):after{opacity:1}
+@media(max-width:740px){#locks label:after{inset:1.25cqw 0 1.15cqw}}
 #locks label span{transition:translate .1s}#locks label i{transition:transform .2s,translate .1s}
 #locks label.open :is(span,i),#locks label:has(.drop:active) :is(span,i){translate:0 1px}
 #locks label.open,#locks label:has(.drop:active){color:var(--lime)}
