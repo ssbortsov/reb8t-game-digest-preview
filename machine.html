@@ -607,6 +607,21 @@ dialog .pager button,#close{background:#151512;color:var(--lime)}
 #card:is([data-fit="2"],[data-fit="3"],[data-fit="4"]) .win-actions a{padding-block:5px}
 #card[data-fit="3"] :is(.copy,.win-copy) p{font-size:13px!important}
 #card[data-fit="4"] :is(.copy,.win-copy) p{font-size:12px!important;line-height:1.22}
+/* Выпадающие списки */
+.portfolio select,#locks select{pointer-events:none}
+.drop{position:absolute;inset:0;width:100%;height:100%;cursor:pointer;opacity:0}
+.portfolio:has(.drop:focus-visible),#locks label:has(.drop:focus-visible){outline:2px solid #6a75fb;outline-offset:3px}
+.portfolio:focus-within:not(:hover):not(.open){background:none!important;color:var(--ink);outline:none}
+.portfolio.open{background:var(--ink)!important;color:var(--lime)}
+.menu-list{position:fixed;z-index:50;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--ink) transparent;background:#faf8ef;color:var(--ink);border:1px solid var(--ink);font:400 14px/var(--lh) "JetBrains Mono",monospace;outline:none;padding:0;text-align:left}
+.menu-list .group{padding:14px 16px 6px;color:#6b665b;text-transform:uppercase}
+.menu-list .group:not(:first-child){border-top:1px solid #1515121f;margin-top:6px}
+.menu-list .group:first-child{padding-top:11px}
+.menu-list .option{padding:8px 16px;cursor:pointer}
+.menu-list .option.active{background:var(--ink);color:var(--lime)}
+.menu-list .option[aria-selected=true]{background:var(--lime);color:var(--ink)}
+.menu-list .option[aria-selected=true].active{box-shadow:inset 0 0 0 2px var(--ink)}
+@media(pointer:coarse){.menu-list .option{padding-block:12px}}
 </style></head>
 <body>
 <header><b class="logo"><i aria-hidden="true">✳</i>REB8T</b>
@@ -1755,4 +1770,103 @@ for(const section of [panel,$('.middle')]){
  resume()
 }
 
+// Свои выпадающие списки. Системный select остаётся источником значений, но не открывается.
+let openMenu=null
+function closeMenu(refocus=false){
+ if(!openMenu)return
+ const {list,button,label}=openMenu
+ openMenu=null
+ list.remove();label.classList.remove('open');button.setAttribute('aria-expanded','false')
+ if(refocus)button.focus({preventScroll:true})
+}
+function showMenu(select,button,label){
+ closeMenu()
+ if(select.disabled||busy||drag)return
+ const list=document.createElement('div')
+ list.className='menu-list';list.id='menu-list';list.tabIndex=-1
+ list.setAttribute('role','listbox');list.setAttribute('aria-label',select.getAttribute('aria-label'))
+ const chosen=select!==portfolio?select.value:welcome||bonus?null:current.id
+ const items=[]
+ let active=-1
+ const mark=(i,scroll=true)=>{
+  items[active]?.el.classList.remove('active')
+  active=i
+  const item=items[i]
+  if(!item){list.removeAttribute('aria-activedescendant');return}
+  item.el.classList.add('active');list.setAttribute('aria-activedescendant',item.el.id)
+  if(scroll)item.el.scrollIntoView({block:'nearest'})
+ }
+ const pick=i=>{
+  const value=items[i]?.value
+  if(value===undefined)return
+  closeMenu(true)
+  if(select.value===value&&select!==portfolio)return
+  select.value=value
+  select.dispatchEvent(new Event('change'))
+ }
+ const add=(option,parent)=>{
+  if(option.disabled)return
+  const el=document.createElement('div'),i=items.length
+  el.className='option';el.id='menu-option-'+i;el.textContent=option.text
+  el.setAttribute('role','option');el.setAttribute('aria-selected',option.value===chosen)
+  el.onpointermove=e=>{if(e.pointerType==='mouse'&&active!==i)mark(i,false)}
+  el.onclick=()=>pick(i)
+  items.push({el,value:option.value,text:option.text.toLowerCase()});parent.append(el)
+ }
+ for(const child of select.children){
+  if(child.tagName==='OPTGROUP'){
+   const group=document.createElement('div'),title=document.createElement('div')
+   group.setAttribute('role','group');group.setAttribute('aria-label',child.label)
+   title.className='group';title.textContent=child.label;title.setAttribute('aria-hidden','true')
+   group.append(title);[...child.children].forEach(o=>add(o,group));list.append(group)
+  }else add(child,list)
+ }
+ document.body.append(list)
+ const gap=6,edge=8,box=label.getBoundingClientRect()
+ list.style.minWidth=box.width+'px';list.style.maxWidth=innerWidth-edge*2+'px'
+ const below=innerHeight-box.bottom-gap-edge,above=box.top-gap-edge
+ const height=Math.min(list.scrollHeight+2,428),up=below<height&&above>below
+ list.style.maxHeight=Math.min(428,Math.max(120,up?above:below))+'px'
+ list.style[up?'bottom':'top']=(up?innerHeight-box.top+gap:box.bottom+gap)+'px'
+ const width=list.offsetWidth
+ list.style.left=Math.max(edge,Math.min(box.left,innerWidth-width-edge))+'px'
+ label.classList.add('open');button.setAttribute('aria-expanded','true')
+ openMenu={list,button,label}
+ list.focus({preventScroll:true})
+ mark(Math.max(0,items.findIndex(x=>x.el.getAttribute('aria-selected')==='true')))
+ let typed='',timer
+ list.onkeydown=e=>{
+  e.stopPropagation()
+  const last=items.length-1
+  const move={ArrowDown:Math.min(last,active+1),ArrowUp:Math.max(0,active-1),Home:0,End:last,PageDown:Math.min(last,active+8),PageUp:Math.max(0,active-8)}[e.key]
+  if(move!==undefined){e.preventDefault();mark(move)}
+  else if(e.key==='Enter'||e.key===' '&&!typed){e.preventDefault();pick(active)}
+  else if(e.key==='Escape'){e.preventDefault();closeMenu(true)}
+  else if(e.key==='Tab')closeMenu(true)
+  else if(e.key.length===1&&!e.ctrlKey&&!e.metaKey){
+   e.preventDefault();typed+=e.key.toLowerCase();clearTimeout(timer);timer=setTimeout(()=>typed='',700)
+   const found=items.findIndex(x=>x.text.startsWith(typed))
+   if(found>=0)mark(found)
+  }
+ }
+}
+for(const select of document.querySelectorAll('#portfolio,#locks select')){
+ const label=select.parentElement,button=document.createElement('button')
+ button.type='button';button.className='drop'
+ button.setAttribute('aria-label',select.getAttribute('aria-label'))
+ button.setAttribute('aria-haspopup','listbox');button.setAttribute('aria-expanded','false')
+ select.tabIndex=-1;select.setAttribute('aria-hidden','true')
+ label.insertBefore(button,select)
+ let wasOpen=false
+ button.onpointerdown=()=>{wasOpen=openMenu?.button===button}
+ button.onclick=e=>{e.preventDefault();if(wasOpen){wasOpen=false;closeMenu()}else showMenu(select,button,label)}
+ button.onkeydown=e=>{
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();e.stopPropagation();showMenu(select,button,label)}
+  else if(e.key==='Enter'||e.key===' ')e.stopPropagation()
+ }
+}
+addEventListener('pointerdown',e=>{if(openMenu&&!openMenu.list.contains(e.target)&&e.target!==openMenu.button)closeMenu()},true)
+addEventListener('scroll',e=>{if(openMenu&&!openMenu.list.contains(e.target))closeMenu()},true)
+addEventListener('resize',()=>closeMenu())
+addEventListener('blur',()=>closeMenu())
 </script></body></html>
