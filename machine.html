@@ -645,8 +645,8 @@ dialog .pager button{font-size:18px}
 .ticket-stub,.win-label,.copy .task b,.meter small,.labels{letter-spacing:0}
 /* Левая колонка: та же шкала отступов, что в дайджесте */
 @media(min-width:950px) and (min-height:680px){.intro{margin-top:32px}.intro span{margin-top:16px}.collection{margin-top:32px}#lamps{margin-top:8px}.studio-menu{margin-top:24px}}
-/* Префикс канала; в узком окне места рядом со звуком нет */
-.tg{font:inherit}@media(min-width:950px) and (max-width:1090px) and (min-height:540px){.tg{display:none}}
+/* Префикс канала */
+.tg{font:inherit}
 /* Карточка кейса: верхняя строка по верху слайдера, кнопки по низу. Цифры идут сразу за текстом, свободное место остаётся над кнопками */
 @media(min-width:741px){
 #card .gallery{align-self:stretch;position:relative;top:0}#card .shot{height:100%}
@@ -666,7 +666,7 @@ dialog .pager button{font-size:18px}
 .intro{font-size:min(18px,2.6svh)}
 #reels .face span,#reels .face.long span{font-size:min(18px,2.05cqw)}
 .labels,.ticket-stub,.win-label{font-size:14px}
-#card .topline,#card .copy .task b,#card .metrics span{font-size:14px}
+#card .topline,#card .metrics span{font-size:14px}
 #card .copy .description .actions .source.source{font-size:14px!important;padding:0 10px}
 #card .copy .description .actions[data-size="12"] .source.source{font-size:12px!important;padding:0 8px}
 #card .copy .description .actions[data-size="11"] .source.source{font-size:11px!important;padding:0 6px}
@@ -675,6 +675,13 @@ dialog .pager button{font-size:18px}
 @media(min-width:741px){#card .voucher{align-items:stretch}#card .win-copy{justify-content:flex-start;padding-block:0;min-height:0}#card .win-actions{margin-top:auto}}
 @media(min-width:950px) and (min-height:540px){#card .forecast .ticket-stub strong{font-size:min(6.2cqw,54px)!important}
 #card:is([data-fit="2"],[data-fit="3"],[data-fit="4"]) .win-actions{flex-wrap:nowrap;gap:8px}#card:is([data-fit="2"],[data-fit="3"],[data-fit="4"]) .win-actions a:is(:first-child,:not(:first-child)){font-size:12px!important;padding-inline:10px}}
+/* «Задача:» обычным жирным текстом абзаца */
+#card .copy .task b{font:inherit;font-weight:700;color:inherit;background:none;padding:0;margin:0;text-transform:none}
+/* Звук: только иконки. На десктопе справа внизу по краю сетки, ссылка на канал слева */
+.audio-controls b{display:none}.audio-controls button{width:38px;gap:0}#music.muted:after{left:9px}
+@media(min-width:950px) and (min-height:540px){
+.audio-controls{left:auto;right:calc(2*var(--edge) - 100vw + 26vw - 9px);gap:0}
+footer{justify-content:start}}
 </style></head>
 <body>
 <header><b class="logo"><i aria-hidden="true">✳</i>REB8T</b>
@@ -1372,7 +1379,7 @@ function drawCard(animate){
   <div class="title">
    <div class="topline"><span>${brand} · ${current.studio?"REB8T":sectors[current.sector]}</span><span>${count}</span></div><h2>${name}</h2>
   </div>
-  <div class="description"><p class="task"><b>${hypothesis?'Гипотеза':'Задача'}</b> ${task}</p><p>${story}</p>${details}
+  <div class="description"><p class="task"><b>${hypothesis?'Гипотеза':'Задача'}:</b> ${task}</p><p>${story}</p>${details}
    <div class="actions">${reference}${more}
    <button id="copyLink" aria-label="Скопировать ссылку на проект" title="Скопировать ссылку на проект">${icons.link}</button></div>
    <div id="copyInfo" role="status"></div>
