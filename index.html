@@ -160,6 +160,17 @@ nav a,.scheme,.scheme span,figure .scheme span,.mail label,#mail-note{font:400 v
 .rail .logo,footer span{font:var(--mono);letter-spacing:0;gap:6px}.rail .logo b{font-size:18px;line-height:1}
 /* Блоки и картинки без скруглений */
 .case,.case summary,.case summary:hover,.case[open] summary,.promo,.zoom,article figure,.scheme,.scheme span,.plate,.plate i,dialog{border-radius:0}
+/* Сетка: одни поля на автомат, панель, дайджест и подвал. --edge на десктопе такой же, как в machine.html */
+:root{--edge:4vw;--text:760px}
+@media(min-width:950px){:root{--edge:clamp(28px,4.2vw,130px)}}
+.rail,footer,main{max-width:none;padding-inline:var(--edge)}
+@media(min-width:901px){
+.layout{grid-template-columns:clamp(250px,24vw,420px) minmax(0,1fr);gap:clamp(40px,6vw,110px)}
+article{max-width:none}
+article p,article h2,article h3:not(.promo h3),article h4,.choices{max-width:var(--text)}
+.art{width:clamp(260px,27vw,430px)}.ball{right:0}
+.zoom{background:none}.zoom img{width:auto;max-width:100%;max-height:min(78vh,720px)}}
+article figure{place-items:normal}figcaption{text-align:left}
 </style></head>
 <body>
 <div id="game">
