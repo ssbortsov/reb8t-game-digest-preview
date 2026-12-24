@@ -592,6 +592,21 @@ dialog .pager button:last-child{left:auto;right:0}
 dialog .pager button,#close{background:#151512;color:var(--lime)}
 #close{top:0;right:0;width:44px;height:44px}
 @media(hover:hover){dialog .pager button:hover,#close:hover{background:var(--lime);color:#151512}}
+/* Текст карточки: 14px на всех экранах */
+#card .copy p,#card .win-copy p{font-size:14px!important;letter-spacing:0}
+/* Если карточка не влезает по высоте, fitCard() включает шаги: заголовок и отступы, затем 13 и 12px */
+#card[data-fit] h2{font-size:min(3.3cqw,28px)!important;line-height:1.15}
+#card[data-fit] .topline{margin-bottom:.3cqw}
+#card[data-fit] .copy .task{margin-top:.6cqw}
+#card[data-fit] .win-copy{gap:.7cqw}
+#card:is([data-fit="2"],[data-fit="3"],[data-fit="4"]) h2{font-size:min(2.8cqw,24px)!important}
+#card:is([data-fit="2"],[data-fit="3"],[data-fit="4"]) .metrics{margin-top:.5cqw;padding-top:.4cqw}
+#card:is([data-fit="2"],[data-fit="3"],[data-fit="4"]) .metrics strong{font-size:2.5cqw!important;line-height:1.1}
+#card:is([data-fit="2"],[data-fit="3"],[data-fit="4"]) .metrics span{font-size:10.5px;line-height:1.15;margin-top:.1em}
+#card:is([data-fit="2"],[data-fit="3"],[data-fit="4"]) .actions{margin-top:.5cqw!important}
+#card:is([data-fit="2"],[data-fit="3"],[data-fit="4"]) .win-actions a{padding-block:5px}
+#card[data-fit="3"] :is(.copy,.win-copy) p{font-size:13px!important}
+#card[data-fit="4"] :is(.copy,.win-copy) p{font-size:12px!important;line-height:1.22}
 </style></head>
 <body>
 <header><b class="logo"><i aria-hidden="true">✳</i>REB8T</b>
@@ -1241,7 +1256,25 @@ function applyLink(){
  controls();showFaces();card()
 }
 addEventListener('hashchange',applyLink)
+function fitCard(){
+ const box=$('#card')
+ delete box.dataset.fit
+ if(!desktop.matches)return
+ const text=box.querySelector('.copy,.win-copy')
+ if(!text)return
+ for(let step=1;step<5;step++){
+  const css=getComputedStyle(box)
+  const room=box.clientHeight-parseFloat(css.paddingTop)-parseFloat(css.paddingBottom)
+  const first=text.firstElementChild,last=text.lastElementChild
+  if(last.offsetTop+last.offsetHeight-first.offsetTop<=room+2)return
+  box.dataset.fit=step
+ }
+}
 function card(animate=false){
+ drawCard(animate)
+ fitCard()
+}
+function drawCard(animate){
  const display=$('#card')
  display.className=bonus||welcome?'prize':''
  if(welcome){welcomeCard();return}
@@ -1455,6 +1488,8 @@ function fit(){
  paint(angle)
 }
 new ResizeObserver(fit).observe(canvas)
+new ResizeObserver(fitCard).observe($('#card'))
+document.fonts?.ready.then(fitCard)
 function tween(to,duration,ease){
  const from=angle,start=performance.now()
  return new Promise(resolve=>{
