@@ -557,6 +557,8 @@ header .logo{display:flex;align-items:center;gap:6px}header .logo i{font:18px/1 
 @media(min-width:950px) and (min-height:540px){header{justify-content:flex-start;gap:22px}header span{border-left:1px solid #aaa49a;padding:0 0 0 22px;margin:0}}
 @media(min-width:950px) and (max-width:1200px) and (min-height:540px){header{gap:10px}header span{padding-left:10px;word-spacing:-.35em}}
 @media(max-width:400px){header span{word-spacing:-.45em}}@media(max-width:365px){header span{display:none}}
+/* Стрелка «Выбрать» по центру строки */
+#locks label{gap:.6em}#locks label i{width:.5em;height:.5em;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-.19em) rotate(45deg)}
 </style></head>
 <body>
 <header><b class="logo"><i aria-hidden="true">✳</i>REB8T</b>
@@ -1050,7 +1052,7 @@ sectors.forEach((s,i)=>{
 })
 for(let i=0;i<3;i++){
  const el=document.createElement('label')
- el.innerHTML='<span></span>⌄<select aria-label="'+captions[i]+'"></select>'
+ el.innerHTML='<span></span><i></i><select aria-label="'+captions[i]+'"></select>'
  const select=el.querySelector('select')
  select.onchange=()=>{
   if(busy||drag){select.value=filters[i];return}
