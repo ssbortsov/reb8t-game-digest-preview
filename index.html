@@ -171,6 +171,13 @@ article p,article h2,article h3:not(.promo h3),article h4,.choices{max-width:var
 .art{width:clamp(260px,27vw,430px)}.ball{right:0}
 .zoom{background:none}.zoom img{width:auto;max-width:100%;max-height:min(78vh,720px)}}
 article figure{place-items:normal}figcaption{text-align:left}
+/* Два вида кнопок: primary (заливка) и secondary (контур). Размеры общие с machine.html */
+.start,.menu,.rail .start,.rail .menu,.cta,.order-link,.promo button,.choices a,.up a,.toGame{padding:11px 16px;border:1px solid transparent;box-shadow:none;text-align:center;text-decoration:none}
+.choices a,.up a,.toGame{display:inline-block;font:var(--mono);background:none;color:var(--ink);border-color:var(--ink)}
+.choices a:hover,.choices a:focus-visible,.up a:hover,.toGame:hover{background:var(--ink);color:var(--acid)}
+.order-link:hover{background:white;border-color:var(--ink)}
+@media(max-width:900px){.toGame{display:none}}
+@media(max-width:360px){.rail .start,.rail .menu{padding-inline:10px}}
 </style></head>
 <body>
 <div id="game">

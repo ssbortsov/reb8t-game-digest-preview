@@ -568,6 +568,23 @@ header .logo{display:flex;align-items:center;gap:6px}header .logo i{font:18px/1 
 @media(hover:none){#card .pager button:hover,#card .shot:hover .zoom{background:#151512;color:var(--lime)}}
 #card .zoom{bottom:8px;right:8px}
 @media(pointer:coarse){#card .pager button{width:32px;height:32px}#card .pager button:after{content:'';position:absolute;width:44px;height:64px}}
+/* Два вида кнопок: primary (заливка) и secondary (контур). Размеры общие с index.html */
+.studio-menu{gap:10px}
+.studio-menu a,.win-actions a,.win-actions a:first-child,.portfolio{padding:11px 16px;border:1px solid transparent;min-height:0;display:flex;align-items:center;white-space:nowrap}
+.portfolio,.win-actions a:not(:first-child),#card .source,#copyLink{border:1px solid var(--ink)!important;background:none;color:var(--ink)}
+.portfolio:hover,.portfolio:focus-within,.win-actions a:not(:first-child):hover,#card .source:hover,#copyLink:hover{background:var(--ink)!important;color:var(--lime)}
+.win-actions{gap:10px}
+.actions{align-items:stretch;gap:8px!important}
+#card .source{padding:0 12px;min-height:34px}#card .source:before{display:none}
+#copyLink{width:34px;height:34px;min-width:34px}
+#card .actions:has(.source + .source) .source{padding:0 9px;font-size:12px!important}
+@media(max-width:360px){.studio-menu a,.portfolio{padding-inline:9px}}
+@media(min-width:950px) and (max-width:1390px) and (min-height:540px){
+#card .source{min-height:28px;padding:0 9px}#copyLink{width:28px;height:28px;min-width:28px}
+#card .actions:has(.source + .source) .source{padding:0 6px;font-size:11px!important}
+#card.has-metrics .topline{margin-bottom:.3cqw}#card.has-metrics .copy .task{margin-top:.7cqw}
+}
+@media(min-width:950px) and (max-width:1200px) and (min-height:540px){#card .actions:has(.source + .source) .source svg{display:none}}
 </style></head>
 <body>
 <header><b class="logo"><i aria-hidden="true">✳</i>REB8T</b>
