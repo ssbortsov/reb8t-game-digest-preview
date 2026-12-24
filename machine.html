@@ -544,6 +544,15 @@ h2,#card .win-copy h2{font-size:4cqw!important;}
 .collection,.collection span,#score,.studio-menu,.studio-menu a,.portfolio,.portfolio span,.audio-controls,.audio-controls button,.audio-controls b,footer,footer button,footer a{font:400 14px/var(--lh) "JetBrains Mono",monospace!important;letter-spacing:0!important}
 @media(min-width:950px) and (max-width:1390px) and (min-height:540px){.audio-controls b{display:none}.audio-controls{gap:0}.audio-controls button{width:38px}#music.muted:after{left:9px}}
 @media(min-width:950px) and (max-width:1270px) and (min-height:540px){.studio-menu{flex-direction:column;align-items:flex-start;gap:12px}}
+/* Кнопки: один стиль на обе страницы, без скруглений */
+.win-actions,.win-actions a,.actions .source,#locks label,#filters button{font:400 14px/var(--lh) "JetBrains Mono",monospace!important;letter-spacing:0!important;text-transform:uppercase}
+.studio-menu a,.win-actions a:first-child,#filters,#filters button,.pager button,#close,#copyLink,.zoom{border-radius:0!important}
+#filters{grid-template-columns:repeat(8,auto)}
+@media(min-width:950px) and (max-width:1390px) and (min-height:540px){.actions .source{font-size:12px!important}}
+@media(min-width:950px) and (max-width:1200px) and (min-height:540px){.actions .source{font-size:11px!important}#filters button{font-size:12px!important}}
+header span{font-size:min(14px,1vw)!important;letter-spacing:0!important}
+@media(max-width:949px),(max-height:539px){header span{font-size:clamp(10px,3.1vw,14px)!important}}
+@media(max-width:740px){#filters{grid-template-columns:repeat(4,auto)}#filters button,#locks label{font-size:min(14px,3.5vw)!important}}
 </style></head>
 <body>
 <header><img src="brand/reb8t-logo-black.png" alt="REB8T">
