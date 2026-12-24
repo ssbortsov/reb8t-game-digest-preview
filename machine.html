@@ -647,6 +647,18 @@ dialog .pager button{font-size:18px}
 @media(min-width:950px) and (min-height:680px){.intro{margin-top:32px}.intro span{margin-top:16px}.collection{margin-top:32px}#lamps{margin-top:8px}.studio-menu{margin-top:24px}}
 /* Префикс канала; в узком окне места рядом со звуком нет */
 .tg{font:inherit}@media(min-width:950px) and (max-width:1090px) and (min-height:540px){.tg{display:none}}
+/* Карточка кейса: верхняя строка по верху слайдера, кнопки по низу. Цифры стоят вместе с кнопками, свободное место остаётся над ними */
+@media(min-width:741px){
+#card .gallery{align-self:stretch;position:relative;top:0}#card .shot{height:100%}
+#card .copy{align-self:stretch;display:flex;flex-direction:column;justify-content:flex-start}
+#card .topline{margin-top:-.28em}
+#card .description{flex:1 0 auto;display:flex;flex-direction:column}
+#card .copy .description .actions,#card .metrics{margin-top:auto!important}
+#card .copy .description .metrics+.actions{margin-top:0!important}
+#card .actions{padding-top:max(8px,.7cqw)}
+#card .copy{min-width:0}#card .description>p:nth-of-type(2){padding-bottom:8px}
+@media(max-width:949px){#card .actions{flex-wrap:wrap}}
+}
 </style></head>
 <body>
 <header><b class="logo"><i aria-hidden="true">✳</i>REB8T</b>
@@ -1306,7 +1318,7 @@ function fitCard(){
   const css=getComputedStyle(box)
   const room=box.clientHeight-parseFloat(css.paddingTop)-parseFloat(css.paddingBottom)
   const first=text.firstElementChild,last=text.lastElementChild
-  if(last.offsetTop+last.offsetHeight-first.offsetTop<=room+2)return
+  if(last.offsetTop+last.offsetHeight-first.offsetTop<=room+1)return
   box.dataset.fit=step
  }
 }
