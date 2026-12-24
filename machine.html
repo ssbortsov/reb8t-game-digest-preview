@@ -1,0 +1,1668 @@
+<!doctype html>
+<html lang="ru"><head><base href="https://reb8t-game-digest-19-v2-m8p4y.oakcoil4.chatgpt.site/" target="_blank">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
+<title>Зачем брендам игры? — REB8T Game Digest 19</title>
+<style>
+
+
+
+*{box-sizing:border-box}
+:root{--lime:#d9ff30;--ink:#151512}
+html{overflow-x:clip;background:#f4f3ef;color:var(--ink);font:16px Inter,Arial,sans-serif}
+body{margin:0;overflow-x:clip;background:radial-gradient(ellipse at 50% 34%,#fff 10%,#eeede8 69%,#e6e5e0)}
+button,a{color:inherit;touch-action:manipulation}
+button{border:0;background:none;padding:0;cursor:pointer;font:inherit;-webkit-tap-highlight-color:transparent}
+a{text-decoration:none}
+button:focus-visible,a:focus-visible{outline:3px solid #6a75fb;outline-offset:2px}
+svg{width:1.35em;height:1.35em;display:block}
+header,footer{width:min(92%,1450px);margin:auto;display:flex;align-items:center;justify-content:space-between;font:13px "JetBrains Mono";text-transform:uppercase;letter-spacing:.03em}
+header{height:76px;border-bottom:1px solid #18180f40}
+header img{width:110px}
+header span{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap}
+h1,h2,.face{font:normal 1em/.96 TT,sans-serif;text-transform:uppercase}
+h1{text-align:center;font-size:clamp(54px,7.3vw,110px);margin:clamp(24px,2.4vw,36px) 0 0}
+h1 i{display:inline-block;position:relative;font-style:normal;isolation:isolate}
+h1 i:after{content:'';position:absolute;inset:5% -5% 2%;z-index:-1;background:var(--lime);transform:rotate(-4deg)}
+.intro{text-align:center;line-height:1.4;font-size:clamp(15px,1.3vw,20px);margin:15px auto 24px;text-wrap:balance;padding:0 12px}
+main{overflow-x:clip}
+.machine{width:min(84vw,1160px);margin:auto;position:relative;container-type:inline-size;isolation:isolate}
+.machine:after,.machine:before{content:'';position:absolute;z-index:-1;inset:6% 9% 2%;background:#53433366;border-radius:64px;filter:blur(36px);transform:translateY(12px)}
+.machine:after{inset:auto 10% 2%;height:4%;background:#2c231ee8;filter:blur(15px)}
+.part{background-image:url(cabinet.png);background-size:100% auto;background-repeat:no-repeat;position:relative}
+.panel{height:52cqw;z-index:2;user-select:none;-webkit-user-select:none}
+.bezel{height:10cqw;background-position:center -52cqw}
+.middle{display:flow-root;z-index:1;background-size:100% 403.2258%;background-position:center 82.44681%}
+.base{height:13.2cqw;background-position:center -86.8cqw}
+.engraving{position:absolute;top:6.06cqw;left:44.4%;width:11.2%;opacity:.87;mix-blend-mode:multiply;filter:drop-shadow(0 .11cqw .06cqw #fff)}
+.labels,#reels,#locks,#filters{display:grid;position:absolute;left:14%;width:72%;grid-template-columns:repeat(3,1fr);text-align:center;align-items:center}
+.labels{top:10.76cqw;height:4.48cqw;color:#fff4df;font:1.24cqw "JetBrains Mono";letter-spacing:.05em;text-transform:uppercase}
+.labels div:before{content:'';display:inline-block;vertical-align:.13em;background:#edff36;margin-right:.65em;border-radius:50%;width:.47em;height:.47em;box-shadow:0 0 .7em #ecff2399}
+#reels{top:15.8cqw;height:20.55cqw;overflow:hidden;mask-image:linear-gradient(transparent,#000 13% 87%,transparent)}
+.reel{height:100%;min-height:0;overflow:hidden}
+.strip{height:100%}
+.face{height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.65cqw;font-size:3.58cqw;line-height:.96;color:#241e1a;letter-spacing:.005em}
+.face svg{width:6.9cqw;height:6.9cqw;transform:rotate(-7deg);color:var(--color);filter:drop-shadow(.14cqw .22cqw 0 #fffc)}
+.face svg [opacity]{fill:var(--tone);opacity:.84;transform:translate(6px,5px)}
+.reel:nth-child(1){--color:#3833ac;--tone:#939aff}
+.reel:nth-child(2){--color:#ae330e;--tone:#ff8842}
+.reel:nth-child(3){--color:#00694c;--tone:#6fdf9f}
+.face.long{font-size:3.15cqw}
+#locks{top:37.32cqw;height:3.68cqw;color:#f5ece1;font:1.13cqw "JetBrains Mono";text-transform:uppercase}
+#filters{top:42.95cqw;left:15%;width:70%;height:5.3cqw;grid-template-columns:repeat(7,1fr)}
+#filters button{position:relative;border-radius:1cqw;height:100%;width:97%;justify-self:center;padding:0 0 1.15cqw;font:bold 1.47cqw Inter;letter-spacing:-.04em}
+#filters button:hover{color:#8e421b}
+#filters button[aria-pressed=true],#filters button:active{color:#fff;padding-bottom:.3cqw;background:linear-gradient(#2f2c29,#161412);box-shadow:inset 0 .34cqw .48cqw #080807,inset 0 -.49cqw .2cqw #080705,0 .08cqw .14cqw .14cqw #160f09}
+#filters button[aria-pressed=true]:after{content:'';position:absolute;top:11%;right:10%;width:.63cqw;height:.63cqw;border-radius:50%;background:#f5ff8b;box-shadow:0 0 .7cqw .1cqw var(--lime)}
+canvas{pointer-events:none;position:absolute;left:90%;width:25%;height:67cqw;top:0}
+#lever{position:absolute;left:93.7%;width:12.5%;top:3cqw;height:37cqw;cursor:grab;touch-action:none;border-radius:5cqw}
+#lever:active{cursor:grabbing}
+#notice{position:absolute;top:52cqw;left:50%;transform:translate(-50%,-20%);width:max-content;max-width:84%;padding:10px 16px;background:var(--lime);font:14px/1.35 Inter;text-align:center;border-radius:8px;box-shadow:0 3px 14px #0005}
+#notice:empty{display:none}
+#card{width:72.4%;margin:-5.85cqw auto -4.4cqw;position:relative;background:#fffaf0;border-radius:2.1cqw;box-shadow:inset 0 0 0 1px #fffb,inset 0 2px 6px #4e391c55,0 0 0 .23cqw #1d170f;color:#181714;padding:1.85cqw 2.45cqw 1.6cqw;min-height:33cqw;display:grid;grid-template-columns:36% 1fr;gap:2.6cqw;align-items:center}
+.gallery{min-width:0;display:grid;align-self:stretch;grid-template-rows:1fr auto;gap:12px}
+.shot{display:grid;place-items:center;position:relative;min-height:34cqw;background:linear-gradient(140deg,#fff5,transparent 58%,#30291d0a),color-mix(in srgb,var(--wash) 32%,#f3eddf);border-radius:1.4cqw;overflow:hidden;cursor:zoom-in}
+.shot img{position:absolute;object-fit:contain;max-width:94%;max-height:94%;border-radius:.85cqw;filter:drop-shadow(0 6px 12px #0006)}
+.zoom{position:absolute;bottom:8px;right:8px;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#111c;color:white;font-size:13px;border:1px solid #fff4}
+.pager,.topline,.byline,.source{display:flex;align-items:center}
+.pager{justify-content:center;gap:16px;font:13px "JetBrains Mono"}
+.pager button,#close{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;border:1px solid #fff5}
+.pager button:hover,#close:hover,.shot:hover .zoom{background:var(--lime);color:#111}
+.topline{justify-content:space-between;color:#635f57;font:clamp(11px,1.15cqw,14px) "JetBrains Mono";text-transform:uppercase;letter-spacing:.025em;gap:8px}
+.topline span:first-child{color:#1d2116}
+.byline{margin:2cqw 0 .75cqw;font-size:clamp(16px,1.7cqw,20px);font-weight:bold;letter-spacing:-.025em}
+h2{font-size:clamp(40px,6cqw,73px);margin:0;line-height:.95;text-wrap:balance}
+.copy p{font-size:clamp(16px,1.55cqw,18px);line-height:1.44;letter-spacing:-.012em;color:#24221e;margin:1.2em 0 0}
+.copy p+p{margin-top:.72em}
+.source{width:fit-content;gap:7px;margin:1.5em 0 .25em;color:#161511;font:clamp(12px,1.22cqw,15px) "JetBrains Mono";text-transform:uppercase;border-bottom:1px solid #201f1b66;padding-bottom:.25em}
+.source:hover{border-color:currentColor}
+footer{padding:24px 0 32px}
+footer a:hover{text-decoration:underline}
+dialog{background:#121212;color:white;max-width:100%;max-height:100%;width:100%;height:100%;border:0;padding:16px}
+dialog[open]{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}
+dialog::backdrop{background:#121212}
+dialog img{max-width:100%;max-height:calc(100% - 130px);object-fit:contain;min-height:0;touch-action:pan-y pinch-zoom}
+dialog small{font:12px "JetBrains Mono";text-align:center}
+#close{position:absolute;top:14px;right:16px;background:#141414c9}
+@media(max-width:900px){
+#card{grid-template-columns:39% 1fr;gap:2cqw}
+.gallery{align-self:start;position:sticky;top:16px}
+.shot{min-height:45cqw}
+#locks{font-size:1.42cqw}
+.labels{font-size:1.42cqw}
+}
+@media(max-width:740px){
+header,footer{font-size:10px;letter-spacing:0}
+header{height:56px}
+header img{width:74px}
+h1{font-size:12vw}
+.intro{font-size:14px;margin:12px auto 18px;max-width:410px}
+.intro span{display:block}
+.machine{width:99vw;left:-3.6vw}
+.panel{--filter-height:clamp(73px,19.5cqw,89px);height:calc(42.2cqw + var(--filter-height) + 14px)}
+.panel:before{content:'';position:absolute;top:42.2cqw;bottom:0;left:6.65%;right:6.55%;border:1px solid #533c2a;border-radius:0 0 4cqw 4cqw;background:linear-gradient(90deg,#8c7764,#f6dec6 7%,#937861 16%,#e0caba 29%,#8d7e71 51%,#e4d6c6 73%,#847061 87%,#f6dec6 95%,#6e5948);box-shadow:inset 0 -3px 3px #241709,inset 0 1px 3px #fff}
+#filters{top:calc(42.2cqw + 6px);height:var(--filter-height);width:80%;left:10%;padding:3px;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(2,1fr);gap:3px;background:#231b13;border-radius:2cqw;box-shadow:0 1px 2px #fff,0 -1px 1px #120f0c}
+#filters button{width:100%;padding-bottom:3px;font-size:clamp(10px,2.8vw,14px);background:linear-gradient(#fdf6ed,#e9d8c0);box-shadow:inset 0 -3px 1px #9f8972,inset 0 1px 2px white}
+#filters button[aria-pressed=true]:after{width:4px;height:4px}
+#locks{top:36.1cqw;height:6cqw}
+.labels{font-size:1.95cqw;letter-spacing:0}
+#lever{left:92.5%;width:12%}
+#notice{top:100%;font-size:12px}
+#card{display:flex;flex-direction:column;padding:3.3cqw;gap:18px}
+.copy{display:contents}
+.title{order:-2;width:100%}
+.gallery{order:-1;width:100%}
+.shot{width:100%;height:min(88cqw,442px);border-radius:12px}
+.pager{margin-top:10px}
+h2{font-size:clamp(34px,10.4cqw,52px);margin-top:5px}
+.copy p{font-size:clamp(14px,3.8vw,17px);margin-top:0}
+.topline{font-size:clamp(9px,2.55vw,13px)}
+.byline{margin-top:15px}
+footer{padding:16px 0 24px}
+}
+@media(max-width:740px){.gallery{position:static;gap:0}.description{width:100%}}
+
+#back{display:inline-flex;align-items:center;gap:6px;cursor:pointer;text-transform:uppercase;font:inherit}
+#back:hover{text-decoration:underline}
+@media(max-width:740px){
+footer{flex-wrap:wrap;row-gap:16px}
+#back{order:-1;width:100%;justify-content:center;min-height:36px;font-size:12px}
+}
+.actions{display:flex;align-items:center;justify-content:space-between;margin-top:1.35em;gap:8px}
+.actions .source{margin:0}
+#copyLink{display:grid;place-items:center;min-width:36px;height:36px;border-radius:50%;border:1px solid #fff4}
+#copyLink:hover{color:var(--lime);border-color:currentColor}
+#copyInfo{font-size:13px;color:#111;line-height:1.35}
+#copyInfo input{width:100%;margin-top:8px}
+html{background:#eeeae2}
+body{background:radial-gradient(ellipse at 63% 23%,#fffdf9 0%,#f6f3eb 43%,#ebe8df 82%,#e0dbd2)}
+.face span{display:block;max-width:96%;text-wrap:balance}
+.face svg{flex-shrink:0}
+#card .pager button,#copyLink{border:1px solid #34251455;color:var(--ink)}
+#card .pager button:hover,#copyLink:hover{background:#211f19;color:var(--lime)}
+#copyInfo{position:absolute;bottom:1.1cqw;right:2cqw;max-width:56%;background:var(--lime);padding:6px;pointer-events:auto}
+#copyInfo:empty{display:none}
+#card .source:hover{background:var(--lime)}
+h1 br,.pull,.collection{display:none}
+.bulbs i,.chase i{display:block;background:radial-gradient(ellipse at 37% 22%,#fffef3 6%,#ffea8b 29%,#b47425 77%);border-radius:50%;width:.86cqw;aspect-ratio:1;box-shadow:0 0 0 .15cqw #231710,0 0 0 .24cqw #8a7965,0 0 .86cqw #f6922177}
+.bulbs i:after,.chase i:after{content:'';display:block;width:100%;height:100%;opacity:.15;background:#fffcab;border-radius:50%;box-shadow:0 0 .68cqw .38cqw #ffb000}
+.chase{display:flex;position:absolute;align-items:center;justify-content:space-between;left:28%;width:44%;top:7cqw;pointer-events:none}
+.chase i{width:1.15cqw}
+.chase i:nth-child(4){margin-right:34%}
+.chase i:after{opacity:.52}
+.panel:after{position:absolute;content:'';pointer-events:none;inset:10% 8% 15%;border-radius:2cqw;opacity:0;background:linear-gradient(110deg,transparent 20%,#fff7 45%,transparent 65%)}
+.panel.rolling:after{animation:sheen .65s ease-out both}
+@keyframes sheen{0%{transform:translateX(-22%);opacity:0}38%{opacity:.46}100%{opacity:0;transform:translateX(21%)}}
+@keyframes light{0%,100%{opacity:.1}26%,47%{opacity:1}}
+.rolling .chase i:after,.rolling .bulbs i:after{animation:light .52s var(--lag) infinite}
+.labels div.hit:before{animation:lamp .27s ease-out}
+@keyframes lamp{0%{transform:scale(2.2);opacity:1}100%{transform:scale(1)}}
+@media(min-width:950px) and (min-height:540px){
+ :root{--stage:min(65.5vw,105svh,1640px);--edge:clamp(28px,4.2vw,130px)}
+ main{position:relative;isolation:isolate;min-height:100svh;display:flex;align-items:center;justify-content:center}
+ header,footer{width:26vw;position:absolute;left:var(--edge);right:var(--edge);height:auto;padding:0;z-index:5;pointer-events:none;border:0}
+ header{top:4.5svh;justify-content:start;gap:1.3vw;height:3svh}
+ header span{position:static;transform:none;font-size:clamp(10px,.87vw,16px);border-left:1px solid #2b261b66;padding-left:1.44vw}
+ header img{width:clamp(85px,8vw,156px)}
+ footer span{display:none}footer{justify-content:end;bottom:4.2svh;font:clamp(11px,.95vw,16px) "JetBrains Mono"}
+ footer a{pointer-events:auto}
+ #back{display:none}
+ .poster{position:absolute;left:var(--edge);width:25vw;top:50%;transform:translateY(-49%)}
+ h1{text-align:left;font-size:min(10.85vw,15.2svh);line-height:.865;margin:0}
+ h1 br{display:initial}
+ h1 i{margin-top:.04em}
+ h1 i:after{inset:-1% -5% -5%;transform:rotate(-4deg);background:#d4fc1d}
+ .intro{padding:0;margin:3.85svh 0 0;max-width:22vw;text-align:left;font-size:clamp(14px,min(1.34vw,2.1svh),30px);letter-spacing:-.03em;line-height:1.27;text-wrap:pretty}
+ .collection{display:block;width:min(20vw,36svh);margin-top:3.7svh}
+ .collection>div:first-child{display:flex;justify-content:space-between;text-transform:uppercase;font:clamp(11px,.95vw,16px) "JetBrains Mono"}
+ #lamps{display:grid;grid-template-columns:repeat(var(--case-count),1fr);gap:clamp(1px,.12vw,3px);margin-top:8px}
+ #lamps i{height:clamp(13px,2.3svh,27px);background:#19181221;border-radius:2px;transform:skewX(-11deg)}
+ #lamps .on{background:#1b1916}
+ #lamps .last{background:#c9ef24;box-shadow:inset 0 0 0 1px #87951f}
+ .machine{width:var(--stage);flex:none;margin:0;left:9.55vw;height:99svh;display:flex;flex-direction:column;justify-content:center}
+ .part{flex:none}
+ .panel{height:40.56cqw;background-size:100% 78cqw}
+ .bezel{height:7.8cqw;background-size:100% 78cqw;background-position:center -40.56cqw}
+ .middle{height:calc(99svh - 58.656cqw)}
+ .base{height:10.296cqw;background-size:100% 78cqw;background-position:center -67.704cqw}
+ .engraving{top:4.55cqw;width:10%;left:45%}
+ .chase{top:5.34cqw}
+ .labels{top:8.37cqw;height:3.48cqw;font-size:1.46cqw}
+ #reels{top:12.32cqw;height:16.05cqw}
+ .face{font-size:3.35cqw;gap:.55cqw}
+ .face.long{font-size:3.12cqw}
+ .face svg{height:5.8cqw;width:5.8cqw}
+ #locks{top:29.12cqw;height:2.87cqw;font-size:1.18cqw}
+ #filters{top:33.48cqw;height:4.2cqw}
+ #filters button{font-size:1.52cqw;padding-bottom:.84cqw}
+ canvas{top:-8.77cqw}
+ #lever{top:1cqw;height:32cqw}
+ #notice{top:40cqw}
+ .pull{position:absolute;display:flex;flex-direction:column;align-items:center;top:12.7cqw;left:104%;gap:.3cqw;font:italic 3.2cqw TT;text-transform:uppercase;pointer-events:none;transition:opacity .15s}
+ .pull svg{height:10cqw;width:5cqw}
+ .pull span{transform:rotate(-10deg)}
+ .rolling .pull,.pull.hidden{opacity:0}
+ #card{position:absolute;top:-4.51cqw;bottom:-3.52cqw;left:13.8%;height:auto;margin:0;min-height:0;padding:1.76cqw 2.03cqw;border-radius:1.93cqw;gap:2.25cqw;grid-template-columns:32% 1fr;grid-template-rows:minmax(0,1fr)}
+ .gallery{height:100%;min-height:0;gap:1cqw;grid-template-rows:minmax(0,1fr) auto}
+ .shot{min-height:0;height:100%}
+ .shot img{max-height:96%;max-width:97%}
+ .copy{min-width:0;min-height:0;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+ .title{display:flex;flex-direction:column}
+ .topline{font-size:1.27cqw}
+ .byline{font-size:1.8cqw;line-height:1.15;margin:1.44cqw 0 .45cqw}
+ h2{font-size:5.25cqw;text-wrap:balance}
+ .copy p{font-size:clamp(14px,1.83cqw,26px);margin-top:1.29cqw;line-height:1.32}
+ .copy p+p{margin-top:.68em}
+ .actions{margin-top:1.3cqw}
+ .actions .source{font-size:max(11px,1.34cqw)}
+ .pager{gap:1.3cqw;font-size:max(11px,1.38cqw)}
+ .pager button,#copyLink,.zoom{width:clamp(28px,3.8cqw,48px);height:clamp(28px,3.8cqw,48px);min-width:0}
+}
+@media(prefers-reduced-motion:reduce){*,*:after,*:before{transition:none!important;animation:none!important}}
+.topline{margin-bottom:1cqw;font-weight:600;letter-spacing:0}
+.topline span:last-child{flex-shrink:0}
+.actions{justify-content:start;gap:1em}
+#copyLink{margin-left:auto}
+.copy .task b{font: .84em "JetBrains Mono";text-transform:uppercase;background:#daf847;color:#16160e;padding:.06em .32em;letter-spacing:.015em;margin-right:.16em}
+.metrics{display:flex;align-items:stretch;margin-top:1.25cqw;padding-top:1cqw;border-top:1px solid #34251444}
+.metrics>div{flex:1;padding:0 1.05cqw;border-left:1px solid #34251444}
+.metrics>div:first-child{padding-left:0;border-left:none}
+.metrics>div:last-child{padding-right:0}
+.metrics strong{display:block;font:normal 4.1cqw/1 TT;text-transform:uppercase;white-space:nowrap}
+.metrics span{display:block;font-size:1.35cqw;line-height:1.17;margin-top:.3em}
+#card.long-title h2{font-size:4.45cqw}
+@media(min-width:950px) and (min-height:540px){
+ .topline{font-size:max(11px,1.4cqw)}
+ .actions{gap:1.3cqw}
+ .intro span{display:block;margin-top:.62em}
+ .metrics span{font-size:max(11px,1.36cqw)}
+ .copy p{font-size:1.86cqw}
+ #card.has-metrics .copy p{font-size:1.81cqw}
+ #card.has-metrics .actions{margin-top:.7cqw}
+ #card.has-metrics .copy p+p{margin-top:.55em}
+ .face span{max-width:91%;letter-spacing:.025em}
+ .face{font-size:3.72cqw}
+ .face.long{font-size:3.45cqw}
+ #filters button{font-size:1.56cqw}
+ .poster{width:24.6vw}
+ header span{font-size:.9vw}
+ footer{width:24vw}
+ #score{white-space:nowrap}
+}
+@media(min-width:950px) and (max-height:680px){
+ #card{padding:1.2cqw 1.6cqw;gap:1.55cqw;grid-template-columns:29% 1fr}
+ .copy p,#card.has-metrics .copy p{font-size:max(12.5px,1.95cqw);line-height:1.24}
+ .copy p+p,#card.has-metrics .copy p+p{margin-top:.42em}
+ .actions{margin-top:.65cqw}
+ .topline{font-size:10px}
+ .metrics{margin-top:.78cqw;padding-top:.7cqw}
+ .metrics span{font-size:10px}
+ .metrics strong{font-size:3.72cqw}
+}
+@media(max-width:949px),(max-height:539px){
+ .intro{max-width:37em}
+ .metrics{margin-top:14px;padding-top:10px}
+ .metrics strong{font-size:32px}
+ .metrics span{font-size:12px}
+ .metrics div{padding:0 6px}
+ .topline{margin-bottom:10px}
+ #card.long-title h2{font-size:34px}
+ .actions{gap:10px}
+ #card .source{font-size:11px}
+}
+@media(max-width:740px){
+ .face span{max-width:86%;font-size:4.15cqw;line-height:.98}
+ .face.long span{font-size:3.83cqw}
+ .face svg{height:6.42cqw;width:6.42cqw}
+ .metrics{flex-wrap:wrap;row-gap:10px}
+ .metrics>div{min-width:42%}
+ .metrics>div:nth-child(3){padding:0;border:0}
+ .metrics strong{font-size:31px}
+ .actions{gap:8px;flex-wrap:wrap}
+ .topline{font-size:clamp(10px,2.75vw,14px)}
+ .copy p{font-size:max(15px,3.8vw)}
+ #card .source{font-size:clamp(10px,2.75vw,13px)}
+ #card .source svg{width:1em}
+}
+@media(min-width:950px) and (min-height:540px){
+ header,footer{margin:0;right:auto}
+ footer{width:24.6vw}
+ .machine{height:99svh}
+ .pull{left:103.5%}
+ #card{overflow:hidden}
+}
+@media(min-width:950px) and (min-height:540px) and (max-height:620px){
+ #card{padding:1.2cqw 1.4cqw;gap:1.3cqw;grid-template-columns:27% 1fr}
+ #card.has-metrics .copy p,.copy p{font-size:12px;line-height:1.22}
+ #card.has-metrics .metrics{padding-top:.48cqw;margin-top:.6cqw}
+ .metrics span{font-size:10px}
+ #card.has-metrics h2{font-size:4.15cqw}
+ #card.has-metrics .actions{margin-top:.35cqw}
+ .actions .source{font-size:10px}
+ .pager{gap:.65cqw}
+}
+.strip.wheel{position:relative}
+.wheel .face{position:absolute;inset:0;backface-visibility:hidden;will-change:transform,opacity}
+#filters button:active{transform:translateY(.17cqw)}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ .panel:has(#lever:hover) .pull svg{animation:invite .87s cubic-bezier(.25,.1,.25,1) alternate infinite}
+ .panel:has(#lever:hover) .chase i:after{animation:light .8s var(--lag) infinite}
+ @keyframes invite{to{transform:translateY(.7cqw)}}
+}
+.duo .shot{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1cqw}
+.duo .shot img{position:static;width:95%;height:auto;max-height:46%;object-fit:contain;filter:drop-shadow(0 3px 4px #25131225)}
+.duo .zoom{bottom:4px;right:4px}
+@media(max-width:740px){
+ .wide .shot{height:51cqw}
+ .duo .shot{height:80cqw;gap:1.55cqw}
+}
+.audio-controls{display:flex;align-items:center;gap:14px;pointer-events:auto}
+.audio-controls button{display:inline-flex;position:relative;align-items:center;gap:6px;text-transform:uppercase;min-height:40px;justify-content:center;white-space:nowrap}
+.audio-controls svg{width:20px;height:20px}
+.audio-controls b{font-weight:400}
+.audio-controls button[aria-pressed=false]{opacity:.64}
+#music.muted:after{content:'';position:absolute;left:0;top:50%;width:21px;height:2px;box-shadow:0 1px 0 #f4f3ef;background:currentColor;transform:rotate(46deg)}
+@media(min-width:950px) and (min-height:540px){
+ .audio-controls{position:absolute;left:0;top:calc(91.3svh - 20px - .65em);font:clamp(10px,.87vw,16px) "JetBrains Mono";gap:1.04vw}
+}
+@media(min-width:950px) and (max-width:1220px) and (min-height:540px),(max-width:740px){
+ .audio-controls b{display:none}
+ .audio-controls{gap:0}
+ .audio-controls button{width:38px}
+ #music.muted:after{left:9px}
+}
+@media(max-width:365px){header span{font-size:8px}header img{width:66px}}
+/* Idle lights follow an eight-beat loop. The spin has its own quicker chase. */
+@media(prefers-reduced-motion:no-preference){
+ .panel:not(.rolling):not(.holding) .chase i:after,
+ .panel:not(.rolling):not(.holding) .bulbs i:after{
+  animation:marquee 4.8s calc(-2.2s - var(--lag) * 3) ease-in-out infinite
+ }
+ .panel:not(.rolling) #locks button:nth-child(2) .bulbs{--start:.65s}
+ .panel:not(.rolling) #locks button:nth-child(3) .bulbs{--start:1.3s}
+ .panel:not(.rolling):not(.holding) .bulbs i:after{
+  animation-delay:calc(-4.2s + var(--start,0s) - var(--lag) * 1.5)
+ }
+ .panel:not(.rolling):not(.holding) #lever:before{
+  content:'';position:absolute;top:4.7cqw;left:1.2cqw;opacity:0;pointer-events:none;
+  width:3.1cqw;height:3.1cqw;background:white;
+  clip-path:polygon(47% 42%,50% 0,55% 41%,100% 50%,56% 55%,50% 100%,45% 56%,0 50%);
+  animation:glint 7.2s 1.08s ease-in-out infinite
+ }
+ .panel:not(.rolling) .pull:not(.hidden) svg{animation:nudge 7.2s 1.35s ease-in-out infinite}
+ .audio-controls button{transition:opacity .15s,transform .15s}
+ .audio-controls button:active{transform:translateY(2px)}
+ .audio-controls #music[aria-pressed=true] svg{animation:sway 1.2s ease-in-out infinite}
+ @keyframes marquee{
+  0%,32%,64%,100%{opacity:.04}
+  12%{opacity:1}
+  47%{opacity:.4}
+  84%{opacity:.18}
+ }
+ @keyframes tube{
+  0%{opacity:0;transform:translateY(-28%)}
+  13%,31%{opacity:.88}
+  46%,100%{opacity:0;transform:translateY(213%)}
+ }
+ @keyframes glint{
+  0%,14%,100%{opacity:0;transform:translate(-.6cqw,.1cqw) scale(.5) rotate(-21deg)}
+  6%{opacity:.96;transform:translate(.1cqw,-.2cqw) scale(1.15) rotate(7deg)}
+  13%{opacity:0;transform:translate(1cqw,-.4cqw) scale(.65) rotate(32deg)}
+ }
+ @keyframes nudge{0%,14%,100%{transform:none}6%{transform:translateY(.68cqw)}}
+ @keyframes sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+}
+@media(prefers-reduced-motion:no-preference) and (hover:hover) and (pointer:fine){
+ .panel:has(#lever:hover):not(.rolling):not(.holding) .chase i:after{animation:light .85s var(--lag) infinite}
+ .audio-controls button:hover{opacity:1}
+}
+
+/* A dark tube behind the collapsing picture, with a lightly etched glass face. */
+.tube{position:absolute;inset:-5.85cqw 13.8% -4.4cqw;border-radius:2.1cqw;background:radial-gradient(#1b1a16,#090806)}
+@media(min-width:950px) and (min-height:540px){.tube{inset:-4.51cqw 13.8% -3.52cqw}}
+#card:after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:repeating-linear-gradient(0deg,#63391409 0 1px,transparent 1px 3px),linear-gradient(125deg,#fff3,transparent 26%),radial-gradient(ellipse at center,transparent 60%,#74350b0d);box-shadow:inset 0 0 1.15cqw #4c280c26}
+#card .source{position:relative;cursor:pointer;min-height:2em;padding:.35em 0;white-space:nowrap}
+#card .source:before{content:'';position:absolute;inset:-.37em -.28em}
+#card .source svg{pointer-events:none}
+#card .source:active{background:var(--lime)}
+.brand-face img{width:77%;filter:drop-shadow(0 .3cqw #fff9) drop-shadow(0 0 .45cqw #ecff43)}
+#card.prize{display:flex;align-items:stretch;padding:1.75cqw}
+.voucher{width:100%;display:grid;grid-template-columns:31% 1fr;align-items:stretch;gap:2.5cqw}
+.ticket-stub{position:relative;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:2.75cqw 0;border-radius:1.4cqw;overflow:hidden;background:repeating-radial-gradient(circle at center,transparent 0 .69cqw,#5a710620 .72cqw .8cqw),var(--lime);font:1.6cqw "JetBrains Mono";text-transform:uppercase;letter-spacing:.045em}
+.channel .ticket-stub{background-color:#b1adff}
+.ticket-stub:before,.ticket-stub:after{content:'';position:absolute;border-radius:50%;width:2.2cqw;height:2.2cqw;background:#fffaf0;left:-1.1cqw;top:calc(50% - 1.1cqw)}
+.ticket-stub:after{right:-1.1cqw;left:auto}
+.ticket-stub strong{font:normal 12.6cqw/.95 TT;transform:rotate(-8deg)}
+.ticket-stub svg{width:68%;height:auto;transform:rotate(5deg)}
+.win-copy{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:1.32cqw;padding-right:.7cqw}
+.win-label{font:1.52cqw "JetBrains Mono";text-transform:uppercase;letter-spacing:.06em;background:var(--lime);padding:.12em .4em}
+.channel .win-label{background:#bab6ff}
+#card .win-copy h2{margin:0;font:normal 6.4cqw/.96 TT}
+.win-copy p{font:1.81cqw/1.29 Inter,sans-serif;letter-spacing:-.02em;margin:0;text-wrap:pretty}
+.win-actions{display:flex;gap:1.4cqw;align-items:center;flex-wrap:wrap;font:1.44cqw "JetBrains Mono";text-transform:uppercase}
+.win-actions a{padding:.75em 0}
+.win-actions a:first-child{padding:.8em .94em;border-radius:.58cqw;background:#191714;color:var(--lime)}
+.win-actions a:hover{color:#151512;background:var(--lime)}
+#fireworks{position:fixed;inset:0;z-index:20;width:100%;height:100%;pointer-events:none}
+@media(prefers-reduced-motion:no-preference){
+ .celebrating .panel.jackpot .chase i:after,.celebrating .panel.jackpot .bulbs i:after{animation:light .54s var(--lag) infinite}
+ .celebrating .brand-face img{animation:logoWin .74s ease-in-out 3 alternate}
+ @keyframes logoWin{to{transform:scale(1.09);filter:drop-shadow(0 .3cqw #fff) drop-shadow(0 0 1.25cqw #eeff01)}}
+ .celebrating .ticket-stub{isolation:isolate}
+ .celebrating .ticket-stub span:after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(115deg,transparent 32%,#fffb,transparent 65%);transform:translateX(-110%);animation:shineTicket 1.2s .26s 2}
+ @keyframes shineTicket{to{transform:translateX(110%)}}
+}
+@media(max-width:949px),(max-height:539px){
+ #card.prize{padding:3cqw}
+ .win-copy p{font-size:clamp(14px,2.1cqw,20px)}
+ .win-label,.win-actions{font-size:clamp(12px,1.7cqw,16px)}
+}
+@media(max-width:740px){
+ .voucher{display:flex;flex-direction:column;gap:5cqw}
+ .ticket-stub{height:27cqw;flex-direction:row;padding:0 4cqw;font-size:2cqw}
+ .ticket-stub strong{font-size:16cqw}
+ .ticket-stub svg{width:21cqw}
+ .win-copy{gap:3.3cqw;padding:0 1.2cqw 2cqw}
+ #card .win-copy h2{font-size:11.5cqw}
+ .win-actions{gap:1cqw;font-size:11px}
+ .win-actions a{min-height:40px;display:flex;align-items:center}
+ .win-actions a:first-child{padding:0 .6em}
+ .labels{font-size:1.83cqw}
+}
+
+.jackpot .labels div{visibility:hidden}
+.jackpot .labels:after{content:'✳   ✳   ✳   REB8T   ✳   ✳   ✳';white-space:pre;position:absolute;inset:auto 0;color:#ffef97;text-shadow:0 0 .6em #ffae00;letter-spacing:.25em}
+@media(min-width:950px) and (min-height:540px){.win-copy{gap:1.04cqw}}
+
+.meter{align-self:stretch;display:flex;flex-direction:column;justify-content:center;align-items:center;background:radial-gradient(ellipse at top,#fffbee,#eee3cd 85%);box-shadow:inset 0 2px 6px #35241463,inset 0 0 0 .28cqw #4b3b2b;border-radius:1.3cqw;font:1.55cqw "JetBrains Mono";text-transform:uppercase;gap:1.45cqw;text-align:center}
+.meter svg{width:93%;height:auto}
+.meter strong{font:normal 11cqw/.85 TT}
+.needle{transform-origin:100px 100px}
+.meter small{font-size:1.12cqw;letter-spacing:.03em}
+
+#card .forecast h2{font-size:4.85cqw;text-wrap:balance}
+@media(min-width:950px) and (min-height:540px){
+ h1{font-size:min(10.3vw,14.4svh)}
+}
+@media(max-width:740px){
+ .meter{display:grid;grid-template-columns:31% auto;grid-template-rows:auto auto auto;gap:0 3cqw;padding:3cqw;text-align:left;justify-content:center;font-size:11px}
+ .meter svg{grid-row:1/4;grid-column:1;width:100%}
+ .meter strong{font-size:11cqw;line-height:1}
+ .meter small{font-size:9px}
+ 
+ #card .forecast h2{font-size:8.35cqw}
+}
+/* Recessed holiday light strips replace the fluorescent inserts. */
+.festoon{position:absolute;left:7.03%;width:5.17%;top:24.6%;bottom:13.6%;border-radius:1.75cqw;pointer-events:none;display:flex;flex-direction:column;justify-content:space-evenly;align-items:center;background:linear-gradient(90deg,#311d13 0%,#d1af8f 5%,#5f4834 10%,#20170f 20%,#443324 49%,#160f08 79%,#a58970 89%,#eedbc9 94%,#513723 100%);box-shadow:inset 0 .45cqw .6cqw #160f08,inset 0 -.36cqw .5cqw #231710,0 0 0 .15cqw #392619}
+.festoon.right{left:auto;right:7.03%}
+.festoon:before{content:'';position:absolute;inset:-1.6cqw -.42cqw;border-radius:2cqw;z-index:-1;backdrop-filter:saturate(.06) brightness(.77)}
+.festoon:after{content:'';position:absolute;inset:.22cqw;border-radius:1.65cqw;background:linear-gradient(98deg,#ffffff19,transparent 30%,#0001 68%,#fff2);border:1px solid #fff3}
+.middle .festoon{top:-3.24cqw;bottom:-2.34cqw}
+.festoon{background:linear-gradient(90deg,#090903 0%,#d1af8f 4%,#120900a8 13%,transparent 30%,transparent 70%,#100902a8 87%,#eacfa4 96%,#24150b),var(--pine) center / 100% auto repeat-y}
+.festoon i{position:relative;width:38%;aspect-ratio:1/1.36;flex-shrink:0;transform:translate(var(--shift),9%) rotate(var(--tilt));border-radius:48% 48% 55% 55% / 27% 27% 74% 74%;background:radial-gradient(ellipse at 38% 36%,var(--bulb),#1d0902 94%);box-shadow:inset 0 0 .35cqw #080300,0 .28cqw .28cqw #060402a8}
+.festoon i:before{content:'';position:absolute;inset:-28% 17% 92%;border-radius:18%;background:repeating-linear-gradient(0deg,#401f0477 0 10%,transparent 14% 34%),linear-gradient(90deg,#291607,#ffc168 26%,#fffaca 37%,#b07b31 61%,#452005);box-shadow:0 0 0 .08cqw #25160a}
+.festoon i b{position:absolute;inset:1%;border-radius:inherit;background:radial-gradient(ellipse at center,#fff 4%,#fff6b8 18%,var(--bulb) 55%);box-shadow:0 0 .52cqw .12cqw var(--bulb),0 0 1.65cqw .6cqw var(--bulb);animation:bulb-wave 1.81818s var(--phase) infinite}
+.festoon i:after{content:'';position:absolute;inset:14% 60% 51% 16%;transform:rotate(9deg);border-radius:100%;background:#fffd}
+.machine:has(.rolling) .festoon i b,.celebrating .festoon i b{animation-duration:.91s}
+@media(prefers-reduced-motion:reduce){.festoon i b{animation-name:bulb-soft;animation-duration:4s}}
+@keyframes bulb-soft{0%,100%{opacity:.42}50%{opacity:.96}}
+@keyframes bulb-wave{0%,34%,100%{opacity:1}46%,69%{opacity:.04}76%{opacity:.75}88%{opacity:.25}}
+header,main,footer{position:relative}
+@media(min-width:950px) and (min-height:540px){
+ header,footer{position:absolute}
+}
+@media(max-width:949px),(max-height:539px){
+ .middle .festoon{top:-4.7cqw;bottom:-3.1cqw}
+}
+@media(max-width:740px){
+ .panel .festoon{top:12.4cqw;height:29.9cqw}
+ .festoon:before{inset:-.6cqw -.36cqw}
+}
+@media(prefers-reduced-motion:no-preference){
+ .machine:has(.rolling) .festoon i:before,.celebrating .festoon i:before{animation-duration:.78s}
+}
+.portfolio:after{content:'';width:.55em;height:.55em;transform:translateY(-.1em) rotate(45deg);border:solid currentColor;border-width:0 1.5px 1.5px 0;margin-right:.22em}
+.portfolio select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font:16px Inter,sans-serif}
+.portfolio:focus-within{outline:2px solid #6a75fb;outline-offset:3px}
+.portfolio:hover{background:var(--lime)}
+.metrics>div:only-child{display:flex;gap:1em;align-items:center}
+.metrics>div:only-child span{margin:0;text-wrap:pretty}
+body{background:radial-gradient(ellipse at 63% 45%,#fffbee 0%,#f8f6ec 33%,transparent 66%),linear-gradient(125deg,#f7f5ec 13%,#e9edf0 71%,#e1e9ee 90%,#efece6)}
+.poster,header,footer{z-index:4}
+@media(max-width:949px),(max-height:539px){.poster{position:relative}}
+#snow{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.machine{z-index:1}
+#snowbank{position:absolute;left:9.8%;width:80.4%;height:5.628cqw;top:2.7cqw;transform:translateY(-60%);pointer-events:none}
+@media(min-width:950px) and (min-height:540px){#snowbank{top:1.9cqw}}
+#locks label{display:flex;align-items:center;justify-content:center;position:relative;width:88%;height:100%;margin:auto;gap:.45em;font:1.28cqw "JetBrains Mono";color:#fff4df;cursor:pointer}
+#locks label.fixed,#locks label:hover,#locks label:focus-within{color:var(--lime)}
+#locks select{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer;font:16px Inter}
+.jackpot #locks{visibility:hidden}
+.studio-menu{display:flex;align-items:center;gap:1.25em;margin:2.1svh 0 0;text-transform:uppercase;font:clamp(10px,min(.89vw,1.65svh),16px) "JetBrains Mono";white-space:nowrap}
+.portfolio{position:relative;display:flex;align-items:center;gap:.65em;border-bottom:1px solid;padding:.46em 0}
+.studio-menu a{display:block;background:var(--ink);color:var(--lime);padding:.83em .91em;border-radius:.45em}
+.studio-menu a:hover{color:var(--ink);background:var(--lime)}
+@media(max-width:949px),(max-height:539px){.studio-menu{justify-content:center;margin:-.35em auto 1.4em;font-size:clamp(10px,2.8vw,13px)}}
+@media(max-width:740px){#locks label{font-size:2.05cqw}}
+#reels .face span{display:flex;align-items:center;justify-content:center;min-height:4.65cqw;max-width:90%;font:700 2.03cqw/1.09 Inter,sans-serif;letter-spacing:-.043em;text-transform:none;text-align:center;text-wrap:balance}
+#reels .face.long span{font-size:1.84cqw}
+#reels .face{gap:.85cqw}
+#reels .face svg{width:5.35cqw;height:5.35cqw}
+@media(max-width:740px){
+ #reels .face span{font-size:2.55cqw;max-width:93%;min-height:5.7cqw}
+ #reels .face.long span{font-size:2.25cqw}
+ #reels .face svg{width:6.25cqw;height:6.25cqw}
+}
+.last-case{font:1.32cqw "JetBrains Mono";text-decoration:underline;text-underline-offset:.25em}
+.welcome .ticket-stub strong{font-size:17cqw}
+@media(max-width:949px),(max-height:539px){.last-case{font-size:12px;min-height:32px}}
+@media(min-width:741px){
+ #filters{background:#140f0b;box-shadow:0 0 0 .24cqw #1a120c;border-radius:1cqw;gap:.22cqw;grid-template-columns:repeat(8,minmax(0,1fr))}
+ #filters button{width:100%;font-size:1.28cqw;letter-spacing:-.05em}
+ #filters button[aria-pressed=false]:not(:active){background:linear-gradient(90deg,#755940,#ffefdc 7%,#fffff1 10%,#fcf1e4 21%,#fff7e9 73%,#fce5cc 92%,#775e42);box-shadow:inset 0 .15cqw .15cqw #fff9,inset 0 -.28cqw .14cqw #5f4934,inset 0 -.79cqw .28cqw #b59777,inset 0 -.96cqw .1cqw #fff9e6,0 .15cqw .3cqw #0009}
+ #filters button[aria-pressed=true]:after{right:7%;top:9%;width:.47cqw;height:.47cqw}
+}
+@media(min-width:950px) and (min-height:540px){
+ #filters button[aria-pressed=false]:not(:active){padding-bottom:.65cqw}
+}
+.jackpot #locks{visibility:visible}
+.jackpot #locks label{visibility:hidden}
+.jackpot #locks label:before{content:'✦   ✦   ✦   ✦   ✦';visibility:visible;position:absolute;inset:auto 0;white-space:pre;color:#ffee92;text-shadow:0 0 .8em orange}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&amp;family=JetBrains+Mono&amp;family=Inter:wght@400;600;700&amp;display=swap">
+<style>h1,h2,.face,.pull,.metrics strong,.ticket-stub strong,#card .win-copy h2,.meter strong{font-family:Oswald,Arial,sans-serif!important;font-weight:700!important;letter-spacing:-.03em}
+h1{font-size:min(6.7vw,9.6svh)!important;line-height:1.22!important}
+h2,#card .win-copy h2{font-size:4cqw!important;line-height:1.1!important}
+.ticket-stub strong{font-size:9cqw!important}.pull{font-size:2cqw!important}.metrics strong{font-size:2.9cqw!important}
+@media(max-width:850px){h1{font-size:7vw!important}h2,#card .win-copy h2{font-size:7cqw!important}}</style></head>
+<body>
+<header><img src="brand/reb8t-logo-black.png" alt="REB8T">
+<span>Game Digest &nbsp;/&nbsp; Vol. 19</span>
+<div class="audio-controls" role="group" aria-label="Аудио">
+<button id="music" aria-label="Музыка" aria-pressed="false"></button>
+<button id="sound" aria-label="Звуки автомата" aria-pressed="true"></button>
+</div></header>
+<main>
+
+<div class="poster">
+<h1>Зачем <br>брендам <br><i>игры?</i></h1>
+<p class="intro">Как вернуть клиента в приложение или познакомить с новинкой? <span>Выбери отрасль и дёрни за рычаг.</span></p>
+<div class="collection"><div><span>Кейсов открыто</span><output id="score"></output></div><div id="lamps"></div></div>
+<div class="studio-menu"><label class="portfolio"><span>Кейсы REB8T</span><select id="portfolio" aria-label="Открыть кейс REB8T"><option value="" disabled selected>Выбери проект</option></select></label><a href="https://rebooot.me/?startProjectModal=true&amp;utm_source=game_digest&amp;utm_medium=referral&amp;utm_campaign=vol19_2026&amp;utm_content=machine_order" rel="noopener">Заказать проект ↗</a></div>
+</div>
+<div class="machine">
+<div class="part panel">
+<img class="engraving" alt="" draggable="false" src="brand/reb8t-logo-black.png">
+<div class="chase" aria-hidden="true"></div>
+<div class="labels"><div>Задача бренда</div><div>Механика</div><div>Награда</div></div>
+<div id="reels"></div>
+<div id="locks"></div>
+<div id="filters" role="group" aria-label="Отрасль"></div>
+<canvas aria-hidden="true"></canvas>
+<button id="lever" aria-label="Потянуть за рычаг" title="Потяни вниз или нажми"></button>
+<div class="pull" aria-hidden="true"><svg viewBox="0 0 62 124" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 5 Q62 39 36 113 L26 88 M36 113 L54 94"/></svg><span>Тяни</span></div>
+<div id="notice" role="status"></div>
+</div>
+<div class="part bezel"></div>
+<div class="part middle">
+<div class="tube" aria-hidden="true"></div><article id="card" aria-live="polite" aria-label="Проект"></article>
+</div>
+<div class="part base"></div>
+</div>
+</main>
+<footer><span>2026 → 2027</span><button id="back">К рычагу ↑</button><a href="https://t.me/gamify_that" rel="noopener">Геймифицируй это ↗</a></footer>
+<dialog aria-label="Галерея проекта"><button id="close" aria-label="Закрыть"></button><img alt=""><div class="pager"></div><small></small></dialog>
+<script>const projects=[{"id":"whoosh","sector":5,"brand":"Whoosh","name":"Больше лета","tags":["Увеличить частоту заказов","Опыт за поездки","Шанс на приз"],"images":[{"src":"screens/whoosh-1.jpg","credit":"Архив канала «Геймифицируй это»"},{"src":"screens/whoosh-2.jpg","credit":"Архив канала «Геймифицируй это»"},{"src":"screens/whoosh-3.jpg","credit":"Архив канала «Геймифицируй это»"},{"src":"screens/whoosh-4.jpg","credit":"Архив канала «Геймифицируй это»"},{"src":"screens/whoosh-5.jpg","credit":"Архив канала «Геймифицируй это»"}],"source":"Пост REB8T","url":"https://t.me/webzdelnya/1941","story":"За каждую поездку получаешь опыт и продвигаешься по карте. Ночью и в выходные опыта дают больше. По пути открываются розыгрыши бесплатных минут, техники Apple и путешествия.","glyphs":["scooter","path","ticket"],"task":"Удержать клиентов в конце сезона.","metrics":[["В 28 раз","окупился проект"],["524,6 тыс.","участников акции"],["На 54%","больше поездок у игроков, чем у остальных"]],"studio":true,"primary":"https://dprofile.ru/rebootme"},{"id":"city","sector":5,"brand":"Ситидрайв","name":"Миллион за километры","tags":["Увеличить частоту заказов","Билеты за километры","Шанс на приз"],"images":[{"src":"screens/city-1.jpg","credit":"Архив канала «Геймифицируй это»"}],"source":"Пост в канале","url":"https://t.me/gamify_that/5","story":"Каждый километр приносит билетики. Приводи друзей — за каждого друга получаешь ещё билетики. Каждую неделю разыгрывают миллион рублей, драйв-бонусы и промокоды. На супернеделе можно выиграть ещё и аренду авто на три дня.","glyphs":["scooter","ticket","ticket"],"task":"Увеличить число поездок, вернуть тех, кто давно не ездил, и привлечь новых водителей.","metrics":[]},{"id":"kolesiti","sector":2,"brand":"Самокат","name":"Колесити","tags":["Обучить клиентов","Гонка с препятствиями","Шанс на приз"],"images":[{"src":"screens/kolesiti-1.jpg","credit":"Архив канала «Геймифицируй это»"},{"src":"screens/kolesiti-2.jpg","credit":"Архив канала «Геймифицируй это»"},{"src":"screens/kolesiti-3.jpg","credit":"Архив канала «Геймифицируй это»"},{"src":"screens/kolesiti-4.jpg","credit":"Архив канала «Геймифицируй это»"},{"src":"screens/kolesiti-5.jpg","credit":"Архив канала «Геймифицируй это»"},{"src":"screens/kolesiti-6.jpg","credit":"Архив канала «Геймифицируй это»"}],"source":"Пост в канале","url":"https://t.me/gamify_that/77","story":"В «Колесити» за рулём велосипеда ты сам. Следишь за светофором, пропускаешь пешеходов, объезжаешь препятствия. По пути собираешь шлемы и товары партнёров. За прохождение дают билеты на розыгрыш.","glyphs":["shopping-bag-open","bicycle","ticket"],"task":"Напомнить велосипедистам, как безопасно ездить по городу.","metrics":[],"studio":true,"primary":"https://dprofile.ru/rebootme"},{"id":"samokat","sector":2,"brand":"Самокат × KTS","name":"Гастротур по Азии","tags":["Увеличить продажи","Готовка на время","Шанс на приз"],"images":[{"src":"screens/samokat-1.png","credit":"Архив подборок REB8T"},{"src":"screens/samokat-2.png","credit":"Архив подборок REB8T"},{"src":"screens/samokat-3.png","credit":"Архив подборок REB8T"}],"source":"Пост в канале","url":"https://t.me/gamify_that/116","story":"В фудтраке готовим онигири на время. За покупку тех же блюд в приложении дают усилители. Прошёл все 40 уровней — участвуешь в розыгрыше путешествия.","glyphs":["shopping-bag-open","chef-hat","ticket"],"task":"Увеличить продажи азиатской линейки Самоката.","metrics":[["1,6 млн+","игровых сессий"],["192,6 тыс.","выполненных заданий на покупку"],["47%","игроков купили товары линейки"]],"primary":"https://adpass.ru/gejmifikatsiya-s-kpi-ot-vovlechyonnosti-k-arppu-i-roi-kejs-samokata-i-kts/"},{"id":"dodo","sector":2,"brand":"Додо Пицца","name":"Башня из коробок","tags":["Скрасить ожидание","Игра на точность","Скидки и бонусы"],"images":[{"src":"screens/dodo-1.webp","credit":"Архив подборок REB8T"},{"src":"screens/dodo-2.webp","credit":"Архив подборок REB8T"}],"source":"Статья Додо","url":"https://dodobrands.io/ru/blog/article/three-question-test-dodo-pizza-gamification/","story":"Кладём коробки с пиццей друг на друга. Чем ровнее ставишь, тем выше башня и тем больше додокоинов можно забрать. В Додо заметили, что после запуска программой лояльности стали пользоваться чаще. Потом рост остановился.","glyphs":["timer","target","hand-coins"],"task":"Занять гостя, пока готовится пицца, и познакомить с программой лояльности.","metrics":[]},{"id":"ozon","sector":2,"brand":"Ozon","name":"Морковск","tags":["Увеличить продажи","Составление слов","Шанс на приз"],"images":[{"src":"screens/ozon-1.jpg","credit":"База проектов REB8T"},{"src":"screens/ozon-2.jpg","credit":"База проектов REB8T"},{"src":"screens/ozon-3.jpg","credit":"База проектов REB8T"},{"src":"screens/ozon-4.jpg","credit":"База проектов REB8T"},{"src":"screens/ozon-5.jpg","credit":"База проектов REB8T"}],"source":"Правила акции Ozon","url":"https://docs.ozon.ru/legal/promo/ozon/morkovsk25/","story":"В «Словечкино» соединяем буквы так, чтобы слова вписались в кроссворд. За уровни получаем морковки. Их же дают за покупки на Ozon. Дальше выбираем, на что их потратить — на билет для розыгрыша или на попытку в «Лукошке» с моментальными призами.","glyphs":["shopping-bag-open","puzzle-piece","ticket"],"task":"Дать покупателям повод заказать на Ozon товары, за которые начисляют морковки.","metrics":[],"hypothesis":true},{"id":"korzh","sector":3,"brand":"МегаФон","name":"КиберКоржик 2077","tags":["Вернуть клиентов","Укладка фигур","Шанс на приз"],"images":[{"src":"screens/korzh-1.jpg","credit":"Архив канала «Геймифицируй это»"},{"src":"screens/korzh-2.jpg","credit":"Архив канала «Геймифицируй это»"},{"src":"screens/korzh-3.jpg","credit":"Архив канала «Геймифицируй это»"},{"src":"screens/korzh-4.jpg","credit":"Архив канала «Геймифицируй это»"},{"src":"screens/korzh-5.jpg","credit":"Архив канала «Геймифицируй это»"},{"src":"screens/korzh-6.jpg","credit":"Архив канала «Геймифицируй это»"}],"source":"Пост в канале","url":"https://t.me/gamify_that/29","story":"Фигуры как в тетрисе, только сверху ничего не падает. Сам выбираешь, куда поставить каждую. По ходу игры строишь свой район. Каждую неделю десять лучших игроков забирают призы.","glyphs":["arrow-counter-clockwise","puzzle-piece","ticket"],"task":"Вернуть абонентов в игровой раздел МегаФона на следующей неделе.","metrics":[],"hypothesis":true},{"id":"beeline","sector":3,"brand":"Билайн","name":"Охотники на мошенников","tags":["Обучить клиентов","Найти ложь","Деньги и подарки"],"images":[{"src":"screens/beeline-1.jpg","credit":"База проектов REB8T"},{"src":"screens/beeline-2.jpg","credit":"База проектов REB8T"},{"src":"screens/beeline-3.jpg","credit":"База проектов REB8T"},{"src":"screens/beeline-4.jpg","credit":"База проектов REB8T"}],"source":"Сайт проекта","url":"https://xn--80aeikackepfddaeahf2dzczd.xn--p1ai/","story":"В Скамсити в Minecraft можно расспросить любого жителя. За каждого отвечает нейросеть. Вычисляем мошенников и получаем за это мерч и промокоды.","glyphs":["seal-check","detective","gift"],"task":"Научить абонентов распознавать уловки мошенников.","metrics":[["100+","схем обмана в игре"],["50 000+","мошенников поймано в Minecraft"]]},{"id":"gpb","sector":4,"brand":"Газпромбанк","name":"Карьерный тамагочи","tags":["Привлечь кандидатов","Серия мини-игр","Игровые награды"],"images":[{"src":"screens/gpb-1.jpg","credit":"База проектов REB8T"},{"src":"screens/gpb-2.jpg","credit":"База проектов REB8T"},{"src":"screens/gpb-3.jpg","credit":"База проектов REB8T"},{"src":"screens/gpb-4.jpg","credit":"База проектов REB8T"}],"source":"Разбор авторов","url":"https://vc.ru/design/2075446-kak-gazprombank-sozdal-hr-igru-s-tamagochi","story":"Выбираем одного из трёх персонажей и растим его от стажёра до руководителя. Ловим идеи, держим в равновесии стопку документов, планируем встречи.","glyphs":["student","game-controller","medal"],"task":"Заинтересовать студентов стажировками и работой в Газпромбанке.","metrics":[["3+ мин","в среднем на сайте"],["10%","конверсия в отправку формы"]]},{"id":"evraz","sector":4,"brand":"ЕВРАЗ","name":"Комбинат","tags":["Обучить сотрудников","Забег с вопросами","Шанс на приз"],"images":[{"src":"screens/evraz-1.jpg","credit":"База проектов REB8T"}],"source":"Разбор проекта","url":"https://t.me/bodyavprode/452","story":"Бежим по комбинату, обходим препятствия и отвечаем на вопросы о микротравмах. Лучшим игрокам достанутся подарки. А часть монет лежит прямо у препятствий. Рискнёшь ради пары лишних очков?","glyphs":["graduation-cap","path","ticket"],"task":"Научить сотрудников ЕВРАЗа действовать при микротравмах на заводе.","metrics":[]},{"id":"sudoku","sector":1,"brand":"Т-Банк","name":"Накопидоку","tags":["Продвинуть продукт","Судоку","Шанс на приз"],"images":[{"src":"screens/sudoku-1.jpg","credit":"База проектов REB8T"},{"src":"screens/sudoku-2.jpg","credit":"База проектов REB8T"},{"src":"screens/sudoku-3.jpg","credit":"База проектов REB8T"},{"src":"screens/sudoku-4.jpg","credit":"База проектов REB8T"},{"src":"screens/sudoku-5.jpg","credit":"База проектов REB8T"}],"source":"Материал банка","url":"https://www.tbank.ru/finance/blog/nakopidoku/","story":"Решаешь судоку и собираешь коллекцию для участия в розыгрыше денег. Ошибка стоит жизни. Ждать новую целый час, а за монеты можно продолжить сразу. Их дают, например, за открытие накопительного счёта.","glyphs":["credit-card","grid-four","ticket"],"task":"Познакомить клиентов с другими продуктами банка, в том числе с накопительным счётом.","metrics":[],"hypothesis":true},{"id":"quiz","sector":1,"brand":"Т-Банк","name":"Квизи","tags":["Продвинуть продукт","Викторина на время","Скидки и бонусы"],"images":[{"src":"screens/quiz-1.jpg","credit":"База проектов REB8T"},{"src":"screens/quiz-2.jpg","credit":"База проектов REB8T"},{"src":"screens/quiz-3.jpg","credit":"База проектов REB8T"},{"src":"screens/quiz-4.jpg","credit":"База проектов REB8T"}],"source":"Материал банка","url":"https://www.tbank.ru/finance/blog/quizi/","story":"Отвечаем на вопросы на время. В сундуках попадаются скидки и промокоды. На игру нужна энергия. Шесть единиц стоят 590 монет. За смену поисковика в этой версии давали 1 200. Хватит на два набора.","glyphs":["device-mobile","question","hand-coins"],"task":"Убедить игроков выбрать Яндекс основным поисковиком.","metrics":[],"hypothesis":true},{"id":"alfa","sector":1,"brand":"Альфа-Банк","name":"Суперигра","tags":["Увеличить списания бонусов","Автомат с игрушками","Шанс на приз"],"images":[{"src":"screens/alfa-1.jpg","credit":"База проектов REB8T"},{"src":"screens/alfa-2.jpg","credit":"База проектов REB8T"},{"src":"screens/alfa-3.jpg","credit":"База проектов REB8T"},{"src":"screens/alfa-4.jpg","credit":"База проектов REB8T"}],"source":"Страница банка","url":"https://alfabank.ru/lp/retail/games/supergame/","story":"Выбираем, сколько кэшбэка потратить на попытку, и тянем игрушку краном. Внутри попадаются алмазы. Три можно обменять на участие в розыгрыше 25 тысяч рублей, пять — на шанс выиграть 50 тысяч.","glyphs":["coins","joystick","ticket"],"task":"Дать клиентам повод потратить накопленный кэшбэк в приложении банка.","metrics":[],"hypothesis":true},{"id":"mentos","sector":6,"brand":"Mentos × Fanta","name":"Конфета, которая притворяется газировкой","tags":["Продвинуть продукт","Запуск автомата рычагом","Без награды"],"images":[{"src":"screens/mentos-1.webp","credit":"Архив подборок REB8T"}],"source":"Пост в канале","url":"https://t.me/gamify_that/193","story":"После ролика игроку предлагают потянуть за рычаг и «создать» конфеты Mentos Fanta. Финальная кнопка ведёт в интернет-магазин.","glyphs":["shooting-star","joystick","flag"],"task":"Познакомить молодёжь во Вьетнаме с новым вкусом Mentos Fanta.","metrics":[["4%","переходов при ориентире 1%"],["14%","вовлечённость при ориентире 5%"],["+50%","к плану выручки через 3 месяца"]],"primary":"https://www.digitalturbine.com/case-studies/mentos-fanta-gamified-campaign"},{"id":"reeses","sector":6,"brand":"Reese’s × Scream 7","name":"Колесо у полки","tags":["Увеличить продажи","Колесо удачи","Шанс на приз"],"images":[{"src":"screens/reeses-1.png","credit":"Архив подборок REB8T"},{"src":"screens/reeses-2.png","credit":"Архив подборок REB8T"},{"src":"screens/reeses-3.png","credit":"Архив подборок REB8T"}],"source":"Кейс Campaignware","url":"https://www.campaignware.com/case-studies/reeses-x-scream-7-retail-campaign","story":"Первое вращение доступно по QR-коду в магазине. Покупаем Reese’s, загружаем чек. После проверки можно снова крутить колесо и участвовать в розыгрыше крупных призов.","glyphs":["shopping-bag-open","spinner","ticket"],"task":"Подтолкнуть к покупке Reese’s прямо у полки в магазине.","metrics":[["Тысячи","сканирований QR-кода"],["Сотни","проверенных чеков"]]},{"id":"kitkat","sector":6,"brand":"KitKat","name":"Проверь, не украдена ли твоя шоколадка","tags":["Защитить репутацию","Проверка номера партии","Личный результат"],"images":[{"src":"screens/kitkat-1.jpg","credit":"Архив подборок REB8T"}],"source":"Пост в канале","url":"https://t.me/gamify_that/132","story":"У KitKat украли грузовик с 413 793 батончиками. На сайте можно ввести номер партии со своей упаковки и узнать, не ешь ли ты батончик из украденной партии.","glyphs":["seal-check","magnifying-glass","seal-check"],"task":"Сохранить доверие к KitKat после кражи партии шоколада.","metrics":[["2,2 млн+","взаимодействий с трекером"],["800 млн+","охват публикаций в СМИ"]],"primary":"https://www.bursonglobal.com/work/global/the-kitkat-heist"},{"id":"king","sector":2,"brand":"Бургер Кинг × KTS","name":"Кинг Ран","tags":["Скрасить ожидание","Забег со сбором блюд","Скидки и бонусы"],"glyphs":["timer","path","hand-coins"],"images":[{"src":"screens/king-1.png","credit":"Архив подборок REB8T"},{"src":"screens/king-2.png","credit":"Архив подборок REB8T"}],"source":"Пост в канале","url":"https://t.me/gamify_that/207","task":"Занять гостя, пока готовят заказ, и дать повод прийти ещё раз.","story":"Ведём сотрудника по трём дорожкам и собираем блюда из своего заказа. На всё минута и три жизни. На финише выбираем один из двух купонов. Потратить его можно в течение десяти дней.","metrics":[["1 млн+","игроков за три месяца"],["90%+","начавших дошли до конца"]],"primary":"https://kts.tech/posts/king-ran-burger-king"},{"id":"prizecity","sector":1,"brand":"Т-Банк","name":"Призоград","tags":["Увеличить продажи","Билеты за задания","Шанс на приз"],"glyphs":["credit-card","ticket","ticket"],"images":[{"src":"screens/prizecity-1.jpg","credit":"Канал «Геймифицируй это»"},{"src":"screens/prizecity-2.jpg","credit":"Канал «Геймифицируй это»"},{"src":"screens/prizecity-3.jpg","credit":"Канал «Геймифицируй это»"},{"src":"screens/prizecity-4.jpg","credit":"Канал «Геймифицируй это»"},{"src":"screens/prizecity-5.jpg","credit":"Канал «Геймифицируй это»"},{"src":"screens/prizecity-6.jpg","credit":"Канал «Геймифицируй это»"},{"src":"screens/prizecity-7.jpg","credit":"Канал «Геймифицируй это»"}],"source":"Пост в канале","url":"https://t.me/gamify_that/150","task":"Увеличить число покупок через сервисы «Города» в Т-Банке.","story":"За покупку от 500 рублей в «Городе» и другие задания банк выдаёт билеты. Чем их больше, тем выше шанс выиграть один из 6 000 призов. Главный — четыре миллиона рублей на счёт.","metrics":[],"hypothesis":true},{"id":"karma","sector":4,"brand":"МТС","name":"МТС Карма","tags":["Собрать отзывы","Украшение общей ёлки","Игровые награды"],"glyphs":["hand-heart","users-three","medal"],"images":[{"src":"screens/karma-1.png","credit":"Архив подборок REB8T"}],"source":"Блог МТС","url":"https://habr.com/ru/companies/ru_mts/articles/960552/","task":"Помочь сотрудникам чаще давать друг другу обратную связь.","story":"В декабре в сервисе «МТС Карма» появилась общая ёлка. Пишешь отзыв коллеге или отвечаешь на короткий опрос — получаешь игрушку. Украшают одну ёлку всей компанией.","metrics":[["+46%","к месячной аудитории сервиса"],["+22,5%","к числу отзывов коллегам"]],"layout":"wide"},{"id":"ingo","sector":5,"brand":"INGO","name":"Литры за игру","tags":["Вернуть клиентов","Серия мини-игр","Деньги и подарки"],"glyphs":["arrow-counter-clockwise","game-controller","gift"],"images":[{"src":"screens/ingo-1.webp","credit":"Архив подборок REB8T"}],"source":"Пост в канале","url":"https://t.me/gamify_that/165","task":"Дать водителям повод вернуться на заправку.","story":"За заправку дают попытки в играх. В одной собираешь значки в ряд, в другой забрасываешь мяч в корзину. Выигранные литры сразу попадают на счёт.","metrics":[["3,1 часа","в игре на участника за 30 дней"],["+20%","продажи у игроков в сравнении с остальными"]],"primary":"https://flarie.com/cases/ingo","layout":"wide"},{"id":"coke","sector":6,"brand":"Coca-Cola","name":"Coca-Cola World","tags":["Продвинуть продукт","Музыкальные мини-игры","Шанс на приз"],"glyphs":["device-mobile","music","ticket"],"images":[{"src":"screens/coke-1.webp","credit":"Архив подборок REB8T"},{"src":"screens/coke-2.webp","credit":"Архив подборок REB8T"},{"src":"screens/coke-3.webp","credit":"Архив подборок REB8T"}],"source":"Пост в канале","url":"https://t.me/gamify_that/163","task":"Привести покупателей Coca-Cola в Coke Studio.","story":"Код под крышкой открывает вход. Бежим по городу, отвечаем на вопросы о музыке, угадываем слова песен. Лучшие за неделю получают призы. А в студии можно собрать свой трек и выложить его в соцсети.","metrics":[["50 тыс.+","сканирований QR-кода"],["35 тыс.+","посетителей"]],"primary":"https://narsunstudios.com/en/blog/behind-coca-cola-world-reimagining-product-packaging","layout":"duo"},{"id":"comcast","sector":3,"brand":"Comcast Business","name":"Game the Green","tags":["Продвинуть продукт","Прогноз на точность","Шанс на приз"],"glyphs":["device-mobile","target","ticket"],"images":[{"src":"screens/comcast-1.png","credit":"Архив подборок REB8T"}],"source":"Кейс на Clio","url":"https://clios.com/winners-gallery/details/204932","task":"Показать зрителям турнира по гольфу, как быстро работает связь на поле.","story":"Перед ударом на 17-й лунке отмечаешь, где приземлится мяч. Чем точнее прогноз, тем больше очков. У лучших игроков был шанс самим сыграть на этом поле.","metrics":[["7 200+","прогнозов"],["16 мин","в среднем на участника"]],"layout":"wide"},{"id":"calendar","sector":4,"brand":"Коллегция × Авито","name":"Идеальный рабочий день","tags":["Продвинуть HR-бренд","Тест на типаж","Личный результат"],"glyphs":["medal","question","seal-check"],"images":[{"src":"screens/calendar-1.jpg","credit":"Канал «Геймифицируй это»"},{"src":"screens/calendar-2.jpg","credit":"Канал «Геймифицируй это»"},{"src":"screens/calendar-3.jpg","credit":"Канал «Геймифицируй это»"},{"src":"screens/calendar-4.jpg","credit":"Канал «Геймифицируй это»"},{"src":"screens/calendar-5.jpg","credit":"Канал «Геймифицируй это»"}],"source":"Пост в канале","url":"https://t.me/gamify_that/141","task":"Собрать голоса за Авито в рейтинге работодателей на hh.ru.","story":"Заполняем календарь идеального рабочего дня. Встречи и дела в расписании определяют, кто ты из коллег. В финале получаем свой типаж, а рядом с результатом — приглашение проголосовать за работодателя.","metrics":[],"layout":"duo"},{"id":"loyalife","sector":1,"brand":"Loyalife","name":"На что потратить баллы","tags":["Увеличить списания бонусов","Игры на удачу","Шанс на приз"],"glyphs":["coins","spinner","ticket"],"images":[{"src":"screens/loyalife-1.webp","credit":"Пример интерфейса платформы Loyalife"}],"source":"Пост в канале","url":"https://t.me/gamify_that/176","task":"Увеличить долю баллов, которые клиенты тратят.","story":"За 1 500 баллов можно стереть слой на карточке, за 2 000 — бросить кубик, за 6 000 — крутануть колесо. На экране пример интерфейса Loyalife.","metrics":[["63%","списаний прошли через игры"],["120 тыс.+","активных игроков в месяц"]],"primary":"https://www.xoxoday.com/loyalife/case-studies/banking-gamified-rewards-accrual"},{"id":"kia","sector":5,"brand":"Kia","name":"Kia Squares","tags":["Привлечь на сайт","Розыгрыш по счёту","Шанс на приз"],"glyphs":["device-mobile","grid-four","ticket"],"images":[{"src":"screens/kia-1.jpg","credit":"Архив подборок REB8T"}],"source":"Пост в канале","url":"https://t.me/gamify_that/158","task":"Привести зрителей Супербоула на сайт Kia во время матча.","story":"Выбираем клетку на поле. Номера раздают случайно. В конце каждой четверти счёт матча определяет выигрышную клетку. Среди тех, кто её выбрал, разыгрывают автомобиль.","metrics":[["565 556","визитов на сайт Kia"],["86,8 млн","показов в соцсетях"]],"primary":"https://dng.com/work/kia-squares-the-game-within-the-big-game","layout":"wide"},{"id":"tesco","sector":2,"brand":"Tesco","name":"С карточки в приложение","tags":["Привлечь в приложение","Скретч-карта","Скидки и бонусы"],"glyphs":["device-mobile","cards","hand-coins"],"images":[{"src":"screens/tesco-1.jpg","credit":"Канал «Геймифицируй это»"}],"source":"Пост в канале","url":"https://t.me/gamify_that/189","task":"Перевести владельцев пластиковой Clubcard в приложение.","story":"За покупку на кассе дают бумажную карточку с уникальным QR-кодом. Сканируем его и стираем защитный слой уже в телефоне. Под ним — баллы, купоны или призы.","metrics":[["2 млн+","карт сыграно за три месяца"],["100 тыс.+","скачиваний приложения за три месяца"]],"primary":"https://neoday.com/case-studies/moving-the-tesco-customer-from-plastic-to-digital"},{"id":"kiba","sector":3,"brand":"МТС","name":"КИБА","tags":["Вернуть клиентов","Серия игр без ошибок","Игровые награды"],"glyphs":["arrow-counter-clockwise","game-controller","medal"],"images":[{"src":"screens/kiba-1.jpg","credit":"База проектов REB8T"},{"src":"screens/kiba-2.jpg","credit":"База проектов REB8T"},{"src":"screens/kiba-3.jpg","credit":"База проектов REB8T"}],"source":"Открыть игру","url":"https://t.me/KibaGameBot","task":"Вернуть пользователей в игру МТС в Telegram.","story":"В режиме «Приключения» нужно выиграть несколько мини-игр подряд. Чем выше сложность, тем длиннее серия. Ошибся один раз — начинай сначала. За победу дают монеты и аксессуары для персонажа.","metrics":[],"layout":"duo","hypothesis":true},{"id":"maggi","sector":6,"brand":"Maggi","name":"Лапша по погоде","tags":["Продвинуть продукт","Нажатия на скорость","Игровые награды"],"glyphs":["device-mobile","hand-pointing","medal"],"images":[{"src":"screens/maggi-1.jpg","credit":"Канал «Геймифицируй это»"}],"source":"Пост в канале","url":"https://t.me/gamify_that/175","task":"Познакомить покупателей на Филиппинах с лапшой Kari.","story":"За окном дождь — в рекламе тоже. За 20 секунд надо накормить героя. Нажимаем на миски с лапшой и набираем очки. Между нажатиями узнаём, какие специи в составе.","metrics":[["9,3 млн","показов"],["16 сек","среднее время игры"],["0,93%","доля переходов"]],"primary":"https://anymindgroup.com/case-study/playable-ad-experience","layout":"wide"},{"id":"avito","sector":4,"brand":"Авито × FU2RE","name":"День программиста","tags":["Привлечь кандидатов","Поиск мини-игр","Шанс на приз"],"glyphs":["student","magnifying-glass","ticket"],"images":[{"src":"screens/avito-1.jpg","credit":"Архив подборок REB8T"},{"src":"screens/avito-2.jpg","credit":"Архив подборок REB8T"},{"src":"screens/avito-3.jpg","credit":"Архив подборок REB8T"}],"source":"Кейс FU2RE","url":"https://fu2re.ru/case-avito-dev-day.html","task":"Заинтересовать разработчиков работой в Авито.","story":"За ярлыками на рабочем столе из 2006 года спрятали игры и материалы команды. Угадываем звук модема, играем в фишки. Призы достаются первым 30 игрокам в рейтинге.","metrics":[["855","регистраций за неделю"],["10 497","игровых попыток за неделю"]],"layout":"duo","hypothesis":true},{"id":"cathay","sector":5,"brand":"Cathay Pacific","name":"Змейка к Новому году","tags":["Повысить узнаваемость","Змейка","Шанс на приз"],"glyphs":["shooting-star","path","ticket"],"images":[{"src":"screens/cathay-1.webp","credit":"Архив подборок REB8T"}],"source":"Кейс Flarie","url":"https://flarie.com/cases/cathaylunar","task":"Напомнить пассажирам о Cathay Pacific в канун лунного Нового года.","story":"К году Змеи авиакомпания запустила браузерную «Змейку». Собираем значки, обходим препятствия и растим счёт. Лучшие игроки попадают в розыгрыш призов авиакомпании.","metrics":[["28 000","игроков за 15 дней"],["6 мин+","среднее время игры"]],"layout":"wide"},{"id":"newbalance","sector":2,"brand":"New Balance","name":"Fresh Foam Cloud Jumper","tags":["Продвинуть продукт","Прыжки по платформам","Без награды"],"glyphs":["device-mobile","rocket-launch","flag"],"images":[{"src":"screens/newbalance-1.png","credit":"Архив подборок REB8T"}],"source":"Пост в канале","url":"https://t.me/gamify_that/177","task":"Показать, как пружинит подошва Fresh Foam.","story":"Кролик Newbie прыгает с облака на облако. Фиолетовые подбрасывают его выше. Упал — можно сыграть ещё раз или перейти в магазин за кроссовками.","metrics":[["83%","сыграли ещё раз после проигрыша"],["21 сек","среднее время игры"]],"layout":"wide"},{"id":"oreo","sector":6,"brand":"OREO","name":"Коллекция на печенье","tags":["Увеличить продажи","Сбор коллекции","Шанс на приз"],"glyphs":["shopping-bag-open","cards","ticket"],"images":[{"src":"screens/oreo-1.jpg","credit":"Архив подборок REB8T"}],"source":"Пост в канале","url":"https://t.me/gamify_that/147","task":"Дать покупателю повод взять ещё одну пачку печенья.","story":"На печенье OREO выдавили 16 разных персонажей. В пачку положили ещё и коллекционную карточку. Интереснее всего после покупки — кто попался? Нашёл самого редкого, Мью, — можешь участвовать в розыгрыше призов.","metrics":[],"layout":"wide","hypothesis":true},{"id":"associations","sector":1,"brand":"Альфа-Банк","name":"Ассоциации","tags":["Вернуть клиентов","Слова по подсказкам","Шанс на приз"],"glyphs":["arrow-counter-clockwise","question","ticket"],"task":"Вернуть в приложение тех, кто давно в него не заходил.","story":"Каждый день загадываем три слова. На экране — россыпь ассоциаций. Если ответ близко, игра подскажет, что уже тепло. Угадал слово — забирай десять звёзд. На них можно купить ещё слова или выбрать приз для розыгрыша.","metrics":[["21,3 млн","входов в игру за 215 дней"],["4,5 мин","в среднем за один визит"]],"source":"Статья REB8T","url":"https://dsgners.ru/reboot/38822-tsepnaya-reaktsiya-kak-odna-mehanika-svyazala-millionyi-klientov-s-servisami-alfa-banka","images":[{"src":"screens/associations-slide-24-0.webp","credit":"REB8T · Ассоциации"},{"src":"screens/associations-slide-24-2.webp","credit":"REB8T · Ассоциации"},{"src":"screens/associations-slide-24-1.webp","credit":"REB8T · Ассоциации"},{"src":"screens/associations-slide-24-3.webp","credit":"REB8T · Ассоциации"},{"src":"screens/associations-slide-24-4.webp","credit":"REB8T · Ассоциации"}],"studio":true,"layout":"portrait","primary":"https://dprofile.ru/case/167354/associacii-igra-dlia-alfa-banka"},{"id":"alchemy","sector":1,"brand":"Альфа-Банк","name":"Алхимия акций","tags":["Вернуть клиентов","Смешивание элементов","Шанс на приз"],"glyphs":["trend-up","stack","ticket"],"task":"Вернуть тех, кто перестал инвестировать, и привлечь новичков.","story":"Как собрать кита из воды, огня, льда и земли? На 26-м уровне на это уходило 15–35 минут. Открываешь рецепты, узнаёшь про инвестиции. Для участия в розыгрыше нужен брокерский счёт.","metrics":[["+70%","к плану по регистрациям новых пользователей"],["+48%","к плану по возврату неактивных клиентов"]],"source":"Статья REB8T","url":"https://dsgners.ru/reboot/17938-alhimiya-aktsiy-kak-prevratit-bankovskuyu-rutinu-v-igrovoy-hit","images":[{"src":"screens/alchemy-1.webp","credit":"REB8T · Алхимия акций"},{"src":"screens/alchemy-2.webp","credit":"REB8T · Алхимия акций"},{"src":"screens/alchemy-3.webp","credit":"REB8T · Алхимия акций"}],"studio":true,"layout":"duo","primary":"https://dprofile.ru/case/147627/alximiia-akcii-igra-dlia-alfa-bank"},{"id":"stocks","sector":1,"brand":"Альфа-Банк","name":"В поисках акций","tags":["Вернуть клиентов","Поиск предметов","Шанс на приз"],"glyphs":["trend-up","magnifying-glass","ticket"],"task":"Вернуть клиентов к сделкам на брокерском счёте.","story":"На иллюстрациях спрятали ценные бумаги и секретные предметы. Собираешь фрагменты истории и попадаешь в розыгрыш. Часть заданий выполняешь на брокерском счёте.","metrics":[["21%","неактивных клиентов банка зашли в игру"],["≈70 тыс.","игроков выполнили задания банка"]],"source":"Кейс на Dprofile","url":"https://dprofile.ru/case/92507/alfa-bank-igra-v-poiskax-akcii","images":[{"src":"screens/stocks-slide-35-0.webp","credit":"REB8T · В поисках акций"},{"src":"screens/stocks-slide-35-1.webp","credit":"REB8T · В поисках акций"},{"src":"screens/stocks-slide-35-4.webp","credit":"REB8T · В поисках акций"},{"src":"screens/stocks-slide-35-5.webp","credit":"REB8T · В поисках акций"},{"src":"screens/stocks-slide-35-3.webp","credit":"REB8T · В поисках акций"}],"studio":true,"layout":"portrait"},{"id":"detective","sector":1,"brand":"Альфа-Банк","name":"Семейный детектив","tags":["Получить заявки","Визуальные загадки","Шанс на приз"],"glyphs":["credit-card","detective","ticket"],"task":"Увеличить число карт, которые клиенты оформляют к семейному счёту.","story":"В каждой из 15 комнат три загадки про семейные траты. Правильный ответ даёт звезду. Для участия в розыгрыше нужны 25 звёзд и карта к семейному счёту.","metrics":[["1,8 млн","человек сыграли за 49 дней"],["24%","игроков дошли до финала"]],"source":"Кейс на Dprofile","url":"https://dprofile.ru/case/135103/semeinyi-detektiv-igra-dlia-alfa-bank","images":[{"src":"screens/detective-slide-40-0.webp","credit":"REB8T · Семейный детектив"},{"src":"screens/detective-slide-40-2.webp","credit":"REB8T · Семейный детектив"},{"src":"screens/detective-slide-40-1.webp","credit":"REB8T · Семейный детектив"}],"studio":true,"layout":"wide"},{"id":"flow","sector":1,"brand":"Альфа-Банк","name":"В потоке","tags":["Получить заявки","Соединение линий","Скидки и бонусы"],"glyphs":["credit-card","path","hand-coins"],"task":"Увеличить число кредитов, которые предприниматели оформляют в Альфа-Банке.","story":"Соединяешь кассы чековой лентой. По пути узнаёшь, какие кредиты банк даёт бизнесу. За прохождение получаешь от 500 до 50 000 баллов программы «Деньги сверху».","metrics":[["4%","конверсия в оформление кредитного продукта"],["53 507","предпринимателей сыграли"]],"source":"Кейс на Dprofile","url":"https://dprofile.ru/case/101934/alfa-bank-igra-v-potoke","images":[{"src":"screens/flow-slide-42-1.webp","credit":"REB8T · В потоке"},{"src":"screens/flow-slide-42-2.webp","credit":"REB8T · В потоке"},{"src":"screens/flow-slide-42-3.webp","credit":"REB8T · В потоке"}],"studio":true,"layout":"portrait"},{"id":"ladder","sector":1,"brand":"Альфа-Банк","name":"Лестница","tags":["Обучить клиентов","Квизы и сбор слов","Скидки и бонусы"],"glyphs":["rocket-launch","puzzle-piece","hand-coins"],"task":"Помочь предпринимателям освоить банк после открытия счёта.","story":"Каждый день открывалась новая ступень. Сначала знакомишься с сервисом, потом отвечаешь на вопросы и пробуешь его в приложении. За это банк начисляет баллы.","metrics":[["+3%","к активации новых клиентов по сравнению с контрольной группой"],["1 754 из 2 569","клиентов выполнили задание банка"]],"source":"Кейс на Dprofile","url":"https://dprofile.ru/case/109666/alfa-bank-igra-lestnica","images":[{"src":"screens/ladder-slide-43-4.webp","credit":"REB8T · Лестница"},{"src":"screens/ladder-slide-43-5.webp","credit":"REB8T · Лестница"},{"src":"screens/ladder-slide-43-2.webp","credit":"REB8T · Лестница"},{"src":"screens/ladder-slide-43-3.webp","credit":"REB8T · Лестница"}],"studio":true,"layout":"wide"},{"id":"samolet","sector":4,"brand":"Самолёт","name":"Самолёт Сити","tags":["Обучить сотрудников","Сюжетные задания","Игровые награды"],"glyphs":["graduation-cap","check-square","medal"],"task":"Помочь сотрудникам освоить весь девелоперский цикл и регламенты «Самолёта».","story":"В роли помощника руководителя проекта ты разбираешь с архитекторами и проектировщиками, какие документы нужны на каждом этапе и как проверяют качество работ. Сдаёшь тест — район на карте растёт.","metrics":[["97%","участников фокус-группы хотели бы так изучать и другие темы"]],"source":"Пост REB8T","url":"https://t.me/webzdelnya/1184","images":[{"src":"screens/samolet-slide-47-3.webp","credit":"REB8T · Самолёт Сити"},{"src":"screens/samolet-slide-47-0.webp","credit":"REB8T · Самолёт Сити"},{"src":"screens/samolet-slide-47-2.webp","credit":"REB8T · Самолёт Сити"},{"src":"screens/samolet-slide-47-1.webp","credit":"REB8T · Самолёт Сити"},{"src":"screens/samolet-slide-47-4.webp","credit":"REB8T · Самолёт Сити"}],"studio":true,"layout":"duo","primary":"https://dprofile.ru/case/157366/samolet-siti-biznes-simuliator"},{"id":"space","sector":4,"brand":"Газпром нефть","name":"Звёздный бизнес","tags":["Обучить сотрудников","Сюжет с развилками","Без награды"],"glyphs":["graduation-cap","path","flag"],"task":"Научить руководителей АЗС управлять станцией как собственным бизнесом.","story":"У Красной Шапочки на другой планете своя пирожковая. Ты помогаешь ей нанять стажёра, распределить ресурсы и подготовиться к проверке. От твоих решений зависит, чем закончится история.","metrics":[],"source":"Статья REB8T","url":"https://dsgners.ru/reboot/11161-krasnaya-shapochka-v-kosmose-geymifikatsiya-obucheniya-dlya-rukovoditeley-azs-gazprom-neft","images":[{"src":"screens/space-slide-49-0.webp","credit":"REB8T · Звёздный бизнес"},{"src":"screens/space-slide-49-1.webp","credit":"REB8T · Звёздный бизнес"}],"studio":true,"layout":"duo","primary":"https://dprofile.ru/case/120787/zvezdnyi-biznes-onbordingovaia-igra"},{"id":"gold","slide":21,"studio":true,"name":"Золотая лихорадка","brand":"Альфа-Банк","sector":1,"tags":["Продвинуть продукт","Мини-игры и голосование","Шанс на приз"],"glyphs":["target","coins","ticket"],"task":"Дать клиентам повод попробовать сервисы банка и партнёров.","story":"Золото дают за мини-игры и задания, например за оплату услуг. Дальше решают все вместе. Разыграть накопленное прямо сейчас или подождать, пока призовой фонд подрастёт?","metrics":[],"url":"https://alfabank.ru/lp/retail/games/goldrush/","source":"Источник","images":[{"src":"screens/gold-slide-21-0.webp","credit":"REB8T · Золотая лихорадка"}],"layout":"wide","primary":"https://dprofile.ru/rebootme"},{"id":"warm","slide":25,"studio":true,"name":"Ассоциации 2","brand":"Альфа-Банк","sector":1,"tags":["Вернуть клиентов","Слова по подсказкам","Шанс на приз"],"glyphs":["target","question","ticket"],"task":"Вернуть клиентов в Альфа-Инвестиции и помочь новичкам открыть брокерский счёт.","story":"Угадываешь слово по подсказкам «теплее» и «холоднее». Звёзды за задания банка можно потратить на участие в розыгрыше. Ниже — первые результаты.","metrics":[["66,7%","игроков без счёта открыли его по заданию"],["23%","игроков отгадали больше 100 слов"]],"url":"https://dprofile.ru/rebootme","source":"REB8T на Dprofile","images":[{"src":"screens/warm-slide-25-0.webp","credit":"REB8T · Ассоциации 2"}],"layout":"wide"},{"id":"champions","slide":26,"studio":true,"name":"Путь чемпионов","brand":"BetBoom","sector":7,"tags":["Вовлечь подписчиков","Спортивный прогноз","Шанс на приз"],"glyphs":["target","trophy","ticket"],"task":"Поддерживать активность в телеграм-канале весь сезон Лиги чемпионов.","story":"Угадываешь счёт матча и кто забьёт первым. За верный прогноз получаешь баллы. Ещё больше дают за комментарии в канале. Призы забирают лидеры рейтинга.","metrics":[],"url":"https://dprofile.ru/rebootme","source":"REB8T на Dprofile","images":[{"src":"screens/champions-slide-26-6.webp","credit":"REB8T · Путь чемпионов"},{"src":"screens/champions-slide-26-3.webp","credit":"REB8T · Путь чемпионов"},{"src":"screens/champions-slide-26-2.webp","credit":"REB8T · Путь чемпионов"},{"src":"screens/champions-slide-26-4.webp","credit":"REB8T · Путь чемпионов"},{"src":"screens/champions-slide-26-5.webp","credit":"REB8T · Путь чемпионов"}],"layout":"portrait"},{"id":"birthday","slide":27,"studio":true,"name":"REB8T 3 Years Game","brand":"REB8T","sector":7,"tags":["Вовлечь подписчиков","Стрельба по шарам","Шанс на приз"],"glyphs":["target","target","ticket"],"task":"Проверить, станут ли читатели чаще комментировать посты.","story":"На день рождения студии мы давали очки за стрельбу по шарам, реакции и комментарии. Подарки обещали всем. Отдельные призы — лидеру рейтинга и ещё пятерым участникам по жребию.","metrics":[["7 → 132","комментарии за месяц"],["5 → 24","авторы комментариев"]],"url":"https://t.me/webzdelnya/1794","source":"Пост в канале","images":[{"src":"screens/birthday-slide-27-3.webp","credit":"REB8T · REB8T 3 Years Game"},{"src":"screens/birthday-slide-27-1.webp","credit":"REB8T · REB8T 3 Years Game"},{"src":"screens/birthday-slide-27-2.webp","credit":"REB8T · REB8T 3 Years Game"},{"src":"screens/birthday-slide-27-4.webp","credit":"REB8T · REB8T 3 Years Game"}],"layout":"portrait","primary":"https://dprofile.ru/rebootme"},{"id":"capulco","slide":28,"studio":true,"name":"El Capulco","brand":"El Capulco","sector":6,"tags":["Продвинуть продукт","Колесо удачи","Шанс на приз"],"glyphs":["target","spinner","ticket"],"task":"Познакомить аудиторию с новым продуктом El Capulco.","story":"Крутишь колесо и узнаёшь, что выпало. В одном секторе — мини-игра, в другом — задание, в третьем — подарок. Между попытками можно заглянуть в материалы о новинке.","metrics":[],"images":[{"src":"screens/capulco-slide-28-0.webp","credit":"REB8T · Курортное колесо"}],"layout":"portrait"},{"id":"chery","slide":29,"studio":true,"name":"Пары в дорогу","brand":"Ситидрайв","sector":5,"tags":["Продвинуть продукт","Поиск пар","Скидки и бонусы"],"glyphs":["target","cards","hand-coins"],"task":"Рассказать водителям, как пять дней ездить по платным дорогам бесплатно.","story":"Собираешь в дорогу вещи по парам. Нашёл две одинаковые — открылась подсказка об условиях акции или машине CHERY. В конце можно забрать промокод на поездку.","metrics":[],"url":"https://citydrive.ru/upload/files/game_chery.pdf","source":"Источник","images":[{"src":"screens/chery-slide-29-3.webp","credit":"REB8T · Ситидрайв × CHERY"},{"src":"screens/chery-slide-29-1.webp","credit":"REB8T · Ситидрайв × CHERY"}],"layout":"portrait","primary":"https://dprofile.ru/rebootme"},{"id":"ninja","slide":30,"studio":true,"name":"Альфа-Ниндзя","brand":"Альфа-Банк","sector":1,"tags":["Продвинуть продукт","Разрезание предметов","Шанс на приз"],"glyphs":["target","lightning","ticket"],"task":"Знакомить разные группы клиентов с продуктами банка.","story":"Разрезаешь предметы пальцем и набираешь очки. В одной из версий можно было выиграть деньги. Всего мы выпустили семь игр для разных продуктов банка, от детских карт до инвестиций.","metrics":[["более 500 тыс.","игроков в семи частях игры"],["6 мин 50 с","в среднем в игре"]],"url":"https://dprofile.ru/rebootme","source":"REB8T на Dprofile","images":[{"src":"screens/ninja-slide-30-0.webp","credit":"REB8T · Альфа-Ниндзя"},{"src":"screens/ninja-slide-30-1.webp","credit":"REB8T · Альфа-Ниндзя"},{"src":"screens/ninja-slide-30-2.webp","credit":"REB8T · Альфа-Ниндзя"},{"src":"screens/ninja-slide-30-3.webp","credit":"REB8T · Альфа-Ниндзя"}],"layout":"portrait"},{"id":"alchemy2","slide":32,"studio":true,"name":"Алхимия акций 2","brand":"Альфа-Банк","sector":1,"tags":["Вернуть клиентов","Смешивание элементов","Шанс на приз"],"glyphs":["target","stack","ticket"],"task":"Дать клиентам повод вернуться в приложение и познакомить их с сервисами банка.","story":"Что будет, если смешать пепси и ментос? Во второй «Алхимии» собираешь рецепты из разных эпох. Чем выше твой ранг, тем ценнее призы в розыгрыше.","metrics":[["60%","визитов пришлось на тех, кто уже играл"],["1,4 млн","человек сыграли за три месяца"]],"url":"https://dsgners.ru/reboot/350938-61-god-nepreryivnoy-igryi-kak-myi-sobrali-alhimiyu-dlya","source":"Статья REB8T","images":[{"src":"screens/alchemy2-slide-32-3.webp","credit":"REB8T · Алхимия акций 2"},{"src":"screens/alchemy2-slide-32-2.webp","credit":"REB8T · Алхимия акций 2"},{"src":"screens/alchemy2-slide-32-4.webp","credit":"REB8T · Алхимия акций 2"},{"src":"screens/alchemy2-slide-32-5.webp","credit":"REB8T · Алхимия акций 2"},{"src":"screens/alchemy2-slide-32-0.webp","credit":"REB8T · Алхимия акций 2"},{"src":"screens/alchemy2-slide-32-1.webp","credit":"REB8T · Алхимия акций 2"}],"layout":"portrait","primary":"https://dprofile.ru/rebootme"},{"id":"expedition","slide":33,"studio":true,"name":"Экспедиция","brand":"Альфа-Банк","sector":1,"tags":["Обучить клиентов","Симулятор биржи","Игровые награды"],"glyphs":["target","trend-up","medal"],"task":"Дать новичкам попробовать себя в инвестициях без риска для кошелька.","story":"На каждой планете — новая тема. Отвечаешь на вопросы, копишь очки и открываешь достижения. А на виртуальной бирже решаешь, что купить и что продать.","metrics":[["81%","правильных ответов в квизах"],["4 млн+","ответов по первым данным"]],"url":"https://dprofile.ru/case/195977/alfa-ekspediciia-obucaiushhaia-igra-dlia-alfa-investicii","source":"Кейс на Dprofile","images":[{"src":"screens/expedition-slide-33-4.webp","credit":"REB8T · Экспедиция"},{"src":"screens/expedition-slide-33-2.webp","credit":"REB8T · Экспедиция"},{"src":"screens/expedition-slide-33-3.webp","credit":"REB8T · Экспедиция"},{"src":"screens/expedition-slide-33-7.webp","credit":"REB8T · Экспедиция"},{"src":"screens/expedition-slide-33-10.webp","credit":"REB8T · Экспедиция"}],"layout":"portrait"},{"id":"neuro","slide":34,"studio":true,"name":"Нейроофис","brand":"Альфа-Банк","sector":1,"tags":["Продвинуть продукт","Текстовый квест","Шанс на приз"],"glyphs":["target","detective","ticket"],"task":"Показать предпринимателям, какие задачи можно отдать ИИ-помощникам банка.","story":"В офисе завелись рутиномонстры. Выбираешь, кто из помощников с ними справится, проходишь квиз и тут же пробуешь сервис. Среди лидеров рейтинга разыгрывают призы.","metrics":[["124 тыс.","человек сыграли при плане в 75 тысяч"],["25","входов в игру в среднем на человека"]],"url":"https://dsgners.ru/reboot/47949-v-2-raza-perevyipolnili-plan-po-unikalnyim-polzovatelyam","source":"Статья REB8T","images":[{"src":"screens/neuro-slide-34-1.webp","credit":"REB8T · Нейроофис"},{"src":"screens/neuro-slide-34-2.webp","credit":"REB8T · Нейроофис"},{"src":"screens/neuro-slide-34-3.webp","credit":"REB8T · Нейроофис"},{"src":"screens/neuro-slide-34-7.webp","credit":"REB8T · Нейроофис"}],"layout":"portrait","primary":"https://dprofile.ru/case/169415/igra-neiroofis"},{"id":"stocks2","slide":36,"studio":true,"name":"В поисках акций 2","brand":"Альфа-Банк","sector":1,"tags":["Продвинуть продукт","Поиск предметов","Шанс на приз"],"glyphs":["target","magnifying-glass","ticket"],"task":"Познакомить с инвестициями тех, кто ещё не открыл брокерский счёт.","story":"Ищешь предметы на иллюстрациях с ацтеками и героями кино. В статистике видно, сколько секретов ты пропустил. Призы разыгрывают каждую неделю и в финале игры.","metrics":[["≈60%","игроков без брокерского счёта"],["15,5%","нашли все секреты"]],"url":"https://dsgners.ru/reboot/46593-24-goda-nepreryivnoy-igryi-keys-v-poiskah-aktsiy-2","source":"Статья REB8T","images":[{"src":"screens/stocks2-slide-36-0.webp","credit":"REB8T · В поисках акций 2"},{"src":"screens/stocks2-slide-36-1.webp","credit":"REB8T · В поисках акций 2"},{"src":"screens/stocks2-slide-36-2.webp","credit":"REB8T · В поисках акций 2"}],"layout":"portrait","primary":"https://dprofile.ru/case/179335/v-poiskax-akcii-2-igra-dlia-alfa-bank"},{"id":"sand","slide":41,"studio":true,"name":"Сэндмен","brand":"Альфа-Банк","sector":1,"tags":["Вернуть клиентов","Прыжки по платформам","Шанс на приз"],"glyphs":["target","rocket","ticket"],"task":"Дать детям повод возвращаться в детское приложение банка.","story":"Хранитель снов прыгает по платформам, уворачивается от атак и собирает предметы. В каждом из шести снов свои препятствия. Чем дольше продержишься, тем выше шанс выиграть приз.","metrics":[],"url":"https://t.me/AlfaBank/2747","source":"Пост в канале","images":[{"src":"screens/sand-slide-41-2.webp","credit":"REB8T · Сэндмен"},{"src":"screens/sand-slide-41-7.webp","credit":"REB8T · Сэндмен"},{"src":"screens/sand-slide-41-8.webp","credit":"REB8T · Сэндмен"},{"src":"screens/sand-slide-41-9.webp","credit":"REB8T · Сэндмен"},{"src":"screens/sand-slide-41-10.webp","credit":"REB8T · Сэндмен"},{"src":"screens/sand-slide-41-11.webp","credit":"REB8T · Сэндмен"}],"layout":"portrait","primary":"https://dprofile.ru/rebootme"},{"id":"liar","slide":52,"studio":true,"name":"Лжец","brand":"Альфа-Банк","sector":1,"tags":["Обучить клиентов","Найти ложь","Деньги и подарки"],"glyphs":["target","detective","gift"],"task":"Добиться, чтобы новые клиенты досматривали ролики о сервисах банка.","story":"Четыре клиента рассказывают, как пользуются картой. Один врёт. Чтобы его вычислить, надо помнить детали из ролика. Угадал — деньги твои. Ошибся — приз уходит лжецу.","metrics":[["70%","роликов досмотрели до конца"],["более 2 млн","человек зашли в игру"]],"url":"https://t.me/webzdelnya/770","source":"Пост в канале","images":[{"src":"screens/liar-slide-52-2.webp","credit":"REB8T · Лжец"},{"src":"screens/liar-slide-52-3.webp","credit":"REB8T · Лжец"},{"src":"screens/liar-slide-52-4.webp","credit":"REB8T · Лжец"},{"src":"screens/liar-slide-52-1.webp","credit":"REB8T · Лжец"}],"layout":"portrait","primary":"https://dprofile.ru/rebootme"},{"id":"pet","slide":58,"studio":true,"name":"Альфа-друг","brand":"Альфа-Банк","sector":1,"tags":["Продвинуть продукт","Загадки о животных","Шанс на приз"],"glyphs":["target","question","ticket"],"task":"Рассказать, что в отделение можно прийти с питомцем, и познакомить с ботом для владельцев животных.","story":"Каждый день на карте офиса открываешь историю питомца и решаешь загадку. Среди игроков разыгрывают деньги. Герои настоящие. В отделения банка и правда заглядывали с шиншиллами и ящерицами.","metrics":[],"url":"https://dprofile.ru/case/26697/alfabank-pet-friendly-game","source":"Кейс на Dprofile","images":[{"src":"screens/pet-slide-58-0.webp","credit":"REB8T · Альфа-друг"}],"layout":"portrait"},{"id":"mega","slide":61,"studio":true,"name":"Мегазаезд","brand":"Мегамаркет","sector":2,"tags":["Повысить узнаваемость","Гонка с препятствиями","Шанс на приз"],"glyphs":["target","steering-wheel","ticket"],"task":"Познакомить с Мегамаркетом новую аудиторию в интернете и на фестивалях.","story":"Зимой мчишься на лыжах, летом — на скейте. По пути собираешь монеты. Чем их больше, тем выше место в рейтинге и тем крупнее скидка, которую можно выиграть.","metrics":[["2 млн","человек увидели проект в интернете"],["12 мин","в среднем играли в зимнюю версию"]],"url":"https://t.me/webzdelnya/1297","source":"Пост в канале","images":[{"src":"screens/mega-slide-61-0.webp","credit":"REB8T · Мегазаезд"}],"layout":"portrait","primary":"https://dprofile.ru/case/122690/megazaezd-igra-ranner-dlia-megamarket"},{"id":"navigator","slide":63,"studio":true,"name":"Навигатор выгоды","brand":"Ситидрайв × Мегамаркет","sector":5,"tags":["Продвинуть продукт","Поиск на время","Скидки и бонусы"],"glyphs":["target","magnifying-glass","hand-coins"],"task":"Познакомить клиентов Ситидрайва и Мегамаркета с предложениями обоих сервисов.","story":"За 45 секунд надо найти в газете 15 предложений Ситидрайва и Мегамаркета. Успел — забирай промокоды. Первый запас промокодов разобрали за несколько дней, и бренды обновили условия акции.","metrics":[],"url":"https://t.me/webzdelnya/488","source":"Пост в канале","images":[{"src":"screens/navigator-slide-63-0.webp","credit":"REB8T · Навигатор выгоды"}],"layout":"portrait","primary":"https://dprofile.ru/rebootme"},{"id":"knock","slide":65,"studio":true,"name":"Колотушка","brand":"PREMIER","sector":7,"tags":["Продвинуть продукт","Нажатия на скорость","Скидки и бонусы"],"glyphs":["target","hand-pointing","hand-coins"],"task":"Привлечь зрителей к премьере сериала и дать повод оформить подписку.","story":"Выбираешь проблему из жизни героев «Колотушки» и буквально заколачиваешь её пальцем по экрану. Чем быстрее нажимаешь, тем лучше результат. В финале получаешь промокод на подписку.","metrics":[],"url":"https://t.me/webzdelnya/334","source":"Пост в канале","images":[{"src":"screens/knock-slide-65-0.webp","credit":"REB8T · Колотушка"}],"layout":"portrait","primary":"https://dprofile.ru/case/30264/kolotushka-premier-x-setters"},{"id":"vacancy","slide":66,"studio":true,"name":"Тренажёр вакансий","brand":"Авито Работа","sector":4,"tags":["Обучить клиентов","Выбор формулировок","Личный результат"],"glyphs":["target","check-square","seal-check"],"task":"Помочь работодателям составлять понятные объявления о работе.","story":"В вакансии пропущены условия, требования и описание работы. Выбираешь, как заполнить пробел. Сразу видишь, что в этой формулировке может смутить кандидата и как её поправить.","metrics":[],"url":"https://dprofile.ru/case/26721/avito-jobs-job-simulator","source":"Кейс на Dprofile","images":[{"src":"screens/vacancy-slide-66-3.webp","credit":"REB8T · Тренажёр вакансий"},{"src":"screens/vacancy-slide-66-5.webp","credit":"REB8T · Тренажёр вакансий"},{"src":"screens/vacancy-slide-66-8.webp","credit":"REB8T · Тренажёр вакансий"}],"layout":"wide"}],icons={"arrow-counter-clockwise":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M216,128a88,88,0,1,1-88-88A88,88,0,0,1,216,128Z\" opacity=\"0.2\"/><path d=\"M224,128a96,96,0,0,1-94.71,96H128A95.38,95.38,0,0,1,62.1,197.8a8,8,0,0,1,11-11.63A80,80,0,1,0,71.43,71.39a3.07,3.07,0,0,1-.26.25L44.59,96H72a8,8,0,0,1,0,16H24a8,8,0,0,1-8-8V56a8,8,0,0,1,16,0V85.8L60.25,60A96,96,0,0,1,224,128Z\"/></svg>","arrow-down":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M208.49,152.49l-72,72a12,12,0,0,1-17,0l-72-72a12,12,0,0,1,17-17L116,187V40a12,12,0,0,1,24,0V187l51.51-51.52a12,12,0,0,1,17,17Z\"/></svg>","arrow-right":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z\"/></svg>","arrow-u-up-left":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M80,40v96L32,88Z\" opacity=\"0.2\"/><path d=\"M168,80H88V40a8,8,0,0,0-13.66-5.66l-48,48a8,8,0,0,0,0,11.32l48,48A8,8,0,0,0,88,136V96h80a48,48,0,0,1,0,96H80a8,8,0,0,0,0,16h88a64,64,0,0,0,0-128ZM72,116.69,43.31,88,72,59.31Z\"/></svg>","arrow-up-right":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M204,64V168a12,12,0,0,1-24,0V93L72.49,200.49a12,12,0,0,1-17-17L163,76H88a12,12,0,0,1,0-24H192A12,12,0,0,1,204,64Z\"/></svg>","arrows-out-simple":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M220,48V96a12,12,0,0,1-24,0V77l-39.51,39.52a12,12,0,0,1-17-17L179,60H160a12,12,0,0,1,0-24h48A12,12,0,0,1,220,48ZM99.51,139.51,60,179V160a12,12,0,0,0-24,0v48a12,12,0,0,0,12,12H96a12,12,0,0,0,0-24H77l39.52-39.51a12,12,0,0,0-17-17Z\"/></svg>","arrows-out":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M220,48V96a12,12,0,0,1-24,0V77l-35.51,35.52a12,12,0,0,1-17-17L179,60H160a12,12,0,0,1,0-24h48A12,12,0,0,1,220,48ZM95.51,143.51,60,179V160a12,12,0,0,0-24,0v48a12,12,0,0,0,12,12H96a12,12,0,0,0,0-24H77l35.52-35.51a12,12,0,0,0-17-17ZM208,148a12,12,0,0,0-12,12v19l-35.51-35.52a12,12,0,0,0-17,17L179,196H160a12,12,0,0,0,0,24h48a12,12,0,0,0,12-12V160A12,12,0,0,0,208,148ZM77,60H96a12,12,0,0,0,0-24H48A12,12,0,0,0,36,48V96a12,12,0,0,0,24,0V77l35.51,35.52a12,12,0,0,0,17-17Z\"/></svg>","asterisk-simple":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M212.45,107.14l-65.19,26.08,46.21,59.41a12,12,0,1,1-18.94,14.74L128,147.55,81.47,207.37a12,12,0,0,1-18.94-14.74l46.21-59.41L43.55,107.14a12,12,0,1,1,8.91-22.28L116,110.28V40a12,12,0,0,1,24,0v70.28l63.54-25.42a12,12,0,1,1,8.91,22.28Z\"/></svg>","barbell":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M96,64V192a8,8,0,0,1-8,8H64a8,8,0,0,1-8-8V64a8,8,0,0,1,8-8H88A8,8,0,0,1,96,64Zm96-8H168a8,8,0,0,0-8,8V192a8,8,0,0,0,8,8h24a8,8,0,0,0,8-8V64A8,8,0,0,0,192,56Z\" opacity=\"0.2\"/><path d=\"M248,120h-8V88a16,16,0,0,0-16-16H208V64a16,16,0,0,0-16-16H168a16,16,0,0,0-16,16v56H104V64A16,16,0,0,0,88,48H64A16,16,0,0,0,48,64v8H32A16,16,0,0,0,16,88v32H8a8,8,0,0,0,0,16h8v32a16,16,0,0,0,16,16H48v8a16,16,0,0,0,16,16H88a16,16,0,0,0,16-16V136h48v56a16,16,0,0,0,16,16h24a16,16,0,0,0,16-16v-8h16a16,16,0,0,0,16-16V136h8a8,8,0,0,0,0-16ZM32,168V88H48v80Zm56,24H64V64H88V192Zm104,0H168V64h24V175.83c0,.06,0,.11,0,.17s0,.12,0,.17V192Zm32-24H208V88h16Z\"/></svg>","bicycle":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M248,160a40,40,0,1,1-40-40A40,40,0,0,1,248,160ZM48,120a40,40,0,1,0,40,40A40,40,0,0,0,48,120Z\" opacity=\"0.2\"/><path d=\"M208,112a47.81,47.81,0,0,0-16.93,3.09L165.93,72H192a8,8,0,0,1,8,8,8,8,0,0,0,16,0,24,24,0,0,0-24-24H152a8,8,0,0,0-6.91,12l11.65,20H99.26L82.91,60A8,8,0,0,0,76,56H48a8,8,0,0,0,0,16H71.41L85.12,95.51,69.41,117.06a48.13,48.13,0,1,0,12.92,9.44l11.59-15.9L125.09,164A8,8,0,1,0,138.91,156l-30.32-52h57.48l11.19,19.17A48,48,0,1,0,208,112ZM80,160a32,32,0,1,1-20.21-29.74l-18.25,25a8,8,0,1,0,12.92,9.42l18.25-25A31.88,31.88,0,0,1,80,160Zm128,32a32,32,0,0,1-22.51-54.72L201.09,164A8,8,0,1,0,214.91,156L199.3,129.21A32,32,0,1,1,208,192Z\"/></svg>","bookmark-simple":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M184,32H72A16,16,0,0,0,56,48V224a8,8,0,0,0,12.24,6.78L128,193.43l59.77,37.35A8,8,0,0,0,200,224V48A16,16,0,0,0,184,32Z\"/></svg>","bookmark":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M184,28H72A20,20,0,0,0,52,48V224a12,12,0,0,0,18.36,10.18l57.63-36,57.65,36A12,12,0,0,0,204,224V48A20,20,0,0,0,184,28Zm-4,24V154.35l-45.65-28.53a12,12,0,0,0-12.72,0L76,154.35V52ZM134.35,173.82a12,12,0,0,0-12.72,0L76,202.35v-19.7l52-32.5,52,32.5v19.7Z\"/></svg>","bowl-food":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M224,112a96,96,0,0,1-56,87.3V208a8,8,0,0,1-8,8H96a8,8,0,0,1-8-8v-8.7A96,96,0,0,1,32,112Z\" opacity=\"0.2\"/><path d=\"M224,104h-8.37a88,88,0,0,0-175.26,0H32a8,8,0,0,0-8,8,104.35,104.35,0,0,0,56,92.28V208a16,16,0,0,0,16,16h64a16,16,0,0,0,16-16v-3.72A104.35,104.35,0,0,0,232,112,8,8,0,0,0,224,104ZM173.48,56.23q2.75,2.25,5.27,4.75a87.92,87.92,0,0,0-49.15,43H100.1A72.26,72.26,0,0,1,168,56C169.83,56,171.66,56.09,173.48,56.23Zm15.91,18.2A71.45,71.45,0,0,1,199.54,104H148.12A71.84,71.84,0,0,1,189.39,74.43ZM128,40a71.87,71.87,0,0,1,19,2.57A88.36,88.36,0,0,0,83.33,104H56.46A72.08,72.08,0,0,1,128,40Zm36.66,152A8,8,0,0,0,160,199.3V208H96v-8.7A8,8,0,0,0,91.34,192a88.29,88.29,0,0,1-51-72H215.63A88.29,88.29,0,0,1,164.66,192Z\"/></svg>","buildings":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M136,32V216H40V85.35a8,8,0,0,1,3.56-6.66l80-53.33A8,8,0,0,1,136,32Z\" opacity=\"0.2\"/><path d=\"M240,208H224V96a16,16,0,0,0-16-16H144V32a16,16,0,0,0-24.88-13.32L39.12,72A16,16,0,0,0,32,85.34V208H16a8,8,0,0,0,0,16H240a8,8,0,0,0,0-16ZM208,96V208H144V96ZM48,85.34,128,32V208H48ZM112,112v16a8,8,0,0,1-16,0V112a8,8,0,1,1,16,0Zm-32,0v16a8,8,0,0,1-16,0V112a8,8,0,1,1,16,0Zm0,56v16a8,8,0,0,1-16,0V168a8,8,0,0,1,16,0Zm32,0v16a8,8,0,0,1-16,0V168a8,8,0,0,1,16,0Z\"/></svg>","cards-three":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M200,88V200a16,16,0,0,1-16,16H40a16,16,0,0,1-16-16V88A16,16,0,0,1,40,72H184A16,16,0,0,1,200,88Zm16-48H64a8,8,0,0,0,0,16H216V176a8,8,0,0,0,16,0V56A16,16,0,0,0,216,40Z\"/></svg>","cards":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M192,88V200a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V88a8,8,0,0,1,8-8H184A8,8,0,0,1,192,88Z\" opacity=\"0.2\"/><path d=\"M184,72H40A16,16,0,0,0,24,88V200a16,16,0,0,0,16,16H184a16,16,0,0,0,16-16V88A16,16,0,0,0,184,72Zm0,128H40V88H184V200ZM232,56V176a8,8,0,0,1-16,0V56H64a8,8,0,0,1,0-16H216A16,16,0,0,1,232,56Z\"/></svg>","caret-left":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M168.49,199.51a12,12,0,0,1-17,17l-80-80a12,12,0,0,1,0-17l80-80a12,12,0,0,1,17,17L97,128Z\"/></svg>","caret-right":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M184.49,136.49l-80,80a12,12,0,0,1-17-17L159,128,87.51,56.49a12,12,0,1,1,17-17l80,80A12,12,0,0,1,184.49,136.49Z\"/></svg>","check-square":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M216,48V208a8,8,0,0,1-8,8H48a8,8,0,0,1-8-8V48a8,8,0,0,1,8-8H208A8,8,0,0,1,216,48Z\" opacity=\"0.2\"/><path d=\"M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM224,48V208a16,16,0,0,1-16,16H48a16,16,0,0,1-16-16V48A16,16,0,0,1,48,32H208A16,16,0,0,1,224,48ZM208,208V48H48V208H208Z\"/></svg>","check":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M232.49,80.49l-128,128a12,12,0,0,1-17,0l-56-56a12,12,0,1,1,17-17L96,183,215.51,63.51a12,12,0,0,1,17,17Z\"/></svg>","chef-hat":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M232,112a48,48,0,0,1-48,48H72A48,48,0,1,1,82.35,65.12h0a48,48,0,0,1,91.28,0h0A48,48,0,0,1,232,112Z\" opacity=\"0.2\"/><path d=\"M240,112a56.06,56.06,0,0,0-56-56c-1.77,0-3.54.1-5.29.26a56,56,0,0,0-101.42,0C75.54,56.1,73.77,56,72,56A56,56,0,0,0,48,162.59V208a16,16,0,0,0,16,16H192a16,16,0,0,0,16-16V162.59A56.09,56.09,0,0,0,240,112Zm-48,96H64V167.42a55.49,55.49,0,0,0,8,.58H184a55.49,55.49,0,0,0,8-.58Zm-8-56H170.25l5.51-22.06a8,8,0,0,0-15.52-3.88L153.75,152H136V128a8,8,0,0,0-16,0v24H102.25l-6.49-25.94a8,8,0,1,0-15.52,3.88L85.75,152H72a40,40,0,0,1,0-80l.58,0A55.21,55.21,0,0,0,72,80a8,8,0,0,0,16,0,40,40,0,0,1,80,0,8,8,0,0,0,16,0,55.21,55.21,0,0,0-.58-8l.58,0a40,40,0,0,1,0,80Z\"/></svg>","city":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M32,40H96V216H32ZM160,88V216h64V88Z\" opacity=\"0.2\"/><path d=\"M240,208h-8V88a8,8,0,0,0-8-8H160a8,8,0,0,0-8,8v40H104V40a8,8,0,0,0-8-8H32a8,8,0,0,0-8,8V208H16a8,8,0,0,0,0,16H240a8,8,0,0,0,0-16ZM168,96h48V208H168Zm-16,48v64H104V144ZM40,48H88V208H40ZM72,72V88a8,8,0,0,1-16,0V72a8,8,0,0,1,16,0Zm0,48v16a8,8,0,0,1-16,0V120a8,8,0,0,1,16,0Zm0,48v16a8,8,0,0,1-16,0V168a8,8,0,0,1,16,0Zm48,16V168a8,8,0,0,1,16,0v16a8,8,0,0,1-16,0Zm64,0V168a8,8,0,0,1,16,0v16a8,8,0,0,1-16,0Zm0-48V120a8,8,0,0,1,16,0v16a8,8,0,0,1-16,0Z\"/></svg>","code":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M240,128l-48,40H64L16,128,64,88H192Z\" opacity=\"0.2\"/><path d=\"M69.12,94.15,28.5,128l40.62,33.85a8,8,0,1,1-10.24,12.29l-48-40a8,8,0,0,1,0-12.29l48-40a8,8,0,0,1,10.24,12.3Zm176,27.7-48-40a8,8,0,1,0-10.24,12.3L227.5,128l-40.62,33.85a8,8,0,1,0,10.24,12.29l48-40a8,8,0,0,0,0-12.29ZM162.73,32.48a8,8,0,0,0-10.25,4.79l-64,176a8,8,0,0,0,4.79,10.26A8.14,8.14,0,0,0,96,224a8,8,0,0,0,7.52-5.27l64-176A8,8,0,0,0,162.73,32.48Z\"/></svg>","coffee":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M208,88v48a88,88,0,0,1-51.3,80H83.3A88,88,0,0,1,32,136V88Z\" opacity=\"0.2\"/><path d=\"M80,56V24a8,8,0,0,1,16,0V56a8,8,0,0,1-16,0Zm40,8a8,8,0,0,0,8-8V24a8,8,0,0,0-16,0V56A8,8,0,0,0,120,64Zm32,0a8,8,0,0,0,8-8V24a8,8,0,0,0-16,0V56A8,8,0,0,0,152,64Zm96,56v8a40,40,0,0,1-37.51,39.91,96.59,96.59,0,0,1-27,40.09H208a8,8,0,0,1,0,16H32a8,8,0,0,1,0-16H56.54A96.3,96.3,0,0,1,24,136V88a8,8,0,0,1,8-8H208A40,40,0,0,1,248,120ZM200,96H40v40a80.27,80.27,0,0,0,45.12,72h69.76A80.27,80.27,0,0,0,200,136Zm32,24a24,24,0,0,0-16-22.62V136a95.78,95.78,0,0,1-1.2,15A24,24,0,0,0,232,128Z\"/></svg>","coins":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M240,132c0,19.88-35.82,36-80,36-19.6,0-37.56-3.17-51.47-8.44h0C146.76,156.85,176,142,176,124V96.72h0C212.52,100.06,240,114.58,240,132ZM176,84c0-19.88-35.82-36-80-36S16,64.12,16,84s35.82,36,80,36S176,103.88,176,84Z\" opacity=\"0.2\"/><path d=\"M184,89.57V84c0-25.08-37.83-44-88-44S8,58.92,8,84v40c0,20.89,26.25,37.49,64,42.46V172c0,25.08,37.83,44,88,44s88-18.92,88-44V132C248,111.3,222.58,94.68,184,89.57ZM232,132c0,13.22-30.79,28-72,28-3.73,0-7.43-.13-11.08-.37C170.49,151.77,184,139,184,124V105.74C213.87,110.19,232,122.27,232,132ZM72,150.25V126.46A183.74,183.74,0,0,0,96,128a183.74,183.74,0,0,0,24-1.54v23.79A163,163,0,0,1,96,152,163,163,0,0,1,72,150.25Zm96-40.32V124c0,8.39-12.41,17.4-32,22.87V123.5C148.91,120.37,159.84,115.71,168,109.93ZM96,56c41.21,0,72,14.78,72,28s-30.79,28-72,28S24,97.22,24,84,54.79,56,96,56ZM24,124V109.93c8.16,5.78,19.09,10.44,32,13.57v23.37C36.41,141.4,24,132.39,24,124Zm64,48v-4.17c2.63.1,5.29.17,8,.17,3.88,0,7.67-.13,11.39-.35A121.92,121.92,0,0,0,120,171.41v23.46C100.41,189.4,88,180.39,88,172Zm48,26.25V174.4a179.48,179.48,0,0,0,24,1.6,183.74,183.74,0,0,0,24-1.54v23.79a165.45,165.45,0,0,1-48,0Zm64-3.38V171.5c12.91-3.13,23.84-7.79,32-13.57V172C232,180.39,219.59,189.4,200,194.87Z\"/></svg>","compass":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M128,32a96,96,0,1,0,96,96A96,96,0,0,0,128,32Zm16,112L80,176l32-64,64-32Z\" opacity=\"0.2\"/><path d=\"M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216ZM172.42,72.84l-64,32a8.05,8.05,0,0,0-3.58,3.58l-32,64A8,8,0,0,0,80,184a8.1,8.1,0,0,0,3.58-.84l64-32a8.05,8.05,0,0,0,3.58-3.58l32-64a8,8,0,0,0-10.74-10.74ZM138,138,97.89,158.11,118,118l40.15-20.07Z\"/></svg>","confetti":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M58.89,154.89l42.22,42.22-50.63,18.4a7.79,7.79,0,0,1-10-10Zm138.82-4.72L105.83,58.29A7.79,7.79,0,0,0,93,61.14l-14.9,41,75.82,75.82,41-14.9A7.79,7.79,0,0,0,197.71,150.17Z\" opacity=\"0.2\"/><path d=\"M111.49,52.63a15.8,15.8,0,0,0-26,5.77L33,202.78A15.83,15.83,0,0,0,47.76,224a16,16,0,0,0,5.46-1l144.37-52.5a15.8,15.8,0,0,0,5.78-26Zm-8.33,135.21-35-35,13.16-36.21,58.05,58.05Zm-55,20,14-38.41,24.45,24.45ZM156,168.64,87.36,100l13-35.87,91.43,91.43ZM160,72a37.8,37.8,0,0,1,3.84-15.58C169.14,45.83,179.14,40,192,40c6.7,0,11-2.29,13.65-7.21A22,22,0,0,0,208,23.94,8,8,0,0,1,224,24c0,12.86-8.52,32-32,32-6.7,0-11,2.29-13.65,7.21A22,22,0,0,0,176,72.06,8,8,0,0,1,160,72ZM136,40V16a8,8,0,0,1,16,0V40a8,8,0,0,1-16,0Zm101.66,82.34a8,8,0,1,1-11.32,11.31l-16-16a8,8,0,0,1,11.32-11.32Zm4.87-42.75-24,8a8,8,0,0,1-5.06-15.18l24-8a8,8,0,0,1,5.06,15.18Z\"/></svg>","copy":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M216,28H88A12,12,0,0,0,76,40V76H40A12,12,0,0,0,28,88V216a12,12,0,0,0,12,12H168a12,12,0,0,0,12-12V180h36a12,12,0,0,0,12-12V40A12,12,0,0,0,216,28ZM156,204H52V100H156Zm48-48H180V88a12,12,0,0,0-12-12H100V52H204Z\"/></svg>","credit-card":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M232,96v96a8,8,0,0,1-8,8H32a8,8,0,0,1-8-8V96Z\" opacity=\"0.2\"/><path d=\"M224,48H32A16,16,0,0,0,16,64V192a16,16,0,0,0,16,16H224a16,16,0,0,0,16-16V64A16,16,0,0,0,224,48Zm0,16V88H32V64Zm0,128H32V104H224v88Zm-16-24a8,8,0,0,1-8,8H168a8,8,0,0,1,0-16h32A8,8,0,0,1,208,168Zm-64,0a8,8,0,0,1-8,8H120a8,8,0,0,1,0-16h16A8,8,0,0,1,144,168Z\"/></svg>","crown":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M216.71,99.73l-15.6,93.59a8,8,0,0,1-7.89,6.68H62.78a8,8,0,0,1-7.89-6.68L39.29,99.73l.08,0a19.82,19.82,0,0,0,9.22-4.16h0L88,144l32-73.65h0a20,20,0,0,0,15.92,0h0L168,144l39.39-48.48h0a19.82,19.82,0,0,0,9.22,4.16Z\" opacity=\"0.2\"/><path d=\"M248,80a28,28,0,1,0-51.12,15.77l-26.79,33L146,73.4a28,28,0,1,0-36.06,0L85.91,128.74l-26.79-33a28,28,0,1,0-26.6,12L47,194.63A16,16,0,0,0,62.78,208H193.22A16,16,0,0,0,209,194.63l14.47-86.85A28,28,0,0,0,248,80ZM128,40a12,12,0,1,1-12,12A12,12,0,0,1,128,40ZM24,80A12,12,0,1,1,36,92,12,12,0,0,1,24,80ZM193.22,192H62.78L48.86,108.52,81.79,149A8,8,0,0,0,88,152a7.83,7.83,0,0,0,1.08-.07,8,8,0,0,0,6.26-4.74l29.3-67.4a27,27,0,0,0,6.72,0l29.3,67.4a8,8,0,0,0,6.26,4.74A7.83,7.83,0,0,0,168,152a8,8,0,0,0,6.21-3l32.93-40.52ZM220,92a12,12,0,1,1,12-12A12,12,0,0,1,220,92Z\"/></svg>","cube":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M128,129.09V232a8,8,0,0,1-3.84-1l-88-48.16a8,8,0,0,1-4.16-7V80.2a8,8,0,0,1,.7-3.27Z\" opacity=\"0.2\"/><path d=\"M223.68,66.15,135.68,18h0a15.88,15.88,0,0,0-15.36,0l-88,48.17a16,16,0,0,0-8.32,14v95.64a16,16,0,0,0,8.32,14l88,48.17a15.88,15.88,0,0,0,15.36,0l88-48.17a16,16,0,0,0,8.32-14V80.18A16,16,0,0,0,223.68,66.15ZM128,32h0l80.34,44L128,120,47.66,76ZM40,90l80,43.78v85.79L40,175.82Zm96,129.57V133.82L216,90v85.78Z\"/></svg>","detective":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M104,180a28,28,0,1,1-28-28A28,28,0,0,1,104,180Zm76-28a28,28,0,1,0,28,28A28,28,0,0,0,180,152ZM166.11,51.29a8,8,0,0,0-12.7-.29L140.47,66a16,16,0,0,1-24.94,0L102.59,51a8,8,0,0,0-12.7.29L40,120H216Z\" opacity=\"0.2\"/><path d=\"M248,112H220.08l-47.5-65.41a16,16,0,0,0-25.31-.72l-12.85,14.9-.2.23a7.95,7.95,0,0,1-12.44,0l-.2-.23-12.85-14.9a16,16,0,0,0-25.31.72L35.92,112H8a8,8,0,0,0,0,16H248a8,8,0,0,0,0-16ZM96.34,56l.19.24,12.85,14.89a24,24,0,0,0,37.24,0l12.85-14.89c.06-.08.1-.16.17-.24l40.66,56H55.69ZM180,144a36,36,0,0,0-35.77,32H111.77a36,36,0,1,0-1.83,16h36.12A36,36,0,1,0,180,144ZM76,200a20,20,0,1,1,20-20A20,20,0,0,1,76,200Zm104,0a20,20,0,1,1,20-20A20,20,0,0,1,180,200Z\"/></svg>","device-mobile":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M192,56V200H64V56Z\" opacity=\"0.2\"/><path d=\"M176,16H80A24,24,0,0,0,56,40V216a24,24,0,0,0,24,24h96a24,24,0,0,0,24-24V40A24,24,0,0,0,176,16ZM72,64H184V192H72Zm8-32h96a8,8,0,0,1,8,8v8H72V40A8,8,0,0,1,80,32Zm96,192H80a8,8,0,0,1-8-8v-8H184v8A8,8,0,0,1,176,224Z\"/></svg>","film-slate":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M67.71,64.59l47.79,27.6L40.43,112,32.27,82a7.76,7.76,0,0,1,5.58-9.52ZM199.84,37.76a7.9,7.9,0,0,0-9.66-5.49L126.61,49.05,174.4,76.64,208,67.77Z\" opacity=\"0.2\"/><path d=\"M216,104H102.09L210,75.51a8,8,0,0,0,5.68-9.84l-8.16-30a15.93,15.93,0,0,0-19.42-11.13L35.81,64.74a15.75,15.75,0,0,0-9.7,7.4,15.51,15.51,0,0,0-1.55,12L32,111.56c0,.14,0,.29,0,.44v88a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V112A8,8,0,0,0,216,104ZM192.16,40l6,22.07-22.62,6L147.42,51.83Zm-66.69,17.6,28.12,16.24-36.94,9.75L88.53,67.37Zm-79.4,44.62-6-22.08,26.5-7L94.69,89.4ZM208,200H48V120H208v80Z\"/></svg>","flag":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M224,56V176c-64,55.43-112-55.43-176,0V56C112,.57,160,111.43,224,56Z\" opacity=\"0.2\"/><path d=\"M42.76,50A8,8,0,0,0,40,56V224a8,8,0,0,0,16,0V179.77c26.79-21.16,49.87-9.75,76.45,3.41,16.4,8.11,34.06,16.85,53,16.85,13.93,0,28.54-4.75,43.82-18a8,8,0,0,0,2.76-6V56A8,8,0,0,0,218.76,50c-28,24.23-51.72,12.49-79.21-1.12C111.07,34.76,78.78,18.79,42.76,50ZM216,172.25c-26.79,21.16-49.87,9.74-76.45-3.41-25-12.35-52.81-26.13-83.55-8.4V59.79c26.79-21.16,49.87-9.75,76.45,3.4,25,12.35,52.82,26.13,83.55,8.4Z\"/></svg>","game-controller":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M216.86,207.57a28,28,0,0,1-24.66-7.77L150.09,152H172a51.94,51.94,0,0,0,51.2-61h0l16.36,84.17A28,28,0,0,1,216.86,207.57Z\" opacity=\"0.2\"/><path d=\"M176,112H152a8,8,0,0,1,0-16h24a8,8,0,0,1,0,16ZM104,96H96V88a8,8,0,0,0-16,0v8H72a8,8,0,0,0,0,16h8v8a8,8,0,0,0,16,0v-8h8a8,8,0,0,0,0-16ZM241.48,200.65a36,36,0,0,1-54.94,4.81c-.12-.12-.24-.24-.35-.37L146.48,160h-37L69.81,205.09l-.35.37A36.08,36.08,0,0,1,44,216,36,36,0,0,1,8.56,173.75a.68.68,0,0,1,0-.14L24.93,89.52A59.88,59.88,0,0,1,83.89,40H172a60.08,60.08,0,0,1,59,49.25c0,.06,0,.12,0,.18l16.37,84.17a.68.68,0,0,1,0,.14A35.74,35.74,0,0,1,241.48,200.65ZM172,144a44,44,0,0,0,0-88H83.89A43.9,43.9,0,0,0,40.68,92.37l0,.13L24.3,176.59A20,20,0,0,0,58,194.3l41.92-47.59a8,8,0,0,1,6-2.71Zm59.7,32.59-8.74-45A60,60,0,0,1,172,160h-4.2L198,194.31a20.09,20.09,0,0,0,17.46,5.39,20,20,0,0,0,16.23-23.11Z\"/></svg>","gavel":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M149.66,45.66l-64,64a8,8,0,0,1-11.32,0l-16-16a8,8,0,0,1,0-11.32l64-64a8,8,0,0,1,11.32,0l16,16A8,8,0,0,1,149.66,45.66Zm88,76.68-16-16a8,8,0,0,0-11.32,0l-64,64a8,8,0,0,0,0,11.32l16,16a8,8,0,0,0,11.32,0l64-64A8,8,0,0,0,237.66,122.34Z\" opacity=\"0.2\"/><path d=\"M243.32,116.69l-16-16a16,16,0,0,0-20.84-1.53L156.84,49.52a16,16,0,0,0-1.52-20.84l-16-16a16,16,0,0,0-22.63,0l-64,64a16,16,0,0,0,0,22.63l16,16a16,16,0,0,0,20.83,1.52L96.69,124,31.31,189.38A25,25,0,0,0,66.63,224.7L132,159.32l7.17,7.16a16,16,0,0,0,1.52,20.84l16,16a16,16,0,0,0,22.63,0l64-64A16,16,0,0,0,243.32,116.69ZM80,104,64,88l64-64,16,16ZM55.32,213.38a9,9,0,0,1-12.69,0,9,9,0,0,1,0-12.68L108,135.32,120.69,148ZM101,105.66,145.66,61,195,110.34,150.35,155ZM168,192l-16-16,4-4h0l56-56h0l4-4,16,16Z\"/></svg>","gift":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M208,128v72a8,8,0,0,1-8,8H56a8,8,0,0,1-8-8V128Z\" opacity=\"0.2\"/><path d=\"M216,72H180.92c.39-.33.79-.65,1.17-1A29.53,29.53,0,0,0,192,49.57,32.62,32.62,0,0,0,158.44,16,29.53,29.53,0,0,0,137,25.91a54.94,54.94,0,0,0-9,14.48,54.94,54.94,0,0,0-9-14.48A29.53,29.53,0,0,0,97.56,16,32.62,32.62,0,0,0,64,49.57,29.53,29.53,0,0,0,73.91,71c.38.33.78.65,1.17,1H40A16,16,0,0,0,24,88v32a16,16,0,0,0,16,16v64a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V136a16,16,0,0,0,16-16V88A16,16,0,0,0,216,72ZM149,36.51a13.69,13.69,0,0,1,10-4.5h.49A16.62,16.62,0,0,1,176,49.08a13.69,13.69,0,0,1-4.5,10c-9.49,8.4-25.24,11.36-35,12.4C137.7,60.89,141,45.5,149,36.51Zm-64.09.36A16.63,16.63,0,0,1,96.59,32h.49a13.69,13.69,0,0,1,10,4.5c8.39,9.48,11.35,25.2,12.39,34.92-9.72-1-25.44-4-34.92-12.39a13.69,13.69,0,0,1-4.5-10A16.6,16.6,0,0,1,84.87,36.87ZM40,88h80v32H40Zm16,48h64v64H56Zm144,64H136V136h64Zm16-80H136V88h80v32Z\"/></svg>","graduation-cap":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M216,113.07v53.22a8,8,0,0,1-2,5.31c-11.3,12.59-38.9,36.4-86,36.4s-74.68-23.81-86-36.4a8,8,0,0,1-2-5.31V113.07L128,160Z\" opacity=\"0.2\"/><path d=\"M251.76,88.94l-120-64a8,8,0,0,0-7.52,0l-120,64a8,8,0,0,0,0,14.12L32,117.87v48.42a15.91,15.91,0,0,0,4.06,10.65C49.16,191.53,78.51,216,128,216a130,130,0,0,0,48-8.76V240a8,8,0,0,0,16,0V199.51a115.63,115.63,0,0,0,27.94-22.57A15.91,15.91,0,0,0,224,166.29V117.87l27.76-14.81a8,8,0,0,0,0-14.12ZM128,200c-43.27,0-68.72-21.14-80-33.71V126.4l76.24,40.66a8,8,0,0,0,7.52,0L176,143.47v46.34C163.4,195.69,147.52,200,128,200Zm80-33.75a97.83,97.83,0,0,1-16,14.25V134.93l16-8.53ZM188,118.94l-.22-.13-56-29.87a8,8,0,0,0-7.52,14.12L171,128l-43,22.93L25,96,128,41.07,231,96Z\"/></svg>","grid-four":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M208,56V200a8,8,0,0,1-8,8H56a8,8,0,0,1-8-8V56a8,8,0,0,1,8-8H200A8,8,0,0,1,208,56Z\" opacity=\"0.2\"/><path d=\"M200,40H56A16,16,0,0,0,40,56V200a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V56A16,16,0,0,0,200,40Zm0,80H136V56h64ZM120,56v64H56V56ZM56,136h64v64H56Zm144,64H136V136h64v64Z\"/></svg>","hammer":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M245.66,129,217,157.66a8,8,0,0,1-11.3,0L168.1,120l-28,28-32-32,28-28L80,31.78a87.81,87.81,0,0,1,98.31,18l67.35,67.89A8,8,0,0,1,245.66,129Z\" opacity=\"0.2\"/><path d=\"M251.34,112,183.88,44.08a96.1,96.1,0,0,0-135.77,0l-.09.09L34.25,58.4A8,8,0,0,0,45.74,69.53L59.47,55.35a79.92,79.92,0,0,1,18.71-13.9L124.68,88l-96,96a16,16,0,0,0,0,22.63l20.69,20.69a16,16,0,0,0,22.63,0l96-96,14.34,14.34h0L200,163.3a16,16,0,0,0,22.63,0l28.69-28.69A16,16,0,0,0,251.34,112ZM60.68,216,40,195.31l68-68L128.68,148ZM162.34,114.32,140,136.67,119.31,116l22.35-22.35a8,8,0,0,0,0-11.32L94.32,35a80,80,0,0,1,78.23,20.41l44.22,44.51L188,128.66l-14.34-14.34A8,8,0,0,0,162.34,114.32Zm49,37.66-12-12L228,111.25l12,12Z\"/></svg>","hand-coins":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M16,152H48v56H16a8,8,0,0,1-8-8V160A8,8,0,0,1,16,152ZM204,56a28,28,0,0,0-12,2.71h0A28,28,0,1,0,176,85.29h0A28,28,0,1,0,204,56Z\" opacity=\"0.2\"/><path d=\"M230.33,141.06a24.43,24.43,0,0,0-21.24-4.23l-41.84,9.62A28,28,0,0,0,140,112H89.94a31.82,31.82,0,0,0-22.63,9.37L44.69,144H16A16,16,0,0,0,0,160v40a16,16,0,0,0,16,16H120a7.93,7.93,0,0,0,1.94-.24l64-16a6.94,6.94,0,0,0,1.19-.4L226,182.82l.44-.2a24.6,24.6,0,0,0,3.93-41.56ZM16,160H40v40H16Zm203.43,8.21-38,16.18L119,200H56V155.31l22.63-22.62A15.86,15.86,0,0,1,89.94,128H140a12,12,0,0,1,0,24H112a8,8,0,0,0,0,16h32a8.32,8.32,0,0,0,1.79-.2l67-15.41.31-.08a8.6,8.6,0,0,1,6.3,15.9ZM164,96a36,36,0,0,0,5.9-.48,36,36,0,1,0,28.22-47A36,36,0,1,0,164,96Zm60-12a20,20,0,1,1-20-20A20,20,0,0,1,224,84ZM164,40a20,20,0,0,1,19.25,14.61,36,36,0,0,0-15,24.93A20.42,20.42,0,0,1,164,80a20,20,0,0,1,0-40Z\"/></svg>","hand-heart":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M16,152H48v56H16a8,8,0,0,1-8-8V160A8,8,0,0,1,16,152ZM192.54,40A39.12,39.12,0,0,0,156,64a39.12,39.12,0,0,0-36.54-24C97.67,40,80,58.31,80,80c0,14.56,7,27.71,16.73,40H140a20,20,0,0,1,0,40h4l37.78-8.68C203.82,135.07,232,109.23,232,80,232,58.31,214.33,40,192.54,40Z\" opacity=\"0.2\"/><path d=\"M230.33,141.06a24.34,24.34,0,0,0-18.61-4.77C230.5,117.33,240,98.48,240,80c0-26.47-21.29-48-47.46-48A47.58,47.58,0,0,0,156,48.75,47.58,47.58,0,0,0,119.46,32C93.29,32,72,53.53,72,80c0,11,3.24,21.69,10.06,33a31.87,31.87,0,0,0-14.75,8.4L44.69,144H16A16,16,0,0,0,0,160v40a16,16,0,0,0,16,16H120a7.93,7.93,0,0,0,1.94-.24l64-16a6.94,6.94,0,0,0,1.19-.4L226,182.82l.44-.2a24.6,24.6,0,0,0,3.93-41.56ZM119.46,48A31.15,31.15,0,0,1,148.6,67a8,8,0,0,0,14.8,0,31.15,31.15,0,0,1,29.14-19C209.59,48,224,62.65,224,80c0,19.51-15.79,41.58-45.66,63.9l-11.09,2.55A28,28,0,0,0,140,112H100.68C92.05,100.36,88,90.12,88,80,88,62.65,102.41,48,119.46,48ZM16,160H40v40H16Zm203.43,8.21-38,16.18L119,200H56V155.31l22.63-22.62A15.86,15.86,0,0,1,89.94,128H140a12,12,0,0,1,0,24H112a8,8,0,0,0,0,16h32a8.32,8.32,0,0,0,1.79-.2l67-15.41.31-.08a8.6,8.6,0,0,1,6.3,15.9Z\"/></svg>","hand-pointing":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M216,116v36a80,80,0,0,1-80,80c-44.18,0-55.81-24-93.32-90a20,20,0,0,1,34.64-20L96,152V44a20,20,0,0,1,40,0v56a20,20,0,0,1,40,0v16a20,20,0,0,1,40,0Z\" opacity=\"0.2\"/><path d=\"M196,88a27.86,27.86,0,0,0-13.35,3.39A28,28,0,0,0,144,74.7V44a28,28,0,0,0-56,0v80l-3.82-6.13A28,28,0,0,0,35.73,146l4.67,8.23C74.81,214.89,89.05,240,136,240a88.1,88.1,0,0,0,88-88V116A28,28,0,0,0,196,88Zm12,64a72.08,72.08,0,0,1-72,72c-37.63,0-47.84-18-81.68-77.68l-4.69-8.27,0-.05A12,12,0,0,1,54,121.61a11.88,11.88,0,0,1,6-1.6,12,12,0,0,1,10.41,6,1.76,1.76,0,0,0,.14.23l18.67,30A8,8,0,0,0,104,152V44a12,12,0,0,1,24,0v68a8,8,0,0,0,16,0V100a12,12,0,0,1,24,0v20a8,8,0,0,0,16,0v-4a12,12,0,0,1,24,0Z\"/></svg>","ice-cream":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M216,120a16,16,0,0,1-16,16H56a16,16,0,0,1,0-32V96a72,72,0,0,1,144,0v8A16,16,0,0,1,216,120Z\" opacity=\"0.2\"/><path d=\"M208,97.37V96A80,80,0,0,0,48,96v1.37A24,24,0,0,0,56,144h3.29l54.82,95.94a16,16,0,0,0,27.78,0L196.71,144H200a24,24,0,0,0,8-46.63ZM77.71,144H97.07l40.61,71.06L128,232Zm57.08,0,21.75,38.06-9.65,16.88L115.5,144Zm31,21.94L153.21,144h25.08ZM200,128H56a8,8,0,0,1,0-16,8,8,0,0,0,8-8V96a64,64,0,0,1,128,0v8a8,8,0,0,0,8,8,8,8,0,0,1,0,16Z\"/></svg>","joystick":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M216,160v48a8,8,0,0,1-8,8H48a8,8,0,0,1-8-8V160a8,8,0,0,1,8-8H208A8,8,0,0,1,216,160ZM128,88A32,32,0,1,0,96,56,32,32,0,0,0,128,88Z\" opacity=\"0.2\"/><path d=\"M208,144H136V95.19a40,40,0,1,0-16,0V144H48a16,16,0,0,0-16,16v48a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V160A16,16,0,0,0,208,144ZM104,56a24,24,0,1,1,24,24A24,24,0,0,1,104,56ZM208,208H48V160H208v48Zm-40-96h32a8,8,0,0,1,0,16H168a8,8,0,0,1,0-16Z\"/></svg>","key":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M232,98.36C230.73,136.92,198.67,168,160.09,168a71.68,71.68,0,0,1-26.92-5.17h0L120,176H96v24H72v24H40a8,8,0,0,1-8-8V187.31a8,8,0,0,1,2.34-5.65l58.83-58.83h0A71.68,71.68,0,0,1,88,95.91c0-38.58,31.08-70.64,69.64-71.87A72,72,0,0,1,232,98.36Z\" opacity=\"0.2\"/><path d=\"M216.57,39.43A80,80,0,0,0,83.91,120.78L28.69,176A15.86,15.86,0,0,0,24,187.31V216a16,16,0,0,0,16,16H72a8,8,0,0,0,8-8V208H96a8,8,0,0,0,8-8V184h16a8,8,0,0,0,5.66-2.34l9.56-9.57A79.73,79.73,0,0,0,160,176h.1A80,80,0,0,0,216.57,39.43ZM224,98.1c-1.09,34.09-29.75,61.86-63.89,61.9H160a63.7,63.7,0,0,1-23.65-4.51,8,8,0,0,0-8.84,1.68L116.69,168H96a8,8,0,0,0-8,8v16H72a8,8,0,0,0-8,8v16H40V187.31l58.83-58.82a8,8,0,0,0,1.68-8.84A63.72,63.72,0,0,1,96,95.92c0-34.14,27.81-62.8,61.9-63.89A64,64,0,0,1,224,98.1ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z\"/></svg>","lightning":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M96,240l16-80L48,136,160,16,144,96l64,24Z\" opacity=\"0.2\"/><path d=\"M215.79,118.17a8,8,0,0,0-5-5.66L153.18,90.9l14.66-73.33a8,8,0,0,0-13.69-7l-112,120a8,8,0,0,0,3,13l57.63,21.61L88.16,238.43a8,8,0,0,0,13.69,7l112-120A8,8,0,0,0,215.79,118.17ZM109.37,214l10.47-52.38a8,8,0,0,0-5-9.06L62,132.71l84.62-90.66L136.16,94.43a8,8,0,0,0,5,9.06l52.8,19.8Z\"/></svg>","link":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M218.34,119.6,183.6,154.34a46.58,46.58,0,0,1-44.31,12.26c-.31.34-.62.67-.95,1L103.6,202.34A46.63,46.63,0,1,1,37.66,136.4L72.4,101.66A46.6,46.6,0,0,1,116.71,89.4c.31-.34.62-.67,1-1L152.4,53.66a46.63,46.63,0,0,1,65.94,65.94Z\" opacity=\"0.2\"/><path d=\"M240,88.23a54.43,54.43,0,0,1-16,37L189.25,160a54.27,54.27,0,0,1-38.63,16h-.05A54.63,54.63,0,0,1,96,119.84a8,8,0,0,1,16,.45A38.62,38.62,0,0,0,150.58,160h0a38.39,38.39,0,0,0,27.31-11.31l34.75-34.75a38.63,38.63,0,0,0-54.63-54.63l-11,11A8,8,0,0,1,135.7,59l11-11A54.65,54.65,0,0,1,224,48,54.86,54.86,0,0,1,240,88.23ZM109,185.66l-11,11A38.41,38.41,0,0,1,70.6,208h0a38.63,38.63,0,0,1-27.29-65.94L78,107.31A38.63,38.63,0,0,1,144,135.71a8,8,0,0,0,7.78,8.22H152a8,8,0,0,0,8-7.78A54.86,54.86,0,0,0,144,96a54.65,54.65,0,0,0-77.27,0L32,130.75A54.62,54.62,0,0,0,70.56,224h0a54.28,54.28,0,0,0,38.64-16l11-11A8,8,0,0,0,109,185.66Z\"/></svg>","lock-key-open":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M208,76H100V56a28,28,0,0,1,28-28c13.51,0,25.65,9.62,28.24,22.39a12,12,0,1,0,23.52-4.78C174.87,21.5,153.1,4,128,4A52.06,52.06,0,0,0,76,56V76H48A20,20,0,0,0,28,96V208a20,20,0,0,0,20,20H208a20,20,0,0,0,20-20V96A20,20,0,0,0,208,76Zm-4,128H52V100H204Zm-88-30.34V180a12,12,0,0,0,24,0v-6.34a32,32,0,1,0-24,0ZM128,136a8,8,0,1,1-8,8A8,8,0,0,1,128,136Z\"/></svg>","lock-key":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M208,76H180V56A52,52,0,0,0,76,56V76H48A20,20,0,0,0,28,96V208a20,20,0,0,0,20,20H208a20,20,0,0,0,20-20V96A20,20,0,0,0,208,76ZM100,56a28,28,0,0,1,56,0V76H100ZM204,204H52V100H204Zm-76-92a32,32,0,0,0-12,61.66V180a12,12,0,0,0,24,0v-6.34A32,32,0,0,0,128,112Zm0,24a8,8,0,1,1-8,8A8,8,0,0,1,128,136Z\"/></svg>","magnifying-glass":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M192,112a80,80,0,1,1-80-80A80,80,0,0,1,192,112Z\" opacity=\"0.2\"/><path d=\"M229.66,218.34,179.6,168.28a88.21,88.21,0,1,0-11.32,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z\"/></svg>","medal":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M176,96a48,48,0,1,1-48-48A48,48,0,0,1,176,96Z\" opacity=\"0.2\"/><path d=\"M216,96A88,88,0,1,0,72,163.83V240a8,8,0,0,0,11.58,7.16L128,225l44.43,22.21A8.07,8.07,0,0,0,176,248a8,8,0,0,0,8-8V163.83A87.85,87.85,0,0,0,216,96ZM56,96a72,72,0,1,1,72,72A72.08,72.08,0,0,1,56,96ZM168,227.06l-36.43-18.21a8,8,0,0,0-7.16,0L88,227.06V174.37a87.89,87.89,0,0,0,80,0ZM128,152A56,56,0,1,0,72,96,56.06,56.06,0,0,0,128,152Zm0-96A40,40,0,1,1,88,96,40,40,0,0,1,128,56Z\"/></svg>","money":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M160,128a32,32,0,1,1-32-32A32,32,0,0,1,160,128Zm40-64a48.85,48.85,0,0,0,40,40V64Zm0,128h40V152A48.85,48.85,0,0,0,200,192ZM16,152v40H56A48.85,48.85,0,0,0,16,152Zm0-48A48.85,48.85,0,0,0,56,64H16Z\" opacity=\"0.2\"/><path d=\"M128,88a40,40,0,1,0,40,40A40,40,0,0,0,128,88Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,152ZM240,56H16a8,8,0,0,0-8,8V192a8,8,0,0,0,8,8H240a8,8,0,0,0,8-8V64A8,8,0,0,0,240,56ZM24,72H45.37A40.81,40.81,0,0,1,24,93.37Zm0,112V162.63A40.81,40.81,0,0,1,45.37,184Zm208,0H210.63A40.81,40.81,0,0,1,232,162.63Zm0-38.35A56.78,56.78,0,0,0,193.65,184H62.35A56.78,56.78,0,0,0,24,145.65v-35.3A56.78,56.78,0,0,0,62.35,72h131.3A56.78,56.78,0,0,0,232,110.35Zm0-52.28A40.81,40.81,0,0,1,210.63,72H232Z\"/></svg>","music":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M215.38,14.54a12,12,0,0,0-10.29-2.18l-128,32A12,12,0,0,0,68,56V159.35A40,40,0,1,0,92,196V113.37l104-26v40A40,40,0,1,0,220,164V24A12,12,0,0,0,215.38,14.54ZM52,212a16,16,0,1,1,16-16A16,16,0,0,1,52,212ZM92,88.63V65.37l104-26V62.63ZM180,180a16,16,0,1,1,16-16A16,16,0,0,1,180,180Z\"/></svg>","package":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M128,129.09V232a8,8,0,0,1-3.84-1l-88-48.18a8,8,0,0,1-4.16-7V80.18a8,8,0,0,1,.7-3.25Z\" opacity=\"0.2\"/><path d=\"M223.68,66.15,135.68,18a15.88,15.88,0,0,0-15.36,0l-88,48.17a16,16,0,0,0-8.32,14v95.64a16,16,0,0,0,8.32,14l88,48.17a15.88,15.88,0,0,0,15.36,0l88-48.17a16,16,0,0,0,8.32-14V80.18A16,16,0,0,0,223.68,66.15ZM128,32l80.34,44-29.77,16.3-80.35-44ZM128,120,47.66,76l33.9-18.56,80.34,44ZM40,90l80,43.78v85.79L40,175.82Zm176,85.78h0l-80,43.79V133.82l32-17.51V152a8,8,0,0,0,16,0V107.55L216,90v85.77Z\"/></svg>","path":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M224,200a24,24,0,1,1-24-24A24,24,0,0,1,224,200Z\" opacity=\"0.2\"/><path d=\"M200,168a32.06,32.06,0,0,0-31,24H72a32,32,0,0,1,0-64h96a40,40,0,0,0,0-80H72a8,8,0,0,0,0,16h96a24,24,0,0,1,0,48H72a48,48,0,0,0,0,96h97a32,32,0,1,0,31-40Zm0,48a16,16,0,1,1,16-16A16,16,0,0,1,200,216Z\"/></svg>","pizza":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M218,91.76,187.13,142.4A32,32,0,1,0,154,196.78l-19.13,31.38a8,8,0,0,1-13.7,0L84.3,167.71a32,32,0,1,0-30.48-50L38,91.76a159.77,159.77,0,0,1,180,0Z\" opacity=\"0.2\"/><path d=\"M239.54,63a15.91,15.91,0,0,0-7.25-9.9,201.49,201.49,0,0,0-208.58,0,16,16,0,0,0-5.37,22l96,157.27a16,16,0,0,0,27.36,0L194,146.53v0l43.61-71.45A15.82,15.82,0,0,0,239.54,63ZM63.59,118.5a24,24,0,1,1,24.47,40.09Zm87.92,66.95A24,24,0,0,1,176,145.37Zm32.93-53.93a40,40,0,0,0-41.38,67.77L128,224,96.5,172.43a40,40,0,1,0-41.35-67.76L48.8,94.26a152,152,0,0,1,158.39,0Zm31.1-50.93a168.12,168.12,0,0,0-175.08,0L32,66.77a185.6,185.6,0,0,1,192,0Z\"/></svg>","puzzle-piece":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M204,168a28,28,0,0,0,12-2.69V208a8,8,0,0,1-8,8H64a8,8,0,0,1-8-8V165.31a28,28,0,1,1,0-50.62V72a8,8,0,0,1,8-8h46.69a28,28,0,1,1,50.61,0H208a8,8,0,0,1,8,8v42.69A28,28,0,1,0,204,168Z\" opacity=\"0.2\"/><path d=\"M220.27,158.54a8,8,0,0,0-7.7-.46,20,20,0,1,1,0-36.16A8,8,0,0,0,224,114.69V72a16,16,0,0,0-16-16H171.78a35.36,35.36,0,0,0,.22-4,36.15,36.15,0,0,0-11.36-26.25,36,36,0,0,0-60.55,23.63,36.56,36.56,0,0,0,.14,6.62H64A16,16,0,0,0,48,72v32.22a35.36,35.36,0,0,0-4-.22,36.12,36.12,0,0,0-26.24,11.36,35.7,35.7,0,0,0-9.69,27,36.08,36.08,0,0,0,33.31,33.6,36.56,36.56,0,0,0,6.62-.14V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V165.31A8,8,0,0,0,220.27,158.54ZM208,208H64V165.31a8,8,0,0,0-11.43-7.23,20,20,0,1,1,0-36.16A8,8,0,0,0,64,114.69V72h46.69a8,8,0,0,0,7.23-11.43,20,20,0,1,1,36.16,0A8,8,0,0,0,161.31,72H208v32.23a35.68,35.68,0,0,0-6.62-.14A36,36,0,0,0,204,176a35.36,35.36,0,0,0,4-.22Z\"/></svg>","puzzle":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M165.78,224H208a16,16,0,0,0,16-16V170.35A8,8,0,0,0,212.94,163a23.37,23.37,0,0,1-8.94,1.77c-13.23,0-24-11.1-24-24.73s10.77-24.73,24-24.73a23.37,23.37,0,0,1,8.94,1.77A8,8,0,0,0,224,109.65V72a16,16,0,0,0-16-16H171.78a35.36,35.36,0,0,0,.22-4,36,36,0,0,0-72,0,35.36,35.36,0,0,0,.22,4H64A16,16,0,0,0,48,72v32.22a35.36,35.36,0,0,0-4-.22,36,36,0,0,0,0,72,35.36,35.36,0,0,0,4-.22V208a16,16,0,0,0,16,16h42.22\"/></svg>","question":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M224,128a96,96,0,1,1-96-96A96,96,0,0,1,224,128Z\" opacity=\"0.2\"/><path d=\"M140,180a12,12,0,1,1-12-12A12,12,0,0,1,140,180ZM128,72c-22.06,0-40,16.15-40,36v4a8,8,0,0,0,16,0v-4c0-11,10.77-20,24-20s24,9,24,20-10.77,20-24,20a8,8,0,0,0-8,8v8a8,8,0,0,0,16,0v-.72c18.24-3.35,32-17.9,32-35.28C168,88.15,150.06,72,128,72Zm104,56A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z\"/></svg>","ranking":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M40,96H88V208H32V104A8,8,0,0,1,40,96Zm176,40H168v72h56V144A8,8,0,0,0,216,136Z\" opacity=\"0.2\"/><path d=\"M112.41,102.53a8,8,0,0,1,5.06-10.12l12-4A8,8,0,0,1,140,96v40a8,8,0,0,1-16,0V107.1l-1.47.49A8,8,0,0,1,112.41,102.53ZM248,208a8,8,0,0,1-8,8H16a8,8,0,0,1,0-16h8V104A16,16,0,0,1,40,88H80V56A16,16,0,0,1,96,40h64a16,16,0,0,1,16,16v72h40a16,16,0,0,1,16,16v56h8A8,8,0,0,1,248,208Zm-72-64v56h40V144ZM96,200h64V56H96Zm-56,0H80V104H40Z\"/></svg>","receipt":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M224,56V208l-32-16-32,16-32-16L96,208,64,192,32,208V56a8,8,0,0,1,8-8H216A8,8,0,0,1,224,56Z\" opacity=\"0.2\"/><path d=\"M72,104a8,8,0,0,1,8-8h96a8,8,0,0,1,0,16H80A8,8,0,0,1,72,104Zm8,40h96a8,8,0,0,0,0-16H80a8,8,0,0,0,0,16ZM232,56V208a8,8,0,0,1-11.58,7.15L192,200.94l-28.42,14.21a8,8,0,0,1-7.16,0L128,200.94,99.58,215.15a8,8,0,0,1-7.16,0L64,200.94,35.58,215.15A8,8,0,0,1,24,208V56A16,16,0,0,1,40,40H216A16,16,0,0,1,232,56Zm-16,0H40V195.06l20.42-10.22a8,8,0,0,1,7.16,0L96,199.06l28.42-14.22a8,8,0,0,1,7.16,0L160,199.06l28.42-14.22a8,8,0,0,1,7.16,0L216,195.06Z\"/></svg>","rocket-launch":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M184,120v61.65a8,8,0,0,1-2.34,5.65l-34.35,34.35a8,8,0,0,1-13.57-4.53L128,176ZM136,72H74.35a8,8,0,0,0-5.65,2.34L34.35,108.69a8,8,0,0,0,4.53,13.57L80,128ZM40,216c37.65,0,50.69-19.69,54.56-28.18L68.18,161.44C59.69,165.31,40,178.35,40,216Z\" opacity=\"0.2\"/><path d=\"M223.85,47.12a16,16,0,0,0-15-15c-12.58-.75-44.73.4-71.41,27.07L132.69,64H74.36A15.91,15.91,0,0,0,63,68.68L28.7,103a16,16,0,0,0,9.07,27.16l38.47,5.37,44.21,44.21,5.37,38.49a15.94,15.94,0,0,0,10.78,12.92,16.11,16.11,0,0,0,5.1.83A15.91,15.91,0,0,0,153,227.3L187.32,193A15.91,15.91,0,0,0,192,181.64V123.31l4.77-4.77C223.45,91.86,224.6,59.71,223.85,47.12ZM74.36,80h42.33L77.16,119.52,40,114.34Zm74.41-9.45a76.65,76.65,0,0,1,59.11-22.47,76.46,76.46,0,0,1-22.42,59.16L128,164.68,91.32,128ZM176,181.64,141.67,216l-5.19-37.17L176,139.31Zm-74.16,9.5C97.34,201,82.29,224,40,224a8,8,0,0,1-8-8c0-42.29,23-57.34,32.86-61.85a8,8,0,0,1,6.64,14.56c-6.43,2.93-20.62,12.36-23.12,38.91,26.55-2.5,36-16.69,38.91-23.12a8,8,0,1,1,14.56,6.64Z\"/></svg>","rocket":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M94.81,192,65.36,214.24a8,8,0,0,1-12.81-4.51L40.19,154.1a8,8,0,0,1,1.66-6.86l30.31-36.33C71,134.25,76.7,161.43,94.81,192Zm119.34-44.76-30.31-36.33c1.21,23.34-4.54,50.52-22.65,81.09l29.45,22.24a8,8,0,0,0,12.81-4.51l12.36-55.63A8,8,0,0,0,214.15,147.24Z\" opacity=\"0.2\"/><path d=\"M152,224a8,8,0,0,1-8,8H112a8,8,0,0,1,0-16h32A8,8,0,0,1,152,224ZM128,112a12,12,0,1,0-12-12A12,12,0,0,0,128,112Zm95.62,43.83-12.36,55.63a16,16,0,0,1-25.51,9.11L158.51,200h-61L70.25,220.57a16,16,0,0,1-25.51-9.11L32.38,155.83a16.09,16.09,0,0,1,3.32-13.71l28.56-34.26a123.07,123.07,0,0,1,8.57-36.67c12.9-32.34,36-52.63,45.37-59.85a16,16,0,0,1,19.6,0c9.34,7.22,32.47,27.51,45.37,59.85a123.07,123.07,0,0,1,8.57,36.67l28.56,34.26A16.09,16.09,0,0,1,223.62,155.83ZM99.43,184h57.14c21.12-37.54,25.07-73.48,11.74-106.88C156.55,47.64,134.49,29,128,24c-6.51,5-28.57,23.64-40.33,53.12C74.36,110.52,78.31,146.46,99.43,184Zm-15,5.85Q68.28,160.5,64.83,132.16L48,152.36,60.36,208l.18-.13ZM208,152.36l-16.83-20.2q-3.42,28.28-19.56,57.69l23.85,18,.18.13Z\"/></svg>","scooter":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M72,172a28,28,0,1,1-28-28A28,28,0,0,1,72,172Zm140-28a28,28,0,1,0,28,28A28,28,0,0,0,212,144Z\" opacity=\"0.2\"/><path d=\"M212,136c-1.18,0-2.35.06-3.51.17l-32.9-98.7A8,8,0,0,0,168,32H136a8,8,0,0,0,0,16h26.23l17.44,52.31L124.21,168H79.77a36,36,0,1,0-1.83,16H128a8,8,0,0,0,6.19-2.93l51.46-62.81,7.66,23A36,36,0,1,0,212,136ZM44,192a20,20,0,1,1,20-20A20,20,0,0,1,44,192Zm168,0a20,20,0,1,1,20-20A20,20,0,0,1,212,192Z\"/></svg>","seal-check":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M232,128c0,12.51-17.82,21.95-22.68,33.69-4.68,11.32,1.42,30.65-7.78,39.85s-28.53,3.1-39.85,7.78C150,214.18,140.5,232,128,232s-22-17.82-33.69-22.68c-11.32-4.68-30.65,1.42-39.85-7.78s-3.1-28.53-7.78-39.85C41.82,150,24,140.5,24,128s17.82-22,22.68-33.69C51.36,83,45.26,63.66,54.46,54.46S83,51.36,94.31,46.68C106.05,41.82,115.5,24,128,24S150,41.82,161.69,46.68c11.32,4.68,30.65-1.42,39.85,7.78s3.1,28.53,7.78,39.85C214.18,106.05,232,115.5,232,128Z\" opacity=\"0.2\"/><path d=\"M225.86,102.82c-3.77-3.94-7.67-8-9.14-11.57-1.36-3.27-1.44-8.69-1.52-13.94-.15-9.76-.31-20.82-8-28.51s-18.75-7.85-28.51-8c-5.25-.08-10.67-.16-13.94-1.52-3.56-1.47-7.63-5.37-11.57-9.14C146.28,23.51,138.44,16,128,16s-18.27,7.51-25.18,14.14c-3.94,3.77-8,7.67-11.57,9.14C88,40.64,82.56,40.72,77.31,40.8c-9.76.15-20.82.31-28.51,8S41,67.55,40.8,77.31c-.08,5.25-.16,10.67-1.52,13.94-1.47,3.56-5.37,7.63-9.14,11.57C23.51,109.72,16,117.56,16,128s7.51,18.27,14.14,25.18c3.77,3.94,7.67,8,9.14,11.57,1.36,3.27,1.44,8.69,1.52,13.94.15,9.76.31,20.82,8,28.51s18.75,7.85,28.51,8c5.25.08,10.67.16,13.94,1.52,3.56,1.47,7.63,5.37,11.57,9.14C109.72,232.49,117.56,240,128,240s18.27-7.51,25.18-14.14c3.94-3.77,8-7.67,11.57-9.14,3.27-1.36,8.69-1.44,13.94-1.52,9.76-.15,20.82-.31,28.51-8s7.85-18.75,8-28.51c.08-5.25.16-10.67,1.52-13.94,1.47-3.56,5.37-7.63,9.14-11.57C232.49,146.28,240,138.44,240,128S232.49,109.73,225.86,102.82Zm-11.55,39.29c-4.79,5-9.75,10.17-12.38,16.52-2.52,6.1-2.63,13.07-2.73,19.82-.1,7-.21,14.33-3.32,17.43s-10.39,3.22-17.43,3.32c-6.75.1-13.72.21-19.82,2.73-6.35,2.63-11.52,7.59-16.52,12.38S132,224,128,224s-9.15-4.92-14.11-9.69-10.17-9.75-16.52-12.38c-6.1-2.52-13.07-2.63-19.82-2.73-7-.1-14.33-.21-17.43-3.32s-3.22-10.39-3.32-17.43c-.1-6.75-.21-13.72-2.73-19.82-2.63-6.35-7.59-11.52-12.38-16.52S32,132,32,128s4.92-9.15,9.69-14.11,9.75-10.17,12.38-16.52c2.52-6.1,2.63-13.07,2.73-19.82.1-7,.21-14.33,3.32-17.43S70.51,56.9,77.55,56.8c6.75-.1,13.72-.21,19.82-2.73,6.35-2.63,11.52-7.59,16.52-12.38S124,32,128,32s9.15,4.92,14.11,9.69,10.17,9.75,16.52,12.38c6.1,2.52,13.07,2.63,19.82,2.73,7,.1,14.33.21,17.43,3.32s3.22,10.39,3.32,17.43c.1,6.75.21,13.72,2.73,19.82,2.63,6.35,7.59,11.52,12.38,16.52S224,124,224,128,219.08,137.15,214.31,142.11ZM173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34Z\"/></svg>","selection-plus":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M216,40V216H40V40Z\" opacity=\"0.2\"/><path d=\"M152,40a8,8,0,0,1-8,8H112a8,8,0,0,1,0-16h32A8,8,0,0,1,152,40Zm-8,168H112a8,8,0,0,0,0,16h32a8,8,0,0,0,0-16ZM208,48V72a8,8,0,0,0,16,0V48a16,16,0,0,0-16-16H184a8,8,0,0,0,0,16Zm8,56a8,8,0,0,0-8,8v32a8,8,0,0,0,16,0V112A8,8,0,0,0,216,104ZM40,152a8,8,0,0,0,8-8V112a8,8,0,0,0-16,0v32A8,8,0,0,0,40,152Zm32,56H48V184a8,8,0,0,0-16,0v24a16,16,0,0,0,16,16H72a8,8,0,0,0,0-16ZM72,32H48A16,16,0,0,0,32,48V72a8,8,0,0,0,16,0V48H72a8,8,0,0,0,0-16ZM240,208H224V192a8,8,0,0,0-16,0v16H192a8,8,0,0,0,0,16h16v16a8,8,0,0,0,16,0V224h16a8,8,0,0,0,0-16Z\"/></svg>","shooting-star":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M230.08,78.26l-31.84,26.88L208,145.33a5.46,5.46,0,0,1-8.19,5.86L164,129.66l-35.78,21.53a5.46,5.46,0,0,1-8.19-5.86l9.73-40.19L97.92,78.26a5.38,5.38,0,0,1,3.13-9.48l41.79-3.31,16.1-38.14a5.51,5.51,0,0,1,10.12,0l16.1,38.14L227,68.78A5.38,5.38,0,0,1,230.08,78.26Z\" opacity=\"0.2\"/><path d=\"M239.35,70.08a13.41,13.41,0,0,0-11.77-9.28l-36.94-2.92L176.43,24.22a13.51,13.51,0,0,0-24.86,0L137.36,57.88,100.42,60.8a13.39,13.39,0,0,0-7.66,23.58l28.06,23.68-8.56,35.39a13.32,13.32,0,0,0,5.1,13.91,13.51,13.51,0,0,0,15,.69L164,139l31.65,19.06a13.54,13.54,0,0,0,15-.69,13.34,13.34,0,0,0,5.09-13.91l-8.56-35.39,28.06-23.68A13.32,13.32,0,0,0,239.35,70.08ZM193.08,99a8,8,0,0,0-2.61,8l8.28,34.21L168.13,122.8a8,8,0,0,0-8.25,0l-30.62,18.43L137.54,107a8,8,0,0,0-2.62-8L108,76.26l35.52-2.81a8,8,0,0,0,6.74-4.87L164,35.91l13.79,32.67a8,8,0,0,0,6.74,4.87l35.53,2.81Zm-105,24.18L29.66,181.66a8,8,0,0,1-11.32-11.32l58.45-58.45a8,8,0,0,1,11.32,11.32Zm10.81,49.87a8,8,0,0,1,0,11.31L45.66,237.66a8,8,0,0,1-11.32-11.32l53.27-53.26A8,8,0,0,1,98.92,173.08Zm73-1a8,8,0,0,1,0,11.32l-54.28,54.28a8,8,0,0,1-11.32-11.32l54.29-54.28A8,8,0,0,1,171.94,172.06Z\"/></svg>","shopping-bag-open":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M224,56V80H32V56a8,8,0,0,1,8-8H216A8,8,0,0,1,224,56Z\" opacity=\"0.2\"/><path d=\"M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,16V72H40V56Zm0,144H40V88H216V200Zm-40-88a48,48,0,0,1-96,0,8,8,0,0,1,16,0,32,32,0,0,0,64,0,8,8,0,0,1,16,0Z\"/></svg>","speaker-high":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M157.27,21.22a12,12,0,0,0-12.64,1.31L75.88,76H32A20,20,0,0,0,12,96v64a20,20,0,0,0,20,20H75.88l68.75,53.47A12,12,0,0,0,164,224V32A12,12,0,0,0,157.27,21.22ZM36,100H68v56H36Zm104,99.46L92,162.13V93.87l48-37.33ZM212,128a44,44,0,0,1-11,29.11,12,12,0,1,1-18-15.88,20,20,0,0,0,0-26.43,12,12,0,0,1,18-15.86A43.94,43.94,0,0,1,212,128Zm40,0a83.87,83.87,0,0,1-21.39,56,12,12,0,0,1-17.89-16,60,60,0,0,0,0-80,12,12,0,1,1,17.88-16A83.87,83.87,0,0,1,252,128Z\"/></svg>","speaker-slash":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M56.88,31.93A12,12,0,1,0,39.12,48.07L64.51,76H32A20,20,0,0,0,12,96v64a20,20,0,0,0,20,20H75.88l68.75,53.47A12,12,0,0,0,164,224V185.44l35.12,38.63a12,12,0,0,0,17.76-16.14ZM36,100H68v56H36Zm104,99.46L92,162.13V106.24L140,159Zm-31-134a12,12,0,0,1,2.11-16.84l33.51-26.07A12,12,0,0,1,164,32V94.94a12,12,0,0,1-24,0V56.54l-14.15,11A12,12,0,0,1,109,65.44Zm74,49.35a12,12,0,0,1,18-15.85,44,44,0,0,1,5.55,50.21,12,12,0,0,1-21-11.55A19.67,19.67,0,0,0,188,128,20,20,0,0,0,183,114.79ZM252,128a84.18,84.18,0,0,1-19.11,53.35,12,12,0,1,1-18.53-15.25A60,60,0,0,0,212.73,88a12,12,0,1,1,17.88-16A83.87,83.87,0,0,1,252,128Z\"/></svg>","spinner":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M224,128a96,96,0,1,1-96-96A96,96,0,0,1,224,128Z\" opacity=\"0.2\"/><path d=\"M136,32V64a8,8,0,0,1-16,0V32a8,8,0,0,1,16,0Zm37.25,58.75a8,8,0,0,0,5.66-2.35l22.63-22.62a8,8,0,0,0-11.32-11.32L167.6,77.09a8,8,0,0,0,5.65,13.66ZM224,120H192a8,8,0,0,0,0,16h32a8,8,0,0,0,0-16Zm-45.09,47.6a8,8,0,0,0-11.31,11.31l22.62,22.63a8,8,0,0,0,11.32-11.32ZM128,184a8,8,0,0,0-8,8v32a8,8,0,0,0,16,0V192A8,8,0,0,0,128,184ZM77.09,167.6,54.46,190.22a8,8,0,0,0,11.32,11.32L88.4,178.91A8,8,0,0,0,77.09,167.6ZM72,128a8,8,0,0,0-8-8H32a8,8,0,0,0,0,16H64A8,8,0,0,0,72,128ZM65.78,54.46A8,8,0,0,0,54.46,65.78L77.09,88.4A8,8,0,0,0,88.4,77.09Z\"/></svg>","stack":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M224,80l-96,56L32,80l96-56Z\" opacity=\"0.2\"/><path d=\"M230.91,172A8,8,0,0,1,228,182.91l-96,56a8,8,0,0,1-8.06,0l-96-56A8,8,0,0,1,36,169.09l92,53.65,92-53.65A8,8,0,0,1,230.91,172ZM220,121.09l-92,53.65L36,121.09A8,8,0,0,0,28,134.91l96,56a8,8,0,0,0,8.06,0l96-56A8,8,0,1,0,220,121.09ZM24,80a8,8,0,0,1,4-6.91l96-56a8,8,0,0,1,8.06,0l96,56a8,8,0,0,1,0,13.82l-96,56a8,8,0,0,1-8.06,0l-96-56A8,8,0,0,1,24,80Zm23.88,0L128,126.74,208.12,80,128,33.26Z\"/></svg>","star":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M229.06,108.79l-48.7,42,14.88,62.79a8.4,8.4,0,0,1-12.52,9.17L128,189.09,73.28,222.74a8.4,8.4,0,0,1-12.52-9.17l14.88-62.79-48.7-42A8.46,8.46,0,0,1,31.73,94L95.64,88.8l24.62-59.6a8.36,8.36,0,0,1,15.48,0l24.62,59.6L224.27,94A8.46,8.46,0,0,1,229.06,108.79Z\" opacity=\"0.2\"/><path d=\"M239.18,97.26A16.38,16.38,0,0,0,224.92,86l-59-4.76L143.14,26.15a16.36,16.36,0,0,0-30.27,0L90.11,81.23,31.08,86a16.46,16.46,0,0,0-9.37,28.86l45,38.83L53,211.75a16.38,16.38,0,0,0,24.5,17.82L128,198.49l50.53,31.08A16.4,16.4,0,0,0,203,211.75l-13.76-58.07,45-38.83A16.43,16.43,0,0,0,239.18,97.26Zm-15.34,5.47-48.7,42a8,8,0,0,0-2.56,7.91l14.88,62.8a.37.37,0,0,1-.17.48c-.18.14-.23.11-.38,0l-54.72-33.65a8,8,0,0,0-8.38,0L69.09,215.94c-.15.09-.19.12-.38,0a.37.37,0,0,1-.17-.48l14.88-62.8a8,8,0,0,0-2.56-7.91l-48.7-42c-.12-.1-.23-.19-.13-.5s.18-.27.33-.29l63.92-5.16A8,8,0,0,0,103,91.86l24.62-59.61c.08-.17.11-.25.35-.25s.27.08.35.25L153,91.86a8,8,0,0,0,6.75,4.92l63.92,5.16c.15,0,.24,0,.33.29S224,102.63,223.84,102.73Z\"/></svg>","steering-wheel":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M222.4,145.55A96.6,96.6,0,0,1,218.54,160h-53a8,8,0,0,0-7.5,5.19l-21.9,58.47c-2.69.22-5.41.34-8.15.34s-5.5-.12-8.2-.35L97.94,165.2a8,8,0,0,0-7.49-5.2h-53a96.6,96.6,0,0,1-3.86-14.45,128,128,0,0,1,188.8,0Z\" opacity=\"0.2\"/><path d=\"M128,152a12,12,0,1,1,12-12A12,12,0,0,1,128,152Zm104-24A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128ZM40,128v.33a135.93,135.93,0,0,1,176,0V128a88,88,0,0,0-176,0Zm67.5,85.58L90.45,168H49.63A88.35,88.35,0,0,0,107.5,213.58ZM128,216c.83,0,1.66,0,2.49,0l20.07-53.57a16.07,16.07,0,0,1,15-10.39h47.12c.38-1.31.72-2.64,1-4a120,120,0,0,0-171.4,0c.31,1.34.65,2.67,1,4H90.45a16.08,16.08,0,0,1,15,10.4l20,53.56C126.31,216,127.15,216,128,216Zm78.37-48H165.55l-17.09,45.59A88.34,88.34,0,0,0,206.37,168Z\"/></svg>","student":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M224,64,128,96,32,64l96-32Z\" opacity=\"0.2\"/><path d=\"M226.53,56.41l-96-32a8,8,0,0,0-5.06,0l-96,32a8,8,0,0,0-5.4,6.75A5,5,0,0,0,24,64v80a8,8,0,0,0,16,0V75.1L73.59,86.29a64,64,0,0,0,20.65,88.05c-18,7.06-33.56,19.83-44.94,37.29a8,8,0,1,0,13.4,8.74C77.77,197.25,101.57,184,128,184s50.23,13.25,65.3,36.37a8,8,0,0,0,13.4-8.74c-11.38-17.46-27-30.23-44.94-37.29a64,64,0,0,0,20.65-88l44.12-14.7a8,8,0,0,0,0-15.18ZM176,120A48,48,0,1,1,89.35,91.55l36.12,12a8,8,0,0,0,5.06,0l36.12-12A47.89,47.89,0,0,1,176,120ZM128,87.57,57.3,64,128,40.43,198.7,64Z\"/></svg>","target":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M176,128a48,48,0,1,1-48-48A48,48,0,0,1,176,128Z\" opacity=\"0.2\"/><path d=\"M221.87,83.16A104.1,104.1,0,1,1,195.67,49l22.67-22.68a8,8,0,0,1,11.32,11.32l-96,96a8,8,0,0,1-11.32-11.32l27.72-27.72a40,40,0,1,0,17.87,31.09,8,8,0,1,1,16-.9,56,56,0,1,1-22.38-41.65L184.3,60.39a87.88,87.88,0,1,0,23.13,29.67,8,8,0,0,1,14.44-6.9Z\"/></svg>","ticket":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M200,128a32,32,0,0,0,32,32v32a8,8,0,0,1-8,8H96V56H224a8,8,0,0,1,8,8V96A32,32,0,0,0,200,128Z\" opacity=\"0.2\"/><path d=\"M232,104a8,8,0,0,0,8-8V64a16,16,0,0,0-16-16H32A16,16,0,0,0,16,64V96a8,8,0,0,0,8,8,24,24,0,0,1,0,48,8,8,0,0,0-8,8v32a16,16,0,0,0,16,16H224a16,16,0,0,0,16-16V160a8,8,0,0,0-8-8,24,24,0,0,1,0-48ZM32,167.2a40,40,0,0,0,0-78.4V64H88V192H32Zm192,0V192H104V64H224V88.8a40,40,0,0,0,0,78.4Z\"/></svg>","timer":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M216,136a88,88,0,1,1-88-88A88,88,0,0,1,216,136Z\" opacity=\"0.2\"/><path d=\"M128,40a96,96,0,1,0,96,96A96.11,96.11,0,0,0,128,40Zm0,176a80,80,0,1,1,80-80A80.09,80.09,0,0,1,128,216ZM173.66,90.34a8,8,0,0,1,0,11.32l-40,40a8,8,0,0,1-11.32-11.32l40-40A8,8,0,0,1,173.66,90.34ZM96,16a8,8,0,0,1,8-8h48a8,8,0,0,1,0,16H104A8,8,0,0,1,96,16Z\"/></svg>","trend-up":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M232,56v64L168,56Z\" opacity=\"0.2\"/><path d=\"M232,48H168a8,8,0,0,0-5.66,13.66L188.69,88,136,140.69l-34.34-34.35a8,8,0,0,0-11.32,0l-72,72a8,8,0,0,0,11.32,11.32L96,123.31l34.34,34.35a8,8,0,0,0,11.32,0L200,99.31l26.34,26.35A8,8,0,0,0,240,120V56A8,8,0,0,0,232,48Zm-8,52.69L187.31,64H224Z\"/></svg>","trophy":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M200,48v63.1c0,39.7-31.75,72.6-71.45,72.9A72,72,0,0,1,56,112V48Z\" opacity=\"0.2\"/><path d=\"M232,64H208V48a8,8,0,0,0-8-8H56a8,8,0,0,0-8,8V64H24A16,16,0,0,0,8,80V96a40,40,0,0,0,40,40h3.65A80.13,80.13,0,0,0,120,191.61V216H96a8,8,0,0,0,0,16h64a8,8,0,0,0,0-16H136V191.58c31.94-3.23,58.44-25.64,68.08-55.58H208a40,40,0,0,0,40-40V80A16,16,0,0,0,232,64ZM48,120A24,24,0,0,1,24,96V80H48v32q0,4,.39,8Zm144-8.9c0,35.52-29,64.64-64,64.9a64,64,0,0,1-64-64V56H192ZM232,96a24,24,0,0,1-24,24h-.5a81.81,81.81,0,0,0,.5-8.9V80h24Z\"/></svg>","users-three":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M168,144a40,40,0,1,1-40-40A40,40,0,0,1,168,144ZM64,56A32,32,0,1,0,96,88,32,32,0,0,0,64,56Zm128,0a32,32,0,1,0,32,32A32,32,0,0,0,192,56Z\" opacity=\"0.2\"/><path d=\"M244.8,150.4a8,8,0,0,1-11.2-1.6A51.6,51.6,0,0,0,192,128a8,8,0,0,1,0-16,24,24,0,1,0-23.24-30,8,8,0,1,1-15.5-4A40,40,0,1,1,219,117.51a67.94,67.94,0,0,1,27.43,21.68A8,8,0,0,1,244.8,150.4ZM190.92,212a8,8,0,1,1-13.85,8,57,57,0,0,0-98.15,0,8,8,0,1,1-13.84-8,72.06,72.06,0,0,1,33.74-29.92,48,48,0,1,1,58.36,0A72.06,72.06,0,0,1,190.92,212ZM128,176a32,32,0,1,0-32-32A32,32,0,0,0,128,176ZM72,120a8,8,0,0,0-8-8A24,24,0,1,1,87.24,82a8,8,0,1,0,15.5-4A40,40,0,1,0,37,117.51,67.94,67.94,0,0,0,9.6,139.19a8,8,0,1,0,12.8,9.61A51.6,51.6,0,0,1,64,128,8,8,0,0,0,72,120Z\"/></svg>","x":"<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\" fill=\"currentColor\"><path d=\"M208.49,191.51a12,12,0,0,1-17,17L128,145,64.49,208.49a12,12,0,0,1-17-17L111,128,47.51,64.49a12,12,0,0,1,17-17L128,111l63.51-63.52a12,12,0,0,1,17,17L145,128Z\"/></svg>"};
+const $=s=>document.querySelector(s)
+const sectors=['Все','Финтех','Ретейл','Телеком','HR','Транспорт','FMCG','Медиа']
+const symbols=Object.fromEntries(projects.flatMap(p=>p.tags.map((t,i)=>[t,p.glyphs[i]])))
+const reduced=matchMedia('(prefers-reduced-motion: reduce)')
+const linkedProject=()=>projects.find(p=>p.id===location.hash.slice(1))
+let current=linkedProject()||projects.find(p=>p.id==='dodo'), sector=0, frame=0, busy=false, locks=[false,false,false]
+const visited=new Map()
+let welcome=!linkedProject(),finishTimer,finished=false
+function finishCollection(){
+ clearTimeout(finishTimer)
+ if(finished||opened.size!==projects.length)return
+ if(busy||modal.open){finishTimer=setTimeout(finishCollection,900);return}
+ finished=true
+ bonus='final'
+ stopCelebration();controls();showFaces();card(!reduced.matches)
+ if(!reduced.matches)turnScreen(true)
+ celebrate('final',reduced.matches)
+}
+const pad=n=>String(n).padStart(2,'0')
+const choose=list=>list[Math.floor(Math.random()*list.length)]
+const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms))
+// Short mechanical transients and tuned metal bars. No samples or network requests.
+let ac, master, noiseBuffer, sound=true
+try{sound=localStorage.getItem('reb8t-machine-sound')!=='off'}catch{}
+function armSound(startMusic=true){
+ if(!window.AudioContext||(!sound&&!musicWanted))return
+ if(!ac){
+  ac=new AudioContext()
+  master=ac.createGain()
+  master.gain.value=sound?.32:0
+  master.connect(ac.destination)
+  noiseBuffer=ac.createBuffer(1,Math.floor(ac.sampleRate*.35),ac.sampleRate)
+  const data=noiseBuffer.getChannelData(0)
+  for(let n=0;n<data.length;n++)data[n]=Math.random()*2-1
+ }
+ if(document.hidden)return
+ if(ac.state!=='running')ac.resume().catch(()=>{})
+ if(startMusic&&musicWanted&&!scoreTimer)startScore()
+}
+function pulse(hz,endHz,duration,level,after=0,kind='sine'){
+ if(!ac||!sound)return
+ const t=ac.currentTime+after
+ const v=ac.createGain(),noise=kind==='noise'
+ const src=noise?ac.createBufferSource():ac.createOscillator()
+ if(noise){
+  src.buffer=noiseBuffer
+  const filter=ac.createBiquadFilter()
+  filter.type='bandpass'
+  filter.frequency.value=hz
+  filter.Q.value=1.6
+  src.connect(filter).connect(v)
+ }else{
+  src.type=kind
+  src.frequency.setValueAtTime(hz,t)
+  src.frequency.exponentialRampToValueAtTime(endHz,t+duration)
+  src.connect(v)
+ }
+ v.gain.setValueAtTime(0,t)
+ v.gain.linearRampToValueAtTime(level,t+.0025)
+ v.gain.exponentialRampToValueAtTime(.0001,t+duration)
+ v.connect(master)
+ src.start(t);src.stop(t+duration+.01)
+}
+function tick(freq=410){
+ pulse(freq,100,.07,.29,0,'triangle')
+ pulse(3100,0,.026,.29,0,'noise')
+ pulse(1200,0,.045,.22,.022,'noise')
+}
+function gear(){
+ pulse(2100+Math.random()*1250,0,.028,.12,0,'noise')
+ pulse(540+Math.random()*75,310,.026,.033,0,'triangle')
+}
+function clunk(){
+ pulse(162,46,.19,.56)
+ pulse(940,0,.13,.38,0,'noise')
+ pulse(3500,0,.06,.22,.028,'noise')
+}
+function ring(freq,at=0,gain=1){
+ pulse(freq,freq,.36,.19*gain,at)
+ pulse(freq*2.013,freq*2.012,.21,.062*gain,at)
+ pulse(freq*3.97,freq*3.96,.08,.028*gain,at)
+}
+
+// 132 BPM. Public-domain Jingle Bells theme over a four-on-the-floor groove.
+// Bars 17–24 break down to chimes before the final octave response.
+let musicWanted=true,scoreTimer=null,musicBus,keysBus,barAt,barIndex=0,kit
+try{musicWanted=localStorage.getItem('reb8t-machine-music')!=='off'}catch{}
+const beat=60/132,barLength=beat*4
+const harmonies=[
+ [36,55,60,64,67],[33,57,60,64,67],[41,57,60,65,69],[43,55,59,62,65],
+ [36,55,60,64,67],[33,57,60,64,67],[41,57,60,65,69],[36,55,60,64,67]
+]
+// Eighth-note grid, zeros leave room for the delayed overtones.
+const hook=[
+ [76,76,76,0,76,76,76,0],[76,79,72,74,76,0,0,0],
+ [77,77,77,77,77,76,76,76],[76,74,74,76,74,0,79,0],
+ [76,76,76,0,76,76,76,0],[76,79,72,74,76,0,0,0],
+ [77,77,77,77,77,76,76,76],[79,79,77,74,72,0,0,0]
+]
+const noteHz=n=>440*Math.pow(2,(n-69)/12)
+function instruments(){
+ musicBus=ac.createGain()
+ musicBus.gain.value=0
+ musicBus.connect(ac.destination)
+ keysBus=ac.createGain()
+ keysBus.connect(musicBus)
+ const echo=ac.createDelay(1),wet=ac.createGain()
+ echo.delayTime.value=.75*beat
+ wet.gain.value=.135
+ keysBus.connect(echo).connect(wet).connect(musicBus)
+ const wave=partials=>ac.createPeriodicWave(new Float32Array(partials.length),Float32Array.from(partials))
+ kit={
+  keys:wave([0,1,.28,.09,.04,.016]),
+  bass:wave([0,1,.51,.22,.11,.08,.04]),
+  bell:wave([0,1,.18,.025,.11,.018,.02])
+ }
+}
+function voice(t,hz,len,gain,timbre,pan=0){
+ const env=ac.createGain(),drum=timbre==='hat'||timbre==='brush'
+ const src=drum?ac.createBufferSource():ac.createOscillator()
+ if(drum){
+  src.buffer=noiseBuffer
+  const filter=ac.createBiquadFilter()
+  filter.type=timbre==='hat'?'highpass':'bandpass'
+  filter.frequency.value=hz
+  src.connect(filter).connect(env)
+ }else{
+  src.frequency.setValueAtTime(hz,t)
+  if(timbre==='kick')src.frequency.exponentialRampToValueAtTime(54,t+.054)
+  else src.setPeriodicWave(kit[timbre])
+  src.connect(env)
+ }
+ const attack=timbre==='keys'?.016:.004
+ env.gain.setValueAtTime(0,t)
+ env.gain.linearRampToValueAtTime(gain,t+attack)
+ env.gain.exponentialRampToValueAtTime(gain*.38,t+len*.38)
+ env.gain.exponentialRampToValueAtTime(.00005,t+len)
+ const out=timbre==='keys'||timbre==='bell'?keysBus:musicBus
+ if(pan&&ac.createStereoPanner){
+  const pos=ac.createStereoPanner()
+  pos.pan.value=pan
+  env.connect(pos).connect(out)
+ }else env.connect(out)
+ src.start(t);src.stop(t+len+.01)
+}
+function chime(t,n,gain,pan){
+ const f=noteHz(n)
+ voice(t,f,.69,gain,'bell',pan)
+ voice(t,f*2.013,.32,gain*.34,'bell',-pan)
+ voice(t,f*4.16,.135,gain*.19,'bell',pan)
+}
+function playBar(i,start){
+ const j=i%8,[root,...chord]=harmonies[j]
+ const time=offset=>start+offset*beat
+ const breakbeat=i>=16&&i<24
+ const variation=i>=8&&i<16
+ for(let k=0;k<4;k++){
+  if(!breakbeat||i===23&&k<3){
+   voice(time(k),158,.295,.46,'kick')
+   voice(time(k),1600,.028,.074,'brush')
+   voice(time(k+.5),noteHz(root),beat*.46,.235,'bass')
+   if(i>=8&&k%2)voice(time(k+.75),noteHz(root+12),.103,.091,'bass')
+   voice(time(k+.5),7640,.147,.079,'hat',.25)
+   if(k%2)for(let c=0;c<3;c++)voice(time(k)+c*.011,1550+c*235,c===2?.117:.021,.087,'brush',-.17)
+  }
+  // Sleigh bells: a tight pair of rattles and several inharmonic partials.
+  const pan=k%2?.54:-.54
+  for(const off of [0,.5]){
+   const t=time(k+off)
+   voice(t,9650,.07,off?.056:.032,'hat',pan)
+   for(const [x,hz] of [3100,4293,5540].entries())
+    voice(t+x*.007,hz+(i+k)%3*42,.11,(off?.014:.009)/(x+1),'bell',pan)
+  }
+  if(variation||i>=22){
+   for(let v=0;v<4;v++)voice(time(k+v*.25),noteHz(chord[(v+k)%4]+12),.1,.033,'keys',v%2?.32:-.32)
+  }
+ }
+ for(const step of breakbeat?[0,2]:[.5,2.5,3.5])
+  chord.forEach((n,x)=>voice(time(step)+x*.005,noteHz(n),breakbeat?1.26:.19,breakbeat?.069:.053,'keys',-.45+x*.3))
+ if(variation){
+  for(const k of [1,3,6])chime(time(k/2),chord[(i+k)%4]+12,.069,-.2)
+ }else hook[j].forEach((n,k)=>{
+  if(n)chime(time(k/2),n+(breakbeat?-12:0),.087,k%2?.18:-.22)
+  if(i>=24&&n&&k%4===0)chime(time(k/2),n+12,.028,.37)
+ })
+ if(i%8===7)for(let z=0;z<4;z++)voice(time(3+z*.25),1500+z*355,.084,.045+z*.012,'brush')
+}
+function schedule(){
+ // Schedule on the audio clock, independent of rendering and timer jitter.
+ const now=ac.currentTime
+ while(barAt<now-.01){barAt+=barLength;barIndex=(barIndex+1)%32}
+ if(barAt<now+.35){
+  playBar(barIndex,barAt)
+  barIndex=(barIndex+1)%32
+  barAt+=barLength
+ }
+}
+function setMusicLevel(){
+ musicBus.gain.setTargetAtTime(musicWanted ? .194 : 0,ac.currentTime,.13)
+}
+function startScore(){
+ if(!musicBus)instruments()
+ if(!barAt||barAt<ac.currentTime){barAt=ac.currentTime+.04;barIndex=0}
+ setMusicLevel()
+ schedule()
+ scoreTimer=setInterval(schedule,100)
+ audioLabels()
+}
+function audioLabels(){
+ const playing=Boolean(scoreTimer)
+ const m=$('#music'),s=$('#sound')
+ m.innerHTML=icons.music+'<b>Музыка</b>'
+ s.innerHTML=icons[sound?'speaker-high':'speaker-slash']+'<b>Звуки</b>'
+ m.setAttribute('aria-pressed',playing)
+ s.setAttribute('aria-pressed',sound)
+ m.title=playing?'Выключить музыку':'Включить музыку'
+ s.title=sound?'Выключить звуки автомата':'Включить звуки автомата'
+ m.classList.toggle('muted',!musicWanted)
+}
+$('#music').onclick=()=>{
+ musicWanted=!scoreTimer
+ if(musicWanted)armSound()
+ else{
+  clearInterval(scoreTimer);scoreTimer=null
+  setMusicLevel()
+ }
+ try{localStorage.setItem('reb8t-machine-music',musicWanted?'on':'off')}catch{}
+ audioLabels()
+}
+$('#sound').onclick=()=>{
+ sound=!sound
+ armSound(false)
+ if(master)master.gain.setTargetAtTime(sound?.32:0,ac.currentTime,.007)
+ try{localStorage.setItem('reb8t-machine-sound',sound?'on':'off')}catch{}
+ audioLabels();tick()
+}
+audioLabels()
+document.addEventListener('visibilitychange',()=>{
+ if(!ac)return
+ if(document.hidden)ac.suspend().catch(()=>{})
+ else if(sound||scoreTimer)ac.resume().catch(()=>{})
+})
+
+function forecastDial(){
+ const ticks=Array.from({length:41},(_,i)=>'<path d="M100 18v'+(i%4?5:10)+'" transform="rotate('+(i*3.75-75)+' 100 100)" stroke="'+(i<14?'#bf4321':'#232018')+'" stroke-width="'+(i%4?1:2.5)+'"/>').join('')
+ return '<div class="meter"><div>Прогноз автомата</div><svg viewBox="0 0 200 119" aria-hidden="true">'+ticks+'<path d="M17 78A86 86 0 0 1 57 25" stroke="#cf4c22" stroke-width="5" fill="none"/><path class="needle" d="M97 100L100 26 103 100Z" fill="#e24f1b" style="transform:rotate(-75deg)"/><circle cx="100" cy="100" r="8" fill="#241f17"/></svg><strong id="percent">0%</strong></div>'
+}
+
+function predict(){
+ const needle=$('.needle'),number=$('#percent')
+ const duration=1510
+ const start=performance.now()
+ const curve=t=>t<.42?92*Math.sin(t/.42*Math.PI/2):92*Math.pow(Math.cos((t-.42)/.58*Math.PI/2),3)
+ function update(now){
+  if(!needle.isConnected||busy)return
+  const t=Math.max(0,Math.min(1,(now-start-180)/duration))
+  const value=curve(t)
+  needle.style.transform='rotate('+(value*1.5-75)+'deg)'
+  number.textContent=Math.round(value)+'%'
+  if(t<1)requestAnimationFrame(update)
+  else {tick(255);ring(784,.06,.7)}
+ }
+ requestAnimationFrame(update)
+}
+function welcomeCard(){
+ const card=$('#card')
+ card.setAttribute('aria-label','Приветствие REB8T')
+ card.innerHTML=`<div class="voucher welcome">
+ <div class="ticket-stub"><span>✳ REB8T ✳</span><strong>${projects.length}</strong><span>кейсов</span></div>
+ <div class="win-copy">
+ <div class="win-label">Новогодний дайджест · 19</div>
+ <h2>Привет! Мы REB8T</h2>
+ <p>Внедряем геймификацию и разрабатываем игры для бизнеса. В автомат собрали свои проекты и те, в которые сами залипли.</p>
+ <p>Дёрни за рычаг. Покажем игру и расскажем, зачем она бренду. Можно выбрать отрасль, задачу, механику и награду.</p>
+ <p>Больше игр и разборов в нашем телеграм-канале «Геймифицируй это».</p>
+ <div class="win-actions"><a href="https://t.me/gamify_that" rel="noreferrer">Подписаться на канал ↗</a></div>
+ </div></div>`
+}
+
+let pulls=0,bonus=null,fireFrame=0
+function turnScreen(on){
+ const glass=$('#card')
+ const frames=[
+  {clipPath:'inset(49.8% 50% round 99px)',filter:'brightness(3)'},
+  {clipPath:'inset(49.5% 2% round 99px)',filter:'brightness(2)',offset:.34},
+  {clipPath:'inset(0% 0% round 1.9cqw)',filter:'brightness(1)'}
+ ]
+ glass.animate(frames,{direction:on?'normal':'reverse',fill:on?'none':'forwards',duration:on?330:245,easing:on?'cubic-bezier(.15,.55,.3,1)':'ease-in-out'})
+}
+function prizeCard(animate){
+ const forecast=bonus!=='channel'
+ const display=$('#card')
+ display.classList.remove('long-title','has-metrics')
+ display.innerHTML=forecast?`
+ <div class="voucher forecast">
+  ${bonus==='final'?'<div class="ticket-stub"><span>✳ REB8T ✳</span><strong>'+projects.length+'/'+projects.length+'</strong><span>Джекпот</span></div>':forecastDial()}
+  <div class="win-copy">
+   <div class="win-label">${bonus==='final'?'Все кейсы открыты · '+projects.length+' из '+projects.length:'Джекпот · REB8T'}</div>
+   <h2>${bonus==='final'?'Теперь придумаем твою?':'Каковы шансы, что мы выберем механику наугад?'}</h2>
+   <p>В REB8T мы начинаем с двух вопросов. Что нужно бизнесу? И зачем человеку в это играть?</p>
+   <p>${bonus==='final'?'Расскажи, что хочешь изменить в своём продукте. Вместе разберёмся, где поможет игра и как проверим, сработала ли она.':'С нами уже играли Альфа-Банк, Авито Работа, Самокат, Мегамаркет, Whoosh и «Газпром нефть». Их игры собрали в меню «Кейсы REB8T».'}</p>
+   <div class="win-actions"><a href="https://rebooot.me/?startProjectModal=true&amp;utm_source=game_digest&amp;utm_medium=referral&amp;utm_campaign=vol19_2026&amp;utm_content=machine_discuss" rel="noopener">Обсудить проект ↗</a><a href="https://rebooot.me/?utm_source=game_digest&amp;utm_medium=referral&amp;utm_campaign=vol19_2026&amp;utm_content=machine_portfolio#projects-section" rel="noopener">Кейсы REB8T ↗</a></div>
+  </div>
+ </div>`:`
+ <div class="voucher channel">
+  <div class="ticket-stub" aria-hidden="true">
+   <span>✳ REB8T ✳</span><svg viewBox="0 0 110 100"><path d="M7 43 99 6Q106 3 104 11L87 89Q85 97 78 92L49 70 33 84 31 60Z" fill="#faf7ff" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/><path d="m31 60 51-37-40 42-9 19m9-19 7 5" fill="#a5a1ff" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg><span>@gamify_that</span>
+  </div>
+  <div class="win-copy">
+   <div class="win-label">Мини-джекпот · ${pad(pulls)} ✳</div>
+   <h2>Геймифицируй это</h2>
+   <p>В автомат мы запихнули ${projects.length} игр. В телеграме у нас их сильно больше.</p>
+   <p>Сами играем, скриним, разбираем кейсы и собираем дайджесты. Ну и периодически ругаемся на колесо фортуны.</p>
+   <div class="win-actions"><a href="https://t.me/gamify_that">Подписаться в Telegram ↗</a></div>
+  </div>
+ </div>`
+ if(bonus==='final'){
+  const back=document.createElement('button')
+  back.textContent='← Вернуться к последнему кейсу'
+  back.className='last-case'
+  back.onclick=()=>{bonus=null;stopCelebration();controls();showFaces();card()}
+  $('.win-copy').append(back)
+ }else if(forecast&&animate)predict()
+}
+function stopCelebration(){
+ cancelAnimationFrame(fireFrame)
+ $('#fireworks')?.remove()
+ document.body.classList.remove('celebrating')
+}
+function celebrate(type,instant){
+ const full=type!=='channel'
+ const tune=full?[523,659,784,1047,1319,1568,2093]:[784,988,1175,1568]
+ tune.forEach((f,i)=>ring(f,i*.087,.86))
+ if(instant)return
+ document.body.classList.add('celebrating')
+ const sheet=document.createElement('canvas')
+ sheet.id='fireworks'
+ sheet.setAttribute('aria-hidden','true')
+ document.body.append(sheet)
+ const dpr=Math.min(devicePixelRatio,2),w=innerWidth,h=innerHeight
+ sheet.width=w*dpr;sheet.height=h*dpr
+ const pen=sheet.getContext('2d')
+ pen.scale(dpr,dpr)
+ const start=performance.now(),size=Math.min(w,h)
+ const bounds=$('.machine').getBoundingClientRect()
+ const left=Math.max(w*.09,bounds.left+w*.03),right=Math.min(w*.93,bounds.right-w*.04)
+ // Keep firing around the display after the CRT opens and mobile scrolling settles.
+ const bursts=full
+  ?[[left,.32,0],[right,.24,.14],[w*.16,.71,.44],[right,.74,.72],[w*.39,.13,1.02],[w*.84,.18,1.31],[left,.47,1.6],[right,.45,1.74]]
+  :[[left,.31,.06],[right,.27,.23],[left,.67,.67],[right,.74,.87],[w*.47,.16,1.32],[left,.49,1.73],[right,.54,1.87]]
+ const colors=full?['#ff9b0a','#7056e8','#cbf600','#ff6433','#fcd026']:['#7352ff','#ffae00','#b6ed00','#785cff','#ffb020']
+ const duration=full?3.5:3.25
+ const sparks=[]
+ for(const [j,[x,y,delay]] of bursts.entries()){
+  for(let i=0;i<60;i++){
+   const angle=Math.PI*2*(i+Math.random()*.55)/60
+   const speed=(.17+Math.random()*.28)*size
+   sparks.push({x,y:y*h,delay,vx:Math.cos(angle)*speed,vy:Math.sin(angle)*speed,color:colors[j%colors.length],life:.64+Math.random()*.65})
+  }
+ }
+ const area=panel.getBoundingClientRect()
+ const glints=Array.from({length:full?44:36},(_,i)=>{
+  const across=i%2===0
+  return {x:area.left+area.width*(across?.13+.74*Math.random():i%4===1?.097:.903),
+   y:area.top+area.height*(across?i%4===0?.146:.733:.26+.6*Math.random()),
+   at:Math.random()*2.45,radius:Math.max(7,size*.024)*(.65+Math.random())}
+ })
+ const flakes=Array.from({length:full?102:76},(_,i)=>({x:Math.random()*w,y:-Math.random()*h*.67,speed:h*(.4+Math.random()*.36),color:colors[i%colors.length],phase:i*4.4}))
+ function frame(now){
+  const t=(now-start)/1000
+  pen.clearRect(0,0,w,h)
+  pen.lineCap='round'
+  for(const p of sparks){
+   const u=t-p.delay
+   if(u<0||u>=p.life)continue
+   const travel=(1-Math.exp(-2*u))*.5
+   const x=p.x+p.vx*travel,y=p.y+p.vy*travel+size*.095*u*u
+   const trail=.103*Math.exp(-2*u)
+   pen.globalAlpha=Math.min(1,2*(1-u/p.life))
+   pen.strokeStyle=p.color;pen.lineWidth=2.4
+   pen.beginPath();pen.moveTo(x-p.vx*trail,y-p.vy*trail-size*.009*u);pen.lineTo(x,y);pen.stroke()
+   pen.fillStyle='#fffee6';pen.fillRect(x-1.2,y-1.2,2.4,2.4)
+  }
+  for(const g of glints){
+   const u=(t-g.at)/.52
+   if(u<=0||u>=1)continue
+   pen.save()
+   pen.translate(g.x,g.y)
+   pen.rotate(u*.64)
+   const radius=g.radius*Math.sin(Math.PI*u)
+   pen.globalAlpha=.97
+   pen.shadowColor='#ffbf18';pen.shadowBlur=9
+   pen.beginPath()
+   for(let j=0;j<8;j++){
+    const angle=Math.PI*j/4,radiusAtAngle=radius*(j%2?.15:1)
+    pen.lineTo(Math.cos(angle)*radiusAtAngle,Math.sin(angle)*radiusAtAngle)
+   }
+   pen.closePath();pen.fillStyle='#fffee2';pen.fill()
+   pen.restore()
+  }
+  pen.globalAlpha=Math.min(1,Math.max(0,(duration-t)*1.6))
+  for(const f of flakes){
+   pen.save()
+   pen.translate(f.x+25*Math.sin(f.phase+t*4),f.y+t*f.speed)
+   pen.rotate(f.phase+t*5)
+   pen.fillStyle=f.color
+   pen.fillRect(-3,-6,6*Math.sin(f.phase+t*7),12)
+   pen.restore()
+  }
+  if(t<duration)fireFrame=requestAnimationFrame(frame)
+  else stopCelebration()
+ }
+ fireFrame=requestAnimationFrame(frame)
+}
+
+let hideNotice
+function notice(msg){
+ clearTimeout(hideNotice)
+ $('#notice').textContent=msg
+ hideNotice=setTimeout(()=>$('#notice').textContent='',2800)
+}
+const filters=['','','']
+const captions=['Задача бренда','Механика','Награда']
+function matches(skip=-1){
+ return projects.filter(p=>(!sector||p.sector===sector)&&filters.every((v,i)=>!v||i===skip||p.tags[i]===v))
+}
+function resetFilters(){filters.fill('');locks.fill(false)}
+function controls(){
+ Array.from($('#filters').children).forEach((el,i)=>el.setAttribute('aria-pressed',sector===i))
+ Array.from($('#locks').children).forEach((el,i)=>{
+  const select=el.querySelector('select')
+  const options=[...new Set(matches(i).map(p=>p.tags[i]))].sort((a,b)=>a.localeCompare(b,'ru'))
+  select.replaceChildren(new Option('Любой вариант',''),...options.map(t=>new Option(t,t)))
+  select.value=filters[i]
+  select.disabled=!!bonus
+  locks[i]=!!filters[i]&&filters[i]===current.tags[i]
+  el.querySelector('span').textContent=filters[i]?'Выбрано':'Выбрать'
+  el.classList.toggle('fixed',!!filters[i])
+ })
+}
+sectors.forEach((s,i)=>{
+ const b=document.createElement('button')
+ b.textContent=s
+ b.onclick=()=>{
+  if(busy||drag)return
+  armSound()
+  sector=i
+  resetFilters()
+  controls();tick()
+  if(welcome||bonus||sector&&sector!==current.sector)spin(false)
+ }
+ $('#filters').append(b)
+})
+for(let i=0;i<3;i++){
+ const el=document.createElement('label')
+ el.innerHTML='<span></span>⌄<select aria-label="'+captions[i]+'"></select>'
+ const select=el.querySelector('select')
+ select.onchange=()=>{
+  if(busy||drag){select.value=filters[i];return}
+  armSound();tick()
+  filters[i]=select.value
+  controls()
+  if(welcome||filters[i]&&filters[i]!==current.tags[i])spin(false)
+  else if(matches().length===1)notice('Один кейс. Выбери «Любой вариант», чтобы увидеть другие.')
+ }
+ $('#locks').append(el)
+ $('#reels').insertAdjacentHTML('beforeend','<div class="reel"><div class="strip"></div></div>')
+}
+const desktop=matchMedia('(min-width:950px) and (min-height:540px)')
+const opened=new Set()
+const panel=$('.panel')
+const lamps=(n,spacing)=>Array.from({length:n},(_,i)=>'<i style="--lag:'+(-spacing*i)+'ms"></i>').join('')
+$('.chase').innerHTML=lamps(8,52)
+$('#lamps').style.setProperty('--case-count',projects.length)
+$('#lamps').innerHTML=lamps(projects.length,0)
+function progress(record=true){
+ const fresh=record&&!opened.has(current.id)
+ if(record)opened.add(current.id)
+ $('#score').textContent=pad(opened.size)+' / '+pad(projects.length)
+ const cells=Array.from($('#lamps').children)
+ cells.forEach((lamp,i)=>lamp.className=i<opened.size?'on':'')
+ if(!fresh)return
+ const last=cells[opened.size-1]
+ last.classList.add('last')
+ if(!reduced.matches&&opened.size>1)last.animate([{transform:'skewX(-11deg) scaleY(.1)'},{transform:'skewX(-11deg) scaleY(1.16)',offset:.7},{transform:'skewX(-11deg)'}],{duration:245})
+ if(opened.size===projects.length){
+  finishTimer=setTimeout(finishCollection,5000)
+  ;[523,659,784,1047].forEach((hz,i)=>ring(hz,.09+i*.084,.7))
+ }
+}
+const face=tag=>tag==='REB8T'?'<div class="face brand-face"><img alt="REB8T" src="'+$('.engraving').src+'"></div>': '<div class="face '+(tag.length>20?'long':'')+'">'+icons[symbols[tag]]+'<span>'+tag+'</span></div>'
+const strips=Array.from(document.querySelectorAll('.strip'))
+function showFaces(){strips.forEach((s,i)=>s.innerHTML=face(bonus?'REB8T':current.tags[i]))}
+const chords=[[392,493.88,587.33],[349.23,440,523.25],[329.63,415.30,493.88],[440,554.36,659.26]]
+let spinCount=0
+// The symbols follow the visible half of a cylinder. Unseen faces are culled.
+// Integrate the speed profile so each wheel can coast and brake independently.
+function distance(t){
+ const ramp=.15, brake=.5, total=1-ramp/2-brake/2
+ if(t<ramp)return .5*t*t/ramp/total
+ if(t<1-brake)return (t-ramp/2)/total
+ return 1-.5*(1-t)**2/brake/total
+}
+async function roll(s,i,next,instant,lead){
+ if(locks[i]&&!bonus&&next.id)return
+ const target=next.tags[i]
+ if(instant){s.innerHTML=face(target);return}
+ const steps=6+i*2
+ const order=[bonus?'REB8T':current.tags[i]]
+ while(order.length<steps){
+  const options=projects.map(p=>p.tags[i]).filter(t=>t!==order.at(-1)&&t!==target)
+  order.push(choose(options))
+ }
+ order.push(target)
+ s.classList.add('wheel')
+ s.innerHTML=order.map(face).join('')
+ const tiles=[...s.children]
+ const duration=545+i*202
+ const start=performance.now()+i*33
+ let previous=0,landed=false
+ function render(offset){
+  tiles.forEach((tile,n)=>{
+   const delta=offset-n
+   const visible=Math.abs(delta)<1.17
+   if(visible){
+    const phi=delta*1.17
+    tile.style.transform='translate3d(0,'+(Math.sin(phi)*87)+'%,0) scaleY('+Math.cos(phi)+')'
+    tile.style.opacity=String(Math.min(1,(1.17-Math.abs(delta))*2.25))
+   }else if(tile.style.opacity!=='0')tile.style.opacity='0'
+  })
+ }
+ await new Promise(resolve=>{
+  function step(now){
+   const elapsed=Math.max(0,now-start)
+   const bounce=elapsed-duration
+   const offset=bounce<0?distance(elapsed/duration)*steps:steps+.075*Math.sin(bounce*.049)*Math.exp(-bounce*.021)
+   render(offset)
+   if(lead&&Math.floor(offset+.5)>previous&&bounce<0){
+    gear()
+    previous=Math.floor(offset+.5)
+   }
+   if(!landed&&bounce>=0){
+    landed=true
+    tick(225+i*69)
+    ring(chords[spinCount%chords.length][i],.01)
+    $('.labels').children[i].classList.add('hit')
+    const bulbs=$('#locks').children[i]
+    bulbs.animate([{opacity:.42},{opacity:1}],{duration:138})
+   }
+   if(bounce<140)requestAnimationFrame(step)
+   else resolve()
+  }
+  step(start)
+ })
+ s.classList.remove('wheel')
+ s.innerHTML=face(target)
+}
+
+const modal=$('dialog')
+function imageView(){
+ const {images,brand,name}=current
+ const {src,credit}=images[frame]
+ const gallery=modal.open?modal:$('.gallery')
+ const img=gallery.querySelector('img')
+ img.src=src
+ img.alt=brand+' — '+name+' · '+(frame+1)+' из '+images.length
+ img.removeAttribute('title')
+ const extra=gallery.querySelector('.extra')
+ if(extra){
+  const n=(frame+1)%images.length
+  extra.src=images[n].src
+  extra.alt=brand+' — '+name+' · '+(n+1)+' из '+images.length
+ }
+ gallery.querySelector('output').textContent=pad(frame+1)+' / '+pad(images.length)
+ if(modal.open)modal.querySelector('small').textContent=credit+' · '+brand
+}
+function flip(direction){
+ frame=(current.images.length+frame+direction)%current.images.length
+ imageView()
+}
+function pager(container){
+ const bar=container.querySelector('.pager')
+ bar.innerHTML='<button aria-label="Предыдущий кадр">'+icons['caret-left']+'</button><output></output><button aria-label="Следующий кадр">'+icons['caret-right']+'</button>'
+ bar.firstChild.onclick=()=>flip(-1)
+ bar.lastChild.onclick=()=>flip(1)
+ bar.style.display=current.images.length===1?'none':''
+ let start
+ container.ontouchstart=e=>{start=e.touches.length===1?e.touches[0].clientX:null}
+ container.ontouchend=e=>{
+  if(start==null)return
+  const dx=e.changedTouches[0].clientX-start
+  if(Math.abs(dx)>50)flip(dx<0?1:-1)
+  start=null
+ }
+}
+$('#close').innerHTML=icons.x
+$('#close').onclick=()=>modal.close()
+modal.onclick=e=>{if(e.target===modal)modal.close()}
+modal.onclose=imageView
+modal.onkeydown=e=>{
+ if(e.key==='ArrowRight')flip(1)
+ if(e.key==='ArrowLeft')flip(-1)
+}
+function applyLink(){
+ const selected=linkedProject()
+ if(!selected||busy||selected===current&&!bonus)return
+ if(modal.open)modal.close()
+ welcome=false;stopCelebration();bonus=null;current=selected;sector=0;resetFilters()
+ controls();showFaces();card()
+}
+addEventListener('hashchange',applyLink)
+function card(animate=false){
+ const display=$('#card')
+ display.className=bonus||welcome?'prize':''
+ if(welcome){welcomeCard();return}
+ panel.classList.toggle('jackpot',!!bonus)
+ display.setAttribute('aria-label',bonus?'Выигрыш':'Проект')
+ if(bonus){prizeCard(animate);return}
+ progress()
+ frame=0
+ const {brand,name,source,url,story,task,metrics,primary,hypothesis}=current
+ const details=metrics.length?'<div class="metrics">'+metrics.map(([n,caption])=>'<div><strong>'+n+'</strong><span>'+caption+'</span></div>').join('')+'</div>':''
+ const sourceLink=(href,label)=>'<a class="source" href="'+href+'" rel="noreferrer">'+label+icons['arrow-up-right']+'</a>'
+ const reference=url?sourceLink(url,source):''
+ const more=primary?sourceLink(primary,current.studio?(primary.includes('/case/')?'Кейс на Dprofile':'REB8T на Dprofile'):'Кейс'):''
+ $('#card').classList.toggle('has-metrics',metrics.length>0)
+ $('#card').classList.toggle('long-title',name.length>27)
+ const pair=current.layout==='duo'||['samokat','beeline'].includes(current.id)
+ const wide=pair||current.layout==='wide'||['kitkat','mentos','city'].includes(current.id)
+ const count=pad(projects.indexOf(current)+1)+' / '+pad(projects.length)
+ $('#card').innerHTML=`
+ <div class="gallery ${pair?'duo':wide?'wide':''}">
+  <button class="shot" aria-label="Увеличить изображение" style="--wash:${['','#635cd1','#3d9b7b','#8b55cb','#2478bc','#afa337','#be5732','#c7527f'][current.sector]}"><img alt="">${pair?'<img class="extra" alt="">':''}<span class="zoom">${icons['arrows-out-simple']}</span></button>
+  <div class="pager"></div>
+ </div>
+ <div class="copy">
+  <div class="title">
+   <div class="topline"><span>${brand} · ${current.studio?"REB8T":sectors[current.sector]}</span><span>${count}</span></div><h2>${name}</h2>
+  </div>
+  <div class="description"><p class="task"><b>${hypothesis?'Гипотеза':'Задача'}</b> ${task}</p><p>${story}</p>${details}
+   <div class="actions">${reference}${more}
+   <button id="copyLink" aria-label="Скопировать ссылку на проект" title="Скопировать ссылку на проект">${icons.link}</button></div>
+   <div id="copyInfo" role="status"></div>
+  </div>
+ </div>`
+ pager($('.gallery'));imageView()
+ const linkButton=$('#copyLink'),copyInfo=$('#copyInfo')
+ linkButton.onclick=async()=>{
+  const url=new URL('#'+current.id,document.baseURI).href
+  try{
+   await navigator.clipboard.writeText(url)
+   linkButton.innerHTML=icons.check
+   copyInfo.textContent=location.protocol==='file:'?'Ссылка скопирована. Она работает на этом компьютере.':'Ссылка скопирована'
+   setTimeout(()=>{linkButton.innerHTML=icons.link;copyInfo.textContent=''},4000)
+  }catch{
+   const field=document.createElement('input')
+   field.readOnly=true;field.value=url;field.ariaLabel='Ссылка на проект'
+   copyInfo.replaceChildren(field);field.select()
+  }
+ }
+ $('.shot').onclick=e=>{
+  if(busy)return
+  if(e.target.classList.contains('extra'))flip(1)
+  pager(modal);modal.showModal();imageView()
+ }
+
+}
+function draw(){
+ const pool=matches()
+ const key=pool.map(p=>p.id).join('-')
+ const seen=visited.get(key)||new Set()
+ const fresh=pool.filter(p=>!opened.has(p.id))
+ if(!fresh.length&&pool.every(p=>seen.has(p)))seen.clear()
+ let choices=fresh.length?fresh:pool.filter(p=>!seen.has(p))
+ if(choices.length>1)choices=choices.filter(p=>p!==current)
+ if(!fresh.length&&choices.length===1&&choices[0]===current&&pool.length>1){
+  seen.clear();choices=pool.filter(p=>p!==current)
+ }
+ // Spread studio projects through the collection, including the first pull.
+ const own=choices.filter(p=>p.studio)
+ const pick=choose(own.length&&opened.size%2===0?own:choices)
+ seen.add(pick);visited.set(key,seen)
+ return pick
+}
+async function spin(pull=true,instant=reduced.matches){
+ if(busy||drag||modal.open)return
+ if(!finished&&opened.size===projects.length){finishCollection();return}
+ busy=true
+ welcome=false
+ armSound()
+ notice('')
+ spinCount++
+ stopCelebration()
+ const display=$('#card')
+ display.inert=true
+ display.setAttribute('aria-busy','true')
+ display.getAnimations().forEach(a=>a.cancel())
+ if(!instant){
+  panel.classList.add('rolling')
+  panel.classList.remove('jackpot')
+  for(const light of $('.labels').children)light.classList.remove('hit')
+  turnScreen(false)
+ }
+ if(pull)pulls++
+ const prize=pull&&[4,24].includes(pulls)?'forecast':pull&&pulls%10===0?'channel':null
+ const next=prize?{tags:Array(3).fill('REB8T')}:draw()
+ const leverDone=pull&&!instant?crank():Promise.resolve()
+ if(instant){paint(rest);tick(305)}
+ if(pull&&!instant)await delay(114)
+ const lead=bonus||prize?2:locks.lastIndexOf(false)
+ await Promise.all([...strips.map((strip,i)=>roll(strip,i,next,instant,i===lead)),leverDone])
+ bonus=prize
+ if(!bonus){
+  current=next
+  if(pull&&matches().length===1)notice('Один кейс. Сбросить выбор — кнопка «Все».')
+ }
+ try{history.replaceState(null,'','#'+current.id)}catch{}
+ panel.classList.remove('rolling')
+ $('#card').getAnimations().forEach(a=>a.cancel())
+ controls();card(!instant)
+ display.inert=false
+ display.setAttribute('aria-busy','false')
+ if(!instant)turnScreen(true)
+ if(prize)celebrate(prize,instant)
+ if(pull&&!instant&&!desktop.matches){
+  const pos=$('#card').getBoundingClientRect()
+  if(pos.top>innerHeight*.63)window.scrollBy({top:Math.min(pos.top-22,pos.bottom-innerHeight+40),behavior:'smooth'})
+ }
+ busy=false
+}
+
+// A rigid crank rotating about the cabinet's horizontal axle. Project both ends
+// before shading the chrome, so the rod shortens as it turns towards the lens.
+const canvas=$('.panel canvas'), ctx=canvas.getContext('2d'), lever=$('#lever')
+const X=1215,Y=500,rest=.14,stop=2.16
+let angle=rest,drag=null,returnFrame=0
+function project(a){
+ const L=desktop.matches?291:376
+ const depth=L*Math.sin(a), scale=1/(1-depth/2470)
+ const offset=innerWidth<=740?180:588
+ return {x:X+offset*(scale-1),y:Y-L*Math.cos(a)*scale,r:63*scale}
+}
+function paint(a){
+ angle=a
+ const {x,y,r}=project(a)
+ const width=1254*.25,height=1254*.67
+ const c=ctx
+ c.setTransform(canvas.width/width,0,0,canvas.height/height,0,0)
+ c.clearRect(0,0,width,height)
+ c.translate(-1254*.9,0)
+ const gradient=(g,colors)=>{
+  colors.forEach(([at,v])=>g.addColorStop(at,v))
+  return g
+ }
+ function disk(x,y,r,fill){
+  c.beginPath();c.arc(x,y,r,0,Math.PI*2);c.fillStyle=fill;c.fill()
+ }
+ const chrome=[[0,'#1c130a'],[.052,'#fae2c8'],[.14,'#5e544a'],[.25,'#281e15'],[.36,'#aa9480'],[.46,'#fff7ef'],[.52,'#fff'],[.65,'#d9c3aa'],[.77,'#67584e'],[.84,'#1e1713'],[.95,'#af9f8c'],[1,'#23190f']]
+ c.save()
+ c.translate(X,Y)
+ c.rotate(Math.atan2(y-Y,x-X)+Math.PI/2)
+ const length=Math.hypot(x-X,y-Y)
+ function metal(w,top,bottom){
+  c.fillStyle=gradient(c.createLinearGradient(-w,0,w,0),chrome)
+  c.beginPath();c.roundRect(-w,top,w*2,bottom-top,4);c.fill()
+  c.strokeStyle='#1f1613';c.lineWidth=1.6;c.stroke()
+ }
+ metal(15,-length,0)
+ metal(20,-length+22,-length+75)
+ metal(22,-length+68,-length+75)
+ metal(21,-49,12)
+ metal(23,-47,-38)
+ c.restore()
+ disk(X,Y,30,gradient(c.createLinearGradient(X,Y-30,X,Y+30),chrome))
+ disk(X,Y,22,'#251e18')
+ disk(X,Y,20,gradient(c.createLinearGradient(X-15,Y-16,X+15,Y+16),chrome))
+ disk(X,Y,10,'#392c25')
+ c.save();c.translate(X,Y);c.rotate(a);c.fillStyle='#080604';c.fillRect(-8,-2,16,4);c.restore()
+ c.save()
+ c.translate(x,y);c.scale(r/63,r/63)
+ // Fluted brass crown, hanging loop and a glass bauble lit from the left.
+ c.save()
+ c.rotate(-.16+a*.12)
+ c.strokeStyle='#724121';c.lineWidth=4
+ c.beginPath();c.ellipse(0,-82,8.5,10,0,0,Math.PI*2);c.stroke()
+ c.strokeStyle='#ffdc8a';c.lineWidth=1.6;c.stroke()
+ const brass=gradient(c.createLinearGradient(-18,0,18,0),[[0,'#6d2909'],[.15,'#ffb541'],[.3,'#fff6b8'],[.58,'#ae570d'],[.78,'#ffd770'],[1,'#622403']])
+ c.fillStyle=brass;c.beginPath();c.roundRect(-17,-76,34,21,5);c.fill()
+ c.lineWidth=1.4;c.strokeStyle='#663000'
+ for(let k=-13;k<=13;k+=5){c.beginPath();c.moveTo(k,-71);c.lineTo(k,-57);c.stroke()}
+ c.fillStyle=brass;c.fillRect(-18,-74,36,3)
+ c.restore()
+ c.shadowColor='#42000060';c.shadowBlur=16;c.shadowOffsetY=9
+ disk(0,0,63,gradient(c.createRadialGradient(-17,-25,2,0,0,65),[[0,'#ff9b82'],[.28,'#ff392c'],[.57,'#ef0815'],[.83,'#a60012'],[.944,'#630410'],[.975,'#ef4439'],[1,'#5d040b']]))
+ c.shadowColor='transparent'
+ c.clip()
+ disk(4,59,61,gradient(c.createRadialGradient(2,56,1,7,67,61),[[0,'#ff9679'],[.57,'#f91c1a55'],[1,'#e0000000']]))
+ c.save();c.rotate(.14*(a-rest))
+ for(let i=0;i<240;i++){
+  const px=57*Math.cos(i*2.39)*Math.sqrt(i/240),py=57*Math.sin(i*2.39)*Math.sqrt(i/240)
+  disk(px,py,i%5===0?.85:.56,i%4===0?'#fff5b079':'#ffb3a461')
+ }
+ // Gold eight-ray studio mark on the spherical surface.
+ c.translate(5,5)
+ c.scale(.96,.96)
+ for(let i=0;i<8;i++){
+  c.rotate(Math.PI/4)
+  c.fillStyle=gradient(c.createLinearGradient(0,-9,0,-33),[[0,'#eca648'],[.53,'#fffacb'],[1,'#ffc067']])
+  c.fillRect(-2.2,-31,4.4,21)
+ }
+ c.restore()
+ c.beginPath();c.ellipse(-22,-36,27,12,-.49,0,Math.PI*2)
+ c.fillStyle=gradient(c.createLinearGradient(0,-53,0,-22),[[0,'#fff'],[1,'#fff0']]);c.fill()
+ c.lineCap='round'
+ for(const [from,to,color,w,rad] of [[3.46,4.27,'#fffc',3,56],[4.4,5.1,'#fffff298',1.8,57],[5.3,5.85,'#fff9',3,53],[.18,.92,'#49010a77',3,53],[1.44,2.38,'#ffcf99',1.7,55],[2.5,2.95,'#fff8',2,58]]){
+  c.beginPath();c.arc(0,0,rad,from,to);c.strokeStyle=color;c.lineWidth=w;c.stroke()
+ }
+ disk(-35,-29,5,'#fffff9');disk(-24,-38,2.7,'#ffffed')
+ c.restore()
+}
+function fit(){
+ const dpr=Math.max(2,devicePixelRatio)
+ canvas.width=Math.round(canvas.clientWidth*dpr);canvas.height=Math.round(canvas.clientHeight*dpr)
+ paint(angle)
+}
+new ResizeObserver(fit).observe(canvas)
+function tween(to,duration,ease){
+ const from=angle,start=performance.now()
+ return new Promise(resolve=>{
+  function step(now){
+   const t=Math.min(1,Math.max(0,(now-start)/duration))
+   paint(from+(to-from)*ease(t))
+   if(t<1)returnFrame=requestAnimationFrame(step)
+   else resolve()
+  }
+  step(start)
+ })
+}
+async function crank(){
+ if(reduced.matches){paint(rest);return}
+ await tween(stop,Math.max(55,260*(stop-angle)/(stop-rest)),t=>t*t*(3-2*t))
+ clunk()
+ await delay(42)
+ await tween(rest,460,t=>t===1?1:1-Math.exp(-5.4*t)*(Math.cos(6.7*t)+.81*Math.sin(6.7*t)))
+}
+lever.onpointerdown=e=>{
+ if(busy||drag||e.button!==0)return
+ armSound()
+ tick(260)
+ $('.pull').classList.add('hidden')
+ panel.classList.add('holding')
+ cancelAnimationFrame(returnFrame)
+ drag={id:e.pointerId,start:e.clientY,y:project(angle).y,max:0}
+ lever.setPointerCapture(e.pointerId)
+}
+lever.onpointermove=e=>{
+ if(!drag||e.pointerId!==drag.id)return
+ const dy=e.clientY-drag.start
+ drag.max=Math.max(drag.max,Math.abs(dy))
+ if(drag.max<4)return
+ const target=drag.y+dy*1254/$('.machine').clientWidth
+ let lo=rest,hi=stop
+ for(let i=0;i<14;i++){
+  const mid=(lo+hi)/2
+  if(project(mid).y<target)lo=mid
+  else hi=mid
+ }
+ const value=(hi+lo)/2
+ if(Math.floor(angle*5)!==Math.floor(value*5))gear()
+ paint(value)
+}
+function release(e){
+ if(!drag||e.pointerId!==drag.id)return
+ const trigger=e.type==='pointerup'&&(drag.max<6||angle>1.3)
+ drag=null
+ $('.pull').classList.remove('hidden')
+ panel.classList.remove('holding')
+ if(trigger)spin()
+ else if(reduced.matches)paint(rest)
+ else tween(rest,240,t=>1-(1-t)**3)
+}
+lever.onpointerup=lever.onpointercancel=lever.onlostpointercapture=release
+lever.onclick=e=>{if(e.detail===0&&!drag)spin()}
+$('#back').onclick=()=>{
+ lever.focus({preventScroll:true})
+ $('.machine').scrollIntoView({block:'start',behavior:reduced.matches?'instant':'smooth'})
+}
+addEventListener('keydown',e=>{
+ if(e.code==='Space'&&!e.repeat&&!modal.open&&e.target===document.body){
+  e.preventDefault();spin()
+ }
+})
+// A same-tab visit must survive a browser Back even without the back/forward cache.
+document.addEventListener('click',event=>{
+ if(!event.target.closest('a[href]')||event.defaultPrevented)return
+ const state={id:current.id,sector,filters,pulls,bonus,frame,welcome,finished,opened:[...opened],visited:[...visited].map(([key,set])=>[key,[...set].map(p=>p.id)])}
+ try{history.replaceState(state,'')}catch{}
+})
+const saved=history.state
+if(saved?.id===current.id&&saved.filters&&performance.getEntriesByType('navigation')[0]?.type==='back_forward'){
+ ;({sector,pulls,bonus,welcome,finished}=saved)
+ saved.filters?.forEach((v,i)=>filters[i]=v)
+ if(!matches().length)resetFilters()
+ saved.opened.filter(id=>projects.some(p=>p.id===id)).forEach(id=>opened.add(id))
+ for(const [key,ids] of saved.visited)visited.set(key,new Set(projects.filter(p=>ids.includes(p.id))))
+}
+progress(false);fit();controls();showFaces();card()
+if(saved?.id===current.id&&!bonus&&saved.frame){frame=saved.frame;imageView()}
+
+const portfolio=$('#portfolio')
+const firstBrands=['Альфа-Банк','Авито Работа']
+const series=['associations','warm','alchemy','alchemy2','stocks','stocks2']
+const seriesRank=p=>series.includes(p.id)?series.indexOf(p.id):series.length
+const brands=[...new Set(projects.filter(p=>p.studio).map(p=>p.brand))]
+const priority=brand=>firstBrands.includes(brand)?firstBrands.indexOf(brand):firstBrands.length
+for(const brand of brands.sort((a,b)=>priority(a)-priority(b)||a.localeCompare(b,'ru'))){
+ const group=document.createElement('optgroup')
+ group.label=brand
+ const games=projects.filter(p=>p.studio&&p.brand===brand)
+ games.sort((a,b)=>seriesRank(a)-seriesRank(b))
+ for(const p of games)group.append(new Option(p.name,p.id))
+ portfolio.append(group)
+}
+portfolio.onchange=()=>{
+ const selected=projects.find(p=>p.id===portfolio.value)
+ portfolio.value=''
+ if(!selected||busy||drag)return
+ armSound();tick()
+ welcome=false;stopCelebration();current=selected;bonus=null;sector=0;resetFilters()
+ try{history.replaceState(null,'','#'+current.id)}catch{}
+ controls();showFaces();card()
+ if(!reduced.matches)turnScreen(true)
+ if(!desktop.matches)$('#card').scrollIntoView({block:'start',behavior:reduced.matches?'instant':'smooth'})
+}
+
+// Both runs follow the cabinet as its lower half stretches with the card.
+for(const section of [panel,$('.middle')]){
+ const runs=[false,true].map(right=>{
+  const rail=document.createElement('div')
+  rail.setAttribute('aria-hidden','true')
+  rail.className='festoon'+(right?' right':'')
+  section.append(rail)
+  return rail
+ })
+ const palette=['#ff1826','#ffbb1a','#18ef91','#5298ff','#ff3f23','#ffdf64']
+ // A continuous sprig of fir with a twisted lead behind the lamps.
+ const fir=document.createElement('canvas')
+ fir.width=180;fir.height=360
+ const pen=fir.getContext('2d')
+ pen.fillStyle='#0c2118';pen.fillRect(0,0,180,360)
+ for(let j=0;j<90;j++){
+  const y=j*4
+  for(let side of [-1,1]){
+   const x=90+side*(45+38*Math.cos(j*2.581)),h=22+46*Math.sin(j*3.59)**2
+   pen.strokeStyle=['#536f45','#224930','#3d643c','#132e23','#29402b','#64805a'][j%6]
+   pen.lineWidth=2+(j%4)
+   for(let dy of [0,360]){
+    pen.beginPath();pen.moveTo(90,y+dy);pen.quadraticCurveTo(x,y-h*.45+dy,x+side*7,y-h+dy);pen.stroke()
+   }
+  }
+ }
+ for(const [w,color] of [[15,'#03110c'],[9,'#365037'],[4,'#102514']]){
+  pen.beginPath();pen.moveTo(90,0);pen.bezierCurveTo(150,90,30,270,90,360);pen.lineWidth=w;pen.strokeStyle=color;pen.stroke()
+ }
+ runs.forEach(rail=>rail.style.setProperty('--pine','url('+fir.toDataURL()+')'))
+ const fitBulbs=()=>{
+  const count=Math.max(5,Math.round(runs[0].clientHeight/Math.max(15,$('.machine').clientWidth*.040)))
+  runs.forEach((rail,side)=>{
+   if(rail.childElementCount===count)return
+   rail.replaceChildren()
+   for(let i=0;i<count;i++){
+    const lamp=document.createElement('i')
+    lamp.style.cssText='--bulb:'+palette[(i+side*2)%palette.length]+';--phase:'+(-i*.454545-side*.91-(section===panel?0:.455))+'s;--tilt:'+((i+side)%2?25:-25)+'deg;--shift:'+((i+side)%2?-24:24)+'%'
+    lamp.innerHTML='<b></b>'
+    rail.append(lamp)
+   }
+  })
+ }
+ new ResizeObserver(fitBulbs).observe(runs[0])
+ fitBulbs()
+}
+// Snow falls in the viewport. The snowbank belongs to the cabinet.
+{
+ const sheet=document.createElement('canvas')
+ sheet.id='snow'
+ sheet.setAttribute('aria-hidden','true')
+ $('main').append(sheet)
+ const ridge=document.createElement('canvas')
+ ridge.id='snowbank'
+ ridge.setAttribute('aria-hidden','true')
+ panel.append(ridge)
+ const c=sheet.getContext('2d'),bankContext=ridge.getContext('2d')
+ const flakes=[],bins=132,depth=new Float32Array(bins)
+ let w,h,raf,last=0,dirty=true
+ const rand=Math.random
+ function size(){
+  w=innerWidth;h=innerHeight
+  const ratio=Math.min(2,devicePixelRatio)
+  sheet.width=w*ratio;sheet.height=h*ratio
+  c.setTransform(ratio,0,0,ratio,0,0)
+  dirty=true
+  flakes.length=0
+  for(let i=0;i<Math.min(290,Math.max(108,w*h/5200));i++){
+   const radius=1.35+rand()**2*4.6
+   flakes.push({x:rand()*w,y:rand()*h,r:radius,v:18+radius*7.7,p:rand()*6.28})
+  }
+  if(reduced.matches)render(0)
+ }
+ function drift(span,limit){
+  const c=bankContext,ratio=Math.min(2,devicePixelRatio)
+  const width=Math.round(span*ratio),height=Math.round(span*.07*ratio)
+  if(ridge.width!==width||ridge.height!==height){
+   ridge.width=width
+   ridge.height=height
+  }
+  c.resetTransform()
+  c.clearRect(0,0,width,height)
+  c.setTransform(ratio,0,0,ratio,0,ridge.height*.6)
+  dirty=false
+  c.beginPath()
+  const bank=(i)=>{
+   const softness=Math.min(1,i/4,(bins-1-i)/4)
+   const z=.65+.22*Math.sin(i*.22)+.09*Math.cos(i*.68)+.1*Math.cos(i*.1)
+   return -Math.max(0,softness*limit*z*Math.min(1,depth[i]))
+  }
+  c.moveTo(0,0)
+  for(let i=0;i<bins;i++){
+   const x=i*span/(bins-1),y=bank(i)
+   c.quadraticCurveTo(x,y,x+span/(bins-1)*.5,(y+bank(Math.min(i+1,bins-1)))/2)
+  }
+  for(let i=bins-1;i>=0;i--){
+   const x=i*span/(bins-1),y=-bank(i)*(.22+.14*Math.sin(i*.57))
+   c.lineTo(x,y)
+  }
+  c.closePath()
+  const snow=c.createLinearGradient(0,-limit*.26,0,limit*.28)
+  snow.addColorStop(0,'#fff');snow.addColorStop(.51,'#f3faff');snow.addColorStop(1,'#b3c9df')
+  c.fillStyle=snow;c.shadowColor='#18283c77';c.shadowBlur=3;c.shadowOffsetY=2;c.fill()
+ }
+ function render(now){
+  const dt=Math.max(0,Math.min(.055,(now-last)/1000))
+  last=now
+  const rail=panel.getBoundingClientRect()
+  const topEdge=rail.top+rail.width*(desktop.matches?.019:.027)
+  const leftEdge=rail.left+rail.width*.098,span=rail.width*.804
+  const limit=Math.min(34,span*.027)
+  c.clearRect(0,0,w,h)
+  c.save()
+  c.beginPath()
+  c.rect(0,0,w,h)
+  c.rect(rail.left+rail.width*.064,topEdge,rail.width*.877,h)
+  c.clip('evenodd')
+  c.fillStyle='#fff'
+  c.shadowColor='#59708c61';c.shadowBlur=3;c.shadowOffsetY=1
+  for(const f of flakes){
+   const old=f.y
+   f.x=(f.x+dt*(6+Math.sin(f.p+now*.0011)*16)+w)%w
+   f.y+=f.v*dt
+   const j=Math.round((f.x-leftEdge)/span*(bins-1))
+   if(j>=0&&j<bins&&old<=topEdge&&f.y>=topEdge-limit*depth[j]*.55){
+    dirty=true
+    for(let k=-6;k<=6;k++){
+     const i=j+k
+     if(i>=0&&i<bins)depth[i]=Math.min(1,depth[i]+(.08+f.r*.035)*Math.exp(-k*k/13))
+    }
+    f.y=-rand()*h*.12;f.x=rand()*w
+   }else if(f.y>h+8){f.y=-9;f.x=rand()*w}
+   if(f.y>topEdge&&f.x>rail.left&&f.x<rail.right)continue
+   c.globalAlpha=.55+.4*Math.min(1,f.r/4)
+   c.beginPath();c.arc(f.x,f.y,f.r,0,Math.PI*2);c.fill()
+  }
+  c.restore()
+  if(dirty&&span>0)drift(span,limit)
+  if(!reduced.matches)raf=requestAnimationFrame(render)
+ }
+ function resume(){
+  cancelAnimationFrame(raf)
+  if(reduced.matches)depth.fill(.8)
+  size()
+  if(!reduced.matches)raf=requestAnimationFrame(render)
+ }
+ addEventListener('resize',size)
+ addEventListener('scroll',()=>{if(reduced.matches)render(0)},{passive:true})
+ new ResizeObserver(()=>{
+  dirty=true
+  if(reduced.matches)render(0)
+ }).observe(panel)
+ reduced.addEventListener('change',resume)
+ resume()
+}
+
+</script></body></html>
